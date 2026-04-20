@@ -1,0 +1,14 @@
+[capabilities]
+list = [
+    "MakeDough",     "AddBase",       "AddOliveOil",    "AddGarlic",
+    "AddCheese",     "AddPepperoni",  "AddMushrooms",   "AddHam",
+    "AddOnion",      "AddBellPepper", "AddChiliFlakes", "AddBBQSauce",
+    "AddPineapple",  "AddChicken",    "AddBasil",       "AddOregano",
+    "Bake",
+]
+
+# Params requis par le binary pour certains steps.
+# Toutes les valeurs sont des strings (ex: cloves = "3", pas 3).
+[step_defaults]
+AddBase   = { base_type = "tomato" }
+AddGarlic = { cloves = "3" }

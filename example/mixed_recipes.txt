@@ -1,0 +1,8 @@
+margherita = MakeDough AddBase AddOliveOil AddCheese AddBasil Bake
+pepperoni = MakeDough AddBase AddCheese AddPepperoni Bake
+quatre_fromages = MakeDough AddBase AddCheese AddGarlic AddOregano Bake
+hawaienne = MakeDough AddBase AddCheese AddHam AddPineapple Bake
+diavola = MakeDough AddBase AddCheese AddPepperoni AddChiliFlakes Bake
+poulet_bbq = MakeDough AddBBQSauce AddCheese AddChicken AddOnion Bake
+veggie = MakeDough AddBase AddOliveOil AddCheese AddMushrooms AddBellPepper AddOnion AddBasil Bake
+caps1_only = MakeDough AddBase AddOliveOil AddGarlic

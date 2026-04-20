@@ -1,0 +1,4362 @@
+[
+  {
+    "_index": "packets-2026-04-17",
+    "_score": null,
+    "_source": {
+      "layers": {
+        "frame": {
+          "frame.section_number": "1",
+          "frame.interface_id": "0",
+          "frame.interface_id_tree": {
+            "frame.interface_name": "\\Device\\NPF_Loopback",
+            "frame.interface_description": "Adapter for loopback traffic capture"
+          },
+          "frame.encap_type": "15",
+          "frame.time": "2026-04-17T10:17:33.953809700Z",
+          "frame.time_utc": "2026-04-17T10:17:33.953809700Z",
+          "frame.time_epoch": "2026-04-17T10:17:33.953809700Z",
+          "frame.offset_shift": "0.000000000",
+          "frame.time_delta": "0.045038000",
+          "frame.time_relative": "102.335332700",
+          "frame.number": "16042",
+          "frame.len": "163",
+          "frame.cap_len": "163",
+          "frame.marked": "0",
+          "frame.ignored": "0",
+          "frame.protocols": "null:ip:udp:data",
+          "frame.encoding": "0",
+          "frame.coloring_rule.name": "UDP",
+          "frame.coloring_rule.string": "udp"
+        },
+        "null": {
+          "null.family": "2"
+        },
+        "ip": {
+          "ip.version": "4",
+          "ip.hdr_len": "20",
+          "ip.dsfield": "0x00",
+          "ip.dsfield_tree": {
+            "ip.dsfield.dscp": "0",
+            "ip.dsfield.ecn": "0"
+          },
+          "ip.len": "159",
+          "ip.id": "0xb4d8",
+          "ip.flags": "0x00",
+          "ip.flags_tree": {
+            "ip.flags.rb": "0",
+            "ip.flags.df": "0",
+            "ip.flags.mf": "0"
+          },
+          "ip.frag_offset": "0",
+          "ip.ttl": "128",
+          "ip.proto": "17",
+          "ip.checksum": "0x8773",
+          "ip.checksum.status": "2",
+          "ip.src": "127.0.0.1",
+          "ip.addr": "127.0.0.1",
+          "ip.src_host": "127.0.0.1",
+          "ip.host": "127.0.0.1",
+          "ip.dst": "127.0.0.1",
+          "ip.addr": "127.0.0.1",
+          "ip.dst_host": "127.0.0.1",
+          "ip.host": "127.0.0.1",
+          "ip.stream": "0"
+        },
+        "udp": {
+          "udp.srcport": "9001",
+          "udp.dstport": "9002",
+          "udp.port": "9001",
+          "udp.port": "9002",
+          "udp.length": "139",
+          "udp.checksum": "0xaca4",
+          "udp.checksum.status": "2",
+          "udp.stream": "12",
+          "udp.stream.pnum": "1",
+          "Timestamps": {
+            "udp.time_relative": "0.000000000",
+            "udp.time_delta": "0.000000000"
+          },
+          "udp.payload": "a1:68:41:6e:6e:6f:75:6e:63:65:a5:69:6e:6f:64:65:5f:61:64:64:72:d9:01:04:6e:31:32:37:2e:30:2e:30:2e:31:3a:39:30:30:31:6c:63:61:70:61:62:69:6c:69:74:69:65:73:81:69:4d:61:6b:65:44:6f:75:67:68:67:72:65:63:69:70:65:73:80:65:70:65:65:72:73:81:d9:01:04:6e:31:32:37:2e:30:2e:30:2e:31:3a:39:30:30:32:67:76:65:72:73:69:6f:6e:a2:67:63:6f:75:6e:74:65:72:01:6a:67:65:6e:65:72:61:74:69:6f:6e:1a:69:e2:08:bd"
+        },
+        "data": {
+          "data.data": "a1:68:41:6e:6e:6f:75:6e:63:65:a5:69:6e:6f:64:65:5f:61:64:64:72:d9:01:04:6e:31:32:37:2e:30:2e:30:2e:31:3a:39:30:30:31:6c:63:61:70:61:62:69:6c:69:74:69:65:73:81:69:4d:61:6b:65:44:6f:75:67:68:67:72:65:63:69:70:65:73:80:65:70:65:65:72:73:81:d9:01:04:6e:31:32:37:2e:30:2e:30:2e:31:3a:39:30:30:32:67:76:65:72:73:69:6f:6e:a2:67:63:6f:75:6e:74:65:72:01:6a:67:65:6e:65:72:61:74:69:6f:6e:1a:69:e2:08:bd",
+          "data.len": "131"
+        }
+      }
+    }
+  },
+  {
+    "_index": "packets-2026-04-17",
+    "_score": null,
+    "_source": {
+      "layers": {
+        "frame": {
+          "frame.section_number": "1",
+          "frame.interface_id": "0",
+          "frame.interface_id_tree": {
+            "frame.interface_name": "\\Device\\NPF_Loopback",
+            "frame.interface_description": "Adapter for loopback traffic capture"
+          },
+          "frame.encap_type": "15",
+          "frame.time": "2026-04-17T10:17:33.953863100Z",
+          "frame.time_utc": "2026-04-17T10:17:33.953863100Z",
+          "frame.time_epoch": "2026-04-17T10:17:33.953863100Z",
+          "frame.offset_shift": "0.000000000",
+          "frame.time_delta": "0.000053400",
+          "frame.time_delta_displayed": "0.000053400",
+          "frame.time_relative": "102.335386100",
+          "frame.number": "16043",
+          "frame.len": "191",
+          "frame.cap_len": "191",
+          "frame.marked": "0",
+          "frame.ignored": "0",
+          "frame.protocols": "null:ip:icmp:ip:udp:data",
+          "frame.encoding": "0",
+          "frame.coloring_rule.name": "ICMP errors",
+          "frame.coloring_rule.string": "icmp.type in { 3..5, 11 } || icmpv6.type in { 1..4 }"
+        },
+        "null": {
+          "null.family": "2"
+        },
+        "ip": {
+          "ip.version": "4",
+          "ip.hdr_len": "20",
+          "ip.dsfield": "0x00",
+          "ip.dsfield_tree": {
+            "ip.dsfield.dscp": "0",
+            "ip.dsfield.ecn": "0"
+          },
+          "ip.len": "187",
+          "ip.id": "0xb4d9",
+          "ip.flags": "0x00",
+          "ip.flags_tree": {
+            "ip.flags.rb": "0",
+            "ip.flags.df": "0",
+            "ip.flags.mf": "0"
+          },
+          "ip.frag_offset": "0",
+          "ip.ttl": "128",
+          "ip.proto": "1",
+          "ip.checksum": "0x8766",
+          "ip.checksum.status": "2",
+          "ip.src": "127.0.0.1",
+          "ip.addr": "127.0.0.1",
+          "ip.src_host": "127.0.0.1",
+          "ip.host": "127.0.0.1",
+          "ip.dst": "127.0.0.1",
+          "ip.addr": "127.0.0.1",
+          "ip.dst_host": "127.0.0.1",
+          "ip.host": "127.0.0.1",
+          "ip.stream": "0"
+        },
+        "icmp": {
+          "icmp.type": "3",
+          "icmp.type_tree": {
+            "_ws.expert": {
+              "icmp.type.error": "",
+              "_ws.expert.message": "Type indicates an error",
+              "_ws.expert.severity": "4194304",
+              "_ws.expert.group": "50331648"
+            }
+          },
+          "icmp.code": "3",
+          "icmp.checksum": "0xfb9b",
+          "icmp.checksum.status": "1",
+          "icmp.unused": "00:00:00:00",
+          "ip": {
+            "ip.version": "4",
+            "ip.hdr_len": "20",
+            "ip.dsfield": "0x00",
+            "ip.dsfield_tree": {
+              "ip.dsfield.dscp": "0",
+              "ip.dsfield.ecn": "0"
+            },
+            "ip.len": "159",
+            "ip.id": "0xb4d8",
+            "ip.flags": "0x00",
+            "ip.flags_tree": {
+              "ip.flags.rb": "0",
+              "ip.flags.df": "0",
+              "ip.flags.mf": "0"
+            },
+            "ip.frag_offset": "0",
+            "ip.ttl": "128",
+            "ip.proto": "17",
+            "ip.checksum": "0x8773",
+            "ip.checksum.status": "2",
+            "ip.src": "127.0.0.1",
+            "ip.addr": "127.0.0.1",
+            "ip.src_host": "127.0.0.1",
+            "ip.host": "127.0.0.1",
+            "ip.dst": "127.0.0.1",
+            "ip.addr": "127.0.0.1",
+            "ip.dst_host": "127.0.0.1",
+            "ip.host": "127.0.0.1",
+            "ip.stream": "0"
+          },
+          "udp": {
+            "udp.srcport": "9001",
+            "udp.dstport": "9002",
+            "udp.port": "9001",
+            "udp.port": "9002",
+            "udp.length": "139",
+            "udp.checksum": "0xaca4",
+            "udp.checksum.status": "2",
+            "udp.stream": "12",
+            "udp.payload": "a1:68:41:6e:6e:6f:75:6e:63:65:a5:69:6e:6f:64:65:5f:61:64:64:72:d9:01:04:6e:31:32:37:2e:30:2e:30:2e:31:3a:39:30:30:31:6c:63:61:70:61:62:69:6c:69:74:69:65:73:81:69:4d:61:6b:65:44:6f:75:67:68:67:72:65:63:69:70:65:73:80:65:70:65:65:72:73:81:d9:01:04:6e:31:32:37:2e:30:2e:30:2e:31:3a:39:30:30:32:67:76:65:72:73:69:6f:6e:a2:67:63:6f:75:6e:74:65:72:01:6a:67:65:6e:65:72:61:74:69:6f:6e:1a:69:e2:08:bd"
+          },
+          "data": {
+            "data.data": "a1:68:41:6e:6e:6f:75:6e:63:65:a5:69:6e:6f:64:65:5f:61:64:64:72:d9:01:04:6e:31:32:37:2e:30:2e:30:2e:31:3a:39:30:30:31:6c:63:61:70:61:62:69:6c:69:74:69:65:73:81:69:4d:61:6b:65:44:6f:75:67:68:67:72:65:63:69:70:65:73:80:65:70:65:65:72:73:81:d9:01:04:6e:31:32:37:2e:30:2e:30:2e:31:3a:39:30:30:32:67:76:65:72:73:69:6f:6e:a2:67:63:6f:75:6e:74:65:72:01:6a:67:65:6e:65:72:61:74:69:6f:6e:1a:69:e2:08:bd",
+            "data.len": "131"
+          }
+        }
+      }
+    }
+  },
+  {
+    "_index": "packets-2026-04-17",
+    "_score": null,
+    "_source": {
+      "layers": {
+        "frame": {
+          "frame.section_number": "1",
+          "frame.interface_id": "0",
+          "frame.interface_id_tree": {
+            "frame.interface_name": "\\Device\\NPF_Loopback",
+            "frame.interface_description": "Adapter for loopback traffic capture"
+          },
+          "frame.encap_type": "15",
+          "frame.time": "2026-04-17T10:17:35.952599300Z",
+          "frame.time_utc": "2026-04-17T10:17:35.952599300Z",
+          "frame.time_epoch": "2026-04-17T10:17:35.952599300Z",
+          "frame.offset_shift": "0.000000000",
+          "frame.time_delta": "0.089037600",
+          "frame.time_delta_displayed": "1.998736200",
+          "frame.time_relative": "104.334122300",
+          "frame.number": "16350",
+          "frame.len": "163",
+          "frame.cap_len": "163",
+          "frame.marked": "0",
+          "frame.ignored": "0",
+          "frame.protocols": "null:ip:udp:data",
+          "frame.encoding": "0",
+          "frame.coloring_rule.name": "UDP",
+          "frame.coloring_rule.string": "udp"
+        },
+        "null": {
+          "null.family": "2"
+        },
+        "ip": {
+          "ip.version": "4",
+          "ip.hdr_len": "20",
+          "ip.dsfield": "0x00",
+          "ip.dsfield_tree": {
+            "ip.dsfield.dscp": "0",
+            "ip.dsfield.ecn": "0"
+          },
+          "ip.len": "159",
+          "ip.id": "0xb60c",
+          "ip.flags": "0x00",
+          "ip.flags_tree": {
+            "ip.flags.rb": "0",
+            "ip.flags.df": "0",
+            "ip.flags.mf": "0"
+          },
+          "ip.frag_offset": "0",
+          "ip.ttl": "128",
+          "ip.proto": "17",
+          "ip.checksum": "0x863f",
+          "ip.checksum.status": "2",
+          "ip.src": "127.0.0.1",
+          "ip.addr": "127.0.0.1",
+          "ip.src_host": "127.0.0.1",
+          "ip.host": "127.0.0.1",
+          "ip.dst": "127.0.0.1",
+          "ip.addr": "127.0.0.1",
+          "ip.dst_host": "127.0.0.1",
+          "ip.host": "127.0.0.1",
+          "ip.stream": "0"
+        },
+        "udp": {
+          "udp.srcport": "9001",
+          "udp.dstport": "9002",
+          "udp.port": "9001",
+          "udp.port": "9002",
+          "udp.length": "139",
+          "udp.checksum": "0xaca4",
+          "udp.checksum.status": "2",
+          "udp.stream": "12",
+          "udp.stream.pnum": "2",
+          "Timestamps": {
+            "udp.time_relative": "1.998789600",
+            "udp.time_delta": "1.998789600"
+          },
+          "udp.payload": "a1:68:41:6e:6e:6f:75:6e:63:65:a5:69:6e:6f:64:65:5f:61:64:64:72:d9:01:04:6e:31:32:37:2e:30:2e:30:2e:31:3a:39:30:30:31:6c:63:61:70:61:62:69:6c:69:74:69:65:73:81:69:4d:61:6b:65:44:6f:75:67:68:67:72:65:63:69:70:65:73:80:65:70:65:65:72:73:81:d9:01:04:6e:31:32:37:2e:30:2e:30:2e:31:3a:39:30:30:32:67:76:65:72:73:69:6f:6e:a2:67:63:6f:75:6e:74:65:72:01:6a:67:65:6e:65:72:61:74:69:6f:6e:1a:69:e2:08:bd"
+        },
+        "data": {
+          "data.data": "a1:68:41:6e:6e:6f:75:6e:63:65:a5:69:6e:6f:64:65:5f:61:64:64:72:d9:01:04:6e:31:32:37:2e:30:2e:30:2e:31:3a:39:30:30:31:6c:63:61:70:61:62:69:6c:69:74:69:65:73:81:69:4d:61:6b:65:44:6f:75:67:68:67:72:65:63:69:70:65:73:80:65:70:65:65:72:73:81:d9:01:04:6e:31:32:37:2e:30:2e:30:2e:31:3a:39:30:30:32:67:76:65:72:73:69:6f:6e:a2:67:63:6f:75:6e:74:65:72:01:6a:67:65:6e:65:72:61:74:69:6f:6e:1a:69:e2:08:bd",
+          "data.len": "131"
+        }
+      }
+    }
+  },
+  {
+    "_index": "packets-2026-04-17",
+    "_score": null,
+    "_source": {
+      "layers": {
+        "frame": {
+          "frame.section_number": "1",
+          "frame.interface_id": "0",
+          "frame.interface_id_tree": {
+            "frame.interface_name": "\\Device\\NPF_Loopback",
+            "frame.interface_description": "Adapter for loopback traffic capture"
+          },
+          "frame.encap_type": "15",
+          "frame.time": "2026-04-17T10:17:35.952628500Z",
+          "frame.time_utc": "2026-04-17T10:17:35.952628500Z",
+          "frame.time_epoch": "2026-04-17T10:17:35.952628500Z",
+          "frame.offset_shift": "0.000000000",
+          "frame.time_delta": "0.000029200",
+          "frame.time_delta_displayed": "0.000029200",
+          "frame.time_relative": "104.334151500",
+          "frame.number": "16351",
+          "frame.len": "191",
+          "frame.cap_len": "191",
+          "frame.marked": "0",
+          "frame.ignored": "0",
+          "frame.protocols": "null:ip:icmp:ip:udp:data",
+          "frame.encoding": "0",
+          "frame.coloring_rule.name": "ICMP errors",
+          "frame.coloring_rule.string": "icmp.type in { 3..5, 11 } || icmpv6.type in { 1..4 }"
+        },
+        "null": {
+          "null.family": "2"
+        },
+        "ip": {
+          "ip.version": "4",
+          "ip.hdr_len": "20",
+          "ip.dsfield": "0x00",
+          "ip.dsfield_tree": {
+            "ip.dsfield.dscp": "0",
+            "ip.dsfield.ecn": "0"
+          },
+          "ip.len": "187",
+          "ip.id": "0xb60d",
+          "ip.flags": "0x00",
+          "ip.flags_tree": {
+            "ip.flags.rb": "0",
+            "ip.flags.df": "0",
+            "ip.flags.mf": "0"
+          },
+          "ip.frag_offset": "0",
+          "ip.ttl": "128",
+          "ip.proto": "1",
+          "ip.checksum": "0x8632",
+          "ip.checksum.status": "2",
+          "ip.src": "127.0.0.1",
+          "ip.addr": "127.0.0.1",
+          "ip.src_host": "127.0.0.1",
+          "ip.host": "127.0.0.1",
+          "ip.dst": "127.0.0.1",
+          "ip.addr": "127.0.0.1",
+          "ip.dst_host": "127.0.0.1",
+          "ip.host": "127.0.0.1",
+          "ip.stream": "0"
+        },
+        "icmp": {
+          "icmp.type": "3",
+          "icmp.type_tree": {
+            "_ws.expert": {
+              "icmp.type.error": "",
+              "_ws.expert.message": "Type indicates an error",
+              "_ws.expert.severity": "4194304",
+              "_ws.expert.group": "50331648"
+            }
+          },
+          "icmp.code": "3",
+          "icmp.checksum": "0xfb9b",
+          "icmp.checksum.status": "1",
+          "icmp.unused": "00:00:00:00",
+          "ip": {
+            "ip.version": "4",
+            "ip.hdr_len": "20",
+            "ip.dsfield": "0x00",
+            "ip.dsfield_tree": {
+              "ip.dsfield.dscp": "0",
+              "ip.dsfield.ecn": "0"
+            },
+            "ip.len": "159",
+            "ip.id": "0xb60c",
+            "ip.flags": "0x00",
+            "ip.flags_tree": {
+              "ip.flags.rb": "0",
+              "ip.flags.df": "0",
+              "ip.flags.mf": "0"
+            },
+            "ip.frag_offset": "0",
+            "ip.ttl": "128",
+            "ip.proto": "17",
+            "ip.checksum": "0x863f",
+            "ip.checksum.status": "2",
+            "ip.src": "127.0.0.1",
+            "ip.addr": "127.0.0.1",
+            "ip.src_host": "127.0.0.1",
+            "ip.host": "127.0.0.1",
+            "ip.dst": "127.0.0.1",
+            "ip.addr": "127.0.0.1",
+            "ip.dst_host": "127.0.0.1",
+            "ip.host": "127.0.0.1",
+            "ip.stream": "0"
+          },
+          "udp": {
+            "udp.srcport": "9001",
+            "udp.dstport": "9002",
+            "udp.port": "9001",
+            "udp.port": "9002",
+            "udp.length": "139",
+            "udp.checksum": "0xaca4",
+            "udp.checksum.status": "2",
+            "udp.stream": "12",
+            "udp.payload": "a1:68:41:6e:6e:6f:75:6e:63:65:a5:69:6e:6f:64:65:5f:61:64:64:72:d9:01:04:6e:31:32:37:2e:30:2e:30:2e:31:3a:39:30:30:31:6c:63:61:70:61:62:69:6c:69:74:69:65:73:81:69:4d:61:6b:65:44:6f:75:67:68:67:72:65:63:69:70:65:73:80:65:70:65:65:72:73:81:d9:01:04:6e:31:32:37:2e:30:2e:30:2e:31:3a:39:30:30:32:67:76:65:72:73:69:6f:6e:a2:67:63:6f:75:6e:74:65:72:01:6a:67:65:6e:65:72:61:74:69:6f:6e:1a:69:e2:08:bd"
+          },
+          "data": {
+            "data.data": "a1:68:41:6e:6e:6f:75:6e:63:65:a5:69:6e:6f:64:65:5f:61:64:64:72:d9:01:04:6e:31:32:37:2e:30:2e:30:2e:31:3a:39:30:30:31:6c:63:61:70:61:62:69:6c:69:74:69:65:73:81:69:4d:61:6b:65:44:6f:75:67:68:67:72:65:63:69:70:65:73:80:65:70:65:65:72:73:81:d9:01:04:6e:31:32:37:2e:30:2e:30:2e:31:3a:39:30:30:32:67:76:65:72:73:69:6f:6e:a2:67:63:6f:75:6e:74:65:72:01:6a:67:65:6e:65:72:61:74:69:6f:6e:1a:69:e2:08:bd",
+            "data.len": "131"
+          }
+        }
+      }
+    }
+  },
+  {
+    "_index": "packets-2026-04-17",
+    "_score": null,
+    "_source": {
+      "layers": {
+        "frame": {
+          "frame.section_number": "1",
+          "frame.interface_id": "0",
+          "frame.interface_id_tree": {
+            "frame.interface_name": "\\Device\\NPF_Loopback",
+            "frame.interface_description": "Adapter for loopback traffic capture"
+          },
+          "frame.encap_type": "15",
+          "frame.time": "2026-04-17T10:17:37.956700600Z",
+          "frame.time_utc": "2026-04-17T10:17:37.956700600Z",
+          "frame.time_epoch": "2026-04-17T10:17:37.956700600Z",
+          "frame.offset_shift": "0.000000000",
+          "frame.time_delta": "0.028013900",
+          "frame.time_delta_displayed": "2.004072100",
+          "frame.time_relative": "106.338223600",
+          "frame.number": "16675",
+          "frame.len": "163",
+          "frame.cap_len": "163",
+          "frame.marked": "0",
+          "frame.ignored": "0",
+          "frame.protocols": "null:ip:udp:data",
+          "frame.encoding": "0",
+          "frame.coloring_rule.name": "UDP",
+          "frame.coloring_rule.string": "udp"
+        },
+        "null": {
+          "null.family": "2"
+        },
+        "ip": {
+          "ip.version": "4",
+          "ip.hdr_len": "20",
+          "ip.dsfield": "0x00",
+          "ip.dsfield_tree": {
+            "ip.dsfield.dscp": "0",
+            "ip.dsfield.ecn": "0"
+          },
+          "ip.len": "159",
+          "ip.id": "0xb751",
+          "ip.flags": "0x00",
+          "ip.flags_tree": {
+            "ip.flags.rb": "0",
+            "ip.flags.df": "0",
+            "ip.flags.mf": "0"
+          },
+          "ip.frag_offset": "0",
+          "ip.ttl": "128",
+          "ip.proto": "17",
+          "ip.checksum": "0x84fa",
+          "ip.checksum.status": "2",
+          "ip.src": "127.0.0.1",
+          "ip.addr": "127.0.0.1",
+          "ip.src_host": "127.0.0.1",
+          "ip.host": "127.0.0.1",
+          "ip.dst": "127.0.0.1",
+          "ip.addr": "127.0.0.1",
+          "ip.dst_host": "127.0.0.1",
+          "ip.host": "127.0.0.1",
+          "ip.stream": "0"
+        },
+        "udp": {
+          "udp.srcport": "9001",
+          "udp.dstport": "9002",
+          "udp.port": "9001",
+          "udp.port": "9002",
+          "udp.length": "139",
+          "udp.checksum": "0xaca4",
+          "udp.checksum.status": "2",
+          "udp.stream": "12",
+          "udp.stream.pnum": "3",
+          "Timestamps": {
+            "udp.time_relative": "4.002890900",
+            "udp.time_delta": "2.004101300"
+          },
+          "udp.payload": "a1:68:41:6e:6e:6f:75:6e:63:65:a5:69:6e:6f:64:65:5f:61:64:64:72:d9:01:04:6e:31:32:37:2e:30:2e:30:2e:31:3a:39:30:30:31:6c:63:61:70:61:62:69:6c:69:74:69:65:73:81:69:4d:61:6b:65:44:6f:75:67:68:67:72:65:63:69:70:65:73:80:65:70:65:65:72:73:81:d9:01:04:6e:31:32:37:2e:30:2e:30:2e:31:3a:39:30:30:32:67:76:65:72:73:69:6f:6e:a2:67:63:6f:75:6e:74:65:72:01:6a:67:65:6e:65:72:61:74:69:6f:6e:1a:69:e2:08:bd"
+        },
+        "data": {
+          "data.data": "a1:68:41:6e:6e:6f:75:6e:63:65:a5:69:6e:6f:64:65:5f:61:64:64:72:d9:01:04:6e:31:32:37:2e:30:2e:30:2e:31:3a:39:30:30:31:6c:63:61:70:61:62:69:6c:69:74:69:65:73:81:69:4d:61:6b:65:44:6f:75:67:68:67:72:65:63:69:70:65:73:80:65:70:65:65:72:73:81:d9:01:04:6e:31:32:37:2e:30:2e:30:2e:31:3a:39:30:30:32:67:76:65:72:73:69:6f:6e:a2:67:63:6f:75:6e:74:65:72:01:6a:67:65:6e:65:72:61:74:69:6f:6e:1a:69:e2:08:bd",
+          "data.len": "131"
+        }
+      }
+    }
+  },
+  {
+    "_index": "packets-2026-04-17",
+    "_score": null,
+    "_source": {
+      "layers": {
+        "frame": {
+          "frame.section_number": "1",
+          "frame.interface_id": "0",
+          "frame.interface_id_tree": {
+            "frame.interface_name": "\\Device\\NPF_Loopback",
+            "frame.interface_description": "Adapter for loopback traffic capture"
+          },
+          "frame.encap_type": "15",
+          "frame.time": "2026-04-17T10:17:37.956849000Z",
+          "frame.time_utc": "2026-04-17T10:17:37.956849000Z",
+          "frame.time_epoch": "2026-04-17T10:17:37.956849000Z",
+          "frame.offset_shift": "0.000000000",
+          "frame.time_delta": "0.000148400",
+          "frame.time_delta_displayed": "0.000148400",
+          "frame.time_relative": "106.338372000",
+          "frame.number": "16676",
+          "frame.len": "191",
+          "frame.cap_len": "191",
+          "frame.marked": "0",
+          "frame.ignored": "0",
+          "frame.protocols": "null:ip:icmp:ip:udp:data",
+          "frame.encoding": "0",
+          "frame.coloring_rule.name": "ICMP errors",
+          "frame.coloring_rule.string": "icmp.type in { 3..5, 11 } || icmpv6.type in { 1..4 }"
+        },
+        "null": {
+          "null.family": "2"
+        },
+        "ip": {
+          "ip.version": "4",
+          "ip.hdr_len": "20",
+          "ip.dsfield": "0x00",
+          "ip.dsfield_tree": {
+            "ip.dsfield.dscp": "0",
+            "ip.dsfield.ecn": "0"
+          },
+          "ip.len": "187",
+          "ip.id": "0xb752",
+          "ip.flags": "0x00",
+          "ip.flags_tree": {
+            "ip.flags.rb": "0",
+            "ip.flags.df": "0",
+            "ip.flags.mf": "0"
+          },
+          "ip.frag_offset": "0",
+          "ip.ttl": "128",
+          "ip.proto": "1",
+          "ip.checksum": "0x84ed",
+          "ip.checksum.status": "2",
+          "ip.src": "127.0.0.1",
+          "ip.addr": "127.0.0.1",
+          "ip.src_host": "127.0.0.1",
+          "ip.host": "127.0.0.1",
+          "ip.dst": "127.0.0.1",
+          "ip.addr": "127.0.0.1",
+          "ip.dst_host": "127.0.0.1",
+          "ip.host": "127.0.0.1",
+          "ip.stream": "0"
+        },
+        "icmp": {
+          "icmp.type": "3",
+          "icmp.type_tree": {
+            "_ws.expert": {
+              "icmp.type.error": "",
+              "_ws.expert.message": "Type indicates an error",
+              "_ws.expert.severity": "4194304",
+              "_ws.expert.group": "50331648"
+            }
+          },
+          "icmp.code": "3",
+          "icmp.checksum": "0xfb9b",
+          "icmp.checksum.status": "1",
+          "icmp.unused": "00:00:00:00",
+          "ip": {
+            "ip.version": "4",
+            "ip.hdr_len": "20",
+            "ip.dsfield": "0x00",
+            "ip.dsfield_tree": {
+              "ip.dsfield.dscp": "0",
+              "ip.dsfield.ecn": "0"
+            },
+            "ip.len": "159",
+            "ip.id": "0xb751",
+            "ip.flags": "0x00",
+            "ip.flags_tree": {
+              "ip.flags.rb": "0",
+              "ip.flags.df": "0",
+              "ip.flags.mf": "0"
+            },
+            "ip.frag_offset": "0",
+            "ip.ttl": "128",
+            "ip.proto": "17",
+            "ip.checksum": "0x84fa",
+            "ip.checksum.status": "2",
+            "ip.src": "127.0.0.1",
+            "ip.addr": "127.0.0.1",
+            "ip.src_host": "127.0.0.1",
+            "ip.host": "127.0.0.1",
+            "ip.dst": "127.0.0.1",
+            "ip.addr": "127.0.0.1",
+            "ip.dst_host": "127.0.0.1",
+            "ip.host": "127.0.0.1",
+            "ip.stream": "0"
+          },
+          "udp": {
+            "udp.srcport": "9001",
+            "udp.dstport": "9002",
+            "udp.port": "9001",
+            "udp.port": "9002",
+            "udp.length": "139",
+            "udp.checksum": "0xaca4",
+            "udp.checksum.status": "2",
+            "udp.stream": "12",
+            "udp.payload": "a1:68:41:6e:6e:6f:75:6e:63:65:a5:69:6e:6f:64:65:5f:61:64:64:72:d9:01:04:6e:31:32:37:2e:30:2e:30:2e:31:3a:39:30:30:31:6c:63:61:70:61:62:69:6c:69:74:69:65:73:81:69:4d:61:6b:65:44:6f:75:67:68:67:72:65:63:69:70:65:73:80:65:70:65:65:72:73:81:d9:01:04:6e:31:32:37:2e:30:2e:30:2e:31:3a:39:30:30:32:67:76:65:72:73:69:6f:6e:a2:67:63:6f:75:6e:74:65:72:01:6a:67:65:6e:65:72:61:74:69:6f:6e:1a:69:e2:08:bd"
+          },
+          "data": {
+            "data.data": "a1:68:41:6e:6e:6f:75:6e:63:65:a5:69:6e:6f:64:65:5f:61:64:64:72:d9:01:04:6e:31:32:37:2e:30:2e:30:2e:31:3a:39:30:30:31:6c:63:61:70:61:62:69:6c:69:74:69:65:73:81:69:4d:61:6b:65:44:6f:75:67:68:67:72:65:63:69:70:65:73:80:65:70:65:65:72:73:81:d9:01:04:6e:31:32:37:2e:30:2e:30:2e:31:3a:39:30:30:32:67:76:65:72:73:69:6f:6e:a2:67:63:6f:75:6e:74:65:72:01:6a:67:65:6e:65:72:61:74:69:6f:6e:1a:69:e2:08:bd",
+            "data.len": "131"
+          }
+        }
+      }
+    }
+  },
+  {
+    "_index": "packets-2026-04-17",
+    "_score": null,
+    "_source": {
+      "layers": {
+        "frame": {
+          "frame.section_number": "1",
+          "frame.interface_id": "0",
+          "frame.interface_id_tree": {
+            "frame.interface_name": "\\Device\\NPF_Loopback",
+            "frame.interface_description": "Adapter for loopback traffic capture"
+          },
+          "frame.encap_type": "15",
+          "frame.time": "2026-04-17T10:17:39.945987700Z",
+          "frame.time_utc": "2026-04-17T10:17:39.945987700Z",
+          "frame.time_epoch": "2026-04-17T10:17:39.945987700Z",
+          "frame.offset_shift": "0.000000000",
+          "frame.time_delta": "0.056915300",
+          "frame.time_delta_displayed": "1.989138700",
+          "frame.time_relative": "108.327510700",
+          "frame.number": "16983",
+          "frame.len": "163",
+          "frame.cap_len": "163",
+          "frame.marked": "0",
+          "frame.ignored": "0",
+          "frame.protocols": "null:ip:udp:data",
+          "frame.encoding": "0",
+          "frame.coloring_rule.name": "UDP",
+          "frame.coloring_rule.string": "udp"
+        },
+        "null": {
+          "null.family": "2"
+        },
+        "ip": {
+          "ip.version": "4",
+          "ip.hdr_len": "20",
+          "ip.dsfield": "0x00",
+          "ip.dsfield_tree": {
+            "ip.dsfield.dscp": "0",
+            "ip.dsfield.ecn": "0"
+          },
+          "ip.len": "159",
+          "ip.id": "0xb885",
+          "ip.flags": "0x00",
+          "ip.flags_tree": {
+            "ip.flags.rb": "0",
+            "ip.flags.df": "0",
+            "ip.flags.mf": "0"
+          },
+          "ip.frag_offset": "0",
+          "ip.ttl": "128",
+          "ip.proto": "17",
+          "ip.checksum": "0x83c6",
+          "ip.checksum.status": "2",
+          "ip.src": "127.0.0.1",
+          "ip.addr": "127.0.0.1",
+          "ip.src_host": "127.0.0.1",
+          "ip.host": "127.0.0.1",
+          "ip.dst": "127.0.0.1",
+          "ip.addr": "127.0.0.1",
+          "ip.dst_host": "127.0.0.1",
+          "ip.host": "127.0.0.1",
+          "ip.stream": "0"
+        },
+        "udp": {
+          "udp.srcport": "9001",
+          "udp.dstport": "9002",
+          "udp.port": "9001",
+          "udp.port": "9002",
+          "udp.length": "139",
+          "udp.checksum": "0xaca4",
+          "udp.checksum.status": "2",
+          "udp.stream": "12",
+          "udp.stream.pnum": "4",
+          "Timestamps": {
+            "udp.time_relative": "5.992178000",
+            "udp.time_delta": "1.989287100"
+          },
+          "udp.payload": "a1:68:41:6e:6e:6f:75:6e:63:65:a5:69:6e:6f:64:65:5f:61:64:64:72:d9:01:04:6e:31:32:37:2e:30:2e:30:2e:31:3a:39:30:30:31:6c:63:61:70:61:62:69:6c:69:74:69:65:73:81:69:4d:61:6b:65:44:6f:75:67:68:67:72:65:63:69:70:65:73:80:65:70:65:65:72:73:81:d9:01:04:6e:31:32:37:2e:30:2e:30:2e:31:3a:39:30:30:32:67:76:65:72:73:69:6f:6e:a2:67:63:6f:75:6e:74:65:72:01:6a:67:65:6e:65:72:61:74:69:6f:6e:1a:69:e2:08:bd"
+        },
+        "data": {
+          "data.data": "a1:68:41:6e:6e:6f:75:6e:63:65:a5:69:6e:6f:64:65:5f:61:64:64:72:d9:01:04:6e:31:32:37:2e:30:2e:30:2e:31:3a:39:30:30:31:6c:63:61:70:61:62:69:6c:69:74:69:65:73:81:69:4d:61:6b:65:44:6f:75:67:68:67:72:65:63:69:70:65:73:80:65:70:65:65:72:73:81:d9:01:04:6e:31:32:37:2e:30:2e:30:2e:31:3a:39:30:30:32:67:76:65:72:73:69:6f:6e:a2:67:63:6f:75:6e:74:65:72:01:6a:67:65:6e:65:72:61:74:69:6f:6e:1a:69:e2:08:bd",
+          "data.len": "131"
+        }
+      }
+    }
+  },
+  {
+    "_index": "packets-2026-04-17",
+    "_score": null,
+    "_source": {
+      "layers": {
+        "frame": {
+          "frame.section_number": "1",
+          "frame.interface_id": "0",
+          "frame.interface_id_tree": {
+            "frame.interface_name": "\\Device\\NPF_Loopback",
+            "frame.interface_description": "Adapter for loopback traffic capture"
+          },
+          "frame.encap_type": "15",
+          "frame.time": "2026-04-17T10:17:39.946053600Z",
+          "frame.time_utc": "2026-04-17T10:17:39.946053600Z",
+          "frame.time_epoch": "2026-04-17T10:17:39.946053600Z",
+          "frame.offset_shift": "0.000000000",
+          "frame.time_delta": "0.000065900",
+          "frame.time_delta_displayed": "0.000065900",
+          "frame.time_relative": "108.327576600",
+          "frame.number": "16984",
+          "frame.len": "191",
+          "frame.cap_len": "191",
+          "frame.marked": "0",
+          "frame.ignored": "0",
+          "frame.protocols": "null:ip:icmp:ip:udp:data",
+          "frame.encoding": "0",
+          "frame.coloring_rule.name": "ICMP errors",
+          "frame.coloring_rule.string": "icmp.type in { 3..5, 11 } || icmpv6.type in { 1..4 }"
+        },
+        "null": {
+          "null.family": "2"
+        },
+        "ip": {
+          "ip.version": "4",
+          "ip.hdr_len": "20",
+          "ip.dsfield": "0x00",
+          "ip.dsfield_tree": {
+            "ip.dsfield.dscp": "0",
+            "ip.dsfield.ecn": "0"
+          },
+          "ip.len": "187",
+          "ip.id": "0xb886",
+          "ip.flags": "0x00",
+          "ip.flags_tree": {
+            "ip.flags.rb": "0",
+            "ip.flags.df": "0",
+            "ip.flags.mf": "0"
+          },
+          "ip.frag_offset": "0",
+          "ip.ttl": "128",
+          "ip.proto": "1",
+          "ip.checksum": "0x83b9",
+          "ip.checksum.status": "2",
+          "ip.src": "127.0.0.1",
+          "ip.addr": "127.0.0.1",
+          "ip.src_host": "127.0.0.1",
+          "ip.host": "127.0.0.1",
+          "ip.dst": "127.0.0.1",
+          "ip.addr": "127.0.0.1",
+          "ip.dst_host": "127.0.0.1",
+          "ip.host": "127.0.0.1",
+          "ip.stream": "0"
+        },
+        "icmp": {
+          "icmp.type": "3",
+          "icmp.type_tree": {
+            "_ws.expert": {
+              "icmp.type.error": "",
+              "_ws.expert.message": "Type indicates an error",
+              "_ws.expert.severity": "4194304",
+              "_ws.expert.group": "50331648"
+            }
+          },
+          "icmp.code": "3",
+          "icmp.checksum": "0xfb9b",
+          "icmp.checksum.status": "1",
+          "icmp.unused": "00:00:00:00",
+          "ip": {
+            "ip.version": "4",
+            "ip.hdr_len": "20",
+            "ip.dsfield": "0x00",
+            "ip.dsfield_tree": {
+              "ip.dsfield.dscp": "0",
+              "ip.dsfield.ecn": "0"
+            },
+            "ip.len": "159",
+            "ip.id": "0xb885",
+            "ip.flags": "0x00",
+            "ip.flags_tree": {
+              "ip.flags.rb": "0",
+              "ip.flags.df": "0",
+              "ip.flags.mf": "0"
+            },
+            "ip.frag_offset": "0",
+            "ip.ttl": "128",
+            "ip.proto": "17",
+            "ip.checksum": "0x83c6",
+            "ip.checksum.status": "2",
+            "ip.src": "127.0.0.1",
+            "ip.addr": "127.0.0.1",
+            "ip.src_host": "127.0.0.1",
+            "ip.host": "127.0.0.1",
+            "ip.dst": "127.0.0.1",
+            "ip.addr": "127.0.0.1",
+            "ip.dst_host": "127.0.0.1",
+            "ip.host": "127.0.0.1",
+            "ip.stream": "0"
+          },
+          "udp": {
+            "udp.srcport": "9001",
+            "udp.dstport": "9002",
+            "udp.port": "9001",
+            "udp.port": "9002",
+            "udp.length": "139",
+            "udp.checksum": "0xaca4",
+            "udp.checksum.status": "2",
+            "udp.stream": "12",
+            "udp.payload": "a1:68:41:6e:6e:6f:75:6e:63:65:a5:69:6e:6f:64:65:5f:61:64:64:72:d9:01:04:6e:31:32:37:2e:30:2e:30:2e:31:3a:39:30:30:31:6c:63:61:70:61:62:69:6c:69:74:69:65:73:81:69:4d:61:6b:65:44:6f:75:67:68:67:72:65:63:69:70:65:73:80:65:70:65:65:72:73:81:d9:01:04:6e:31:32:37:2e:30:2e:30:2e:31:3a:39:30:30:32:67:76:65:72:73:69:6f:6e:a2:67:63:6f:75:6e:74:65:72:01:6a:67:65:6e:65:72:61:74:69:6f:6e:1a:69:e2:08:bd"
+          },
+          "data": {
+            "data.data": "a1:68:41:6e:6e:6f:75:6e:63:65:a5:69:6e:6f:64:65:5f:61:64:64:72:d9:01:04:6e:31:32:37:2e:30:2e:30:2e:31:3a:39:30:30:31:6c:63:61:70:61:62:69:6c:69:74:69:65:73:81:69:4d:61:6b:65:44:6f:75:67:68:67:72:65:63:69:70:65:73:80:65:70:65:65:72:73:81:d9:01:04:6e:31:32:37:2e:30:2e:30:2e:31:3a:39:30:30:32:67:76:65:72:73:69:6f:6e:a2:67:63:6f:75:6e:74:65:72:01:6a:67:65:6e:65:72:61:74:69:6f:6e:1a:69:e2:08:bd",
+            "data.len": "131"
+          }
+        }
+      }
+    }
+  },
+  {
+    "_index": "packets-2026-04-17",
+    "_score": null,
+    "_source": {
+      "layers": {
+        "frame": {
+          "frame.section_number": "1",
+          "frame.interface_id": "0",
+          "frame.interface_id_tree": {
+            "frame.interface_name": "\\Device\\NPF_Loopback",
+            "frame.interface_description": "Adapter for loopback traffic capture"
+          },
+          "frame.encap_type": "15",
+          "frame.time": "2026-04-17T10:17:41.945484400Z",
+          "frame.time_utc": "2026-04-17T10:17:41.945484400Z",
+          "frame.time_epoch": "2026-04-17T10:17:41.945484400Z",
+          "frame.offset_shift": "0.000000000",
+          "frame.time_delta": "0.005274700",
+          "frame.time_delta_displayed": "1.999430800",
+          "frame.time_relative": "110.327007400",
+          "frame.number": "17304",
+          "frame.len": "163",
+          "frame.cap_len": "163",
+          "frame.marked": "0",
+          "frame.ignored": "0",
+          "frame.protocols": "null:ip:udp:data",
+          "frame.encoding": "0",
+          "frame.coloring_rule.name": "UDP",
+          "frame.coloring_rule.string": "udp"
+        },
+        "null": {
+          "null.family": "2"
+        },
+        "ip": {
+          "ip.version": "4",
+          "ip.hdr_len": "20",
+          "ip.dsfield": "0x00",
+          "ip.dsfield_tree": {
+            "ip.dsfield.dscp": "0",
+            "ip.dsfield.ecn": "0"
+          },
+          "ip.len": "159",
+          "ip.id": "0xb9c6",
+          "ip.flags": "0x00",
+          "ip.flags_tree": {
+            "ip.flags.rb": "0",
+            "ip.flags.df": "0",
+            "ip.flags.mf": "0"
+          },
+          "ip.frag_offset": "0",
+          "ip.ttl": "128",
+          "ip.proto": "17",
+          "ip.checksum": "0x8285",
+          "ip.checksum.status": "2",
+          "ip.src": "127.0.0.1",
+          "ip.addr": "127.0.0.1",
+          "ip.src_host": "127.0.0.1",
+          "ip.host": "127.0.0.1",
+          "ip.dst": "127.0.0.1",
+          "ip.addr": "127.0.0.1",
+          "ip.dst_host": "127.0.0.1",
+          "ip.host": "127.0.0.1",
+          "ip.stream": "0"
+        },
+        "udp": {
+          "udp.srcport": "9001",
+          "udp.dstport": "9002",
+          "udp.port": "9001",
+          "udp.port": "9002",
+          "udp.length": "139",
+          "udp.checksum": "0xaca4",
+          "udp.checksum.status": "2",
+          "udp.stream": "12",
+          "udp.stream.pnum": "5",
+          "Timestamps": {
+            "udp.time_relative": "7.991674700",
+            "udp.time_delta": "1.999496700"
+          },
+          "udp.payload": "a1:68:41:6e:6e:6f:75:6e:63:65:a5:69:6e:6f:64:65:5f:61:64:64:72:d9:01:04:6e:31:32:37:2e:30:2e:30:2e:31:3a:39:30:30:31:6c:63:61:70:61:62:69:6c:69:74:69:65:73:81:69:4d:61:6b:65:44:6f:75:67:68:67:72:65:63:69:70:65:73:80:65:70:65:65:72:73:81:d9:01:04:6e:31:32:37:2e:30:2e:30:2e:31:3a:39:30:30:32:67:76:65:72:73:69:6f:6e:a2:67:63:6f:75:6e:74:65:72:01:6a:67:65:6e:65:72:61:74:69:6f:6e:1a:69:e2:08:bd"
+        },
+        "data": {
+          "data.data": "a1:68:41:6e:6e:6f:75:6e:63:65:a5:69:6e:6f:64:65:5f:61:64:64:72:d9:01:04:6e:31:32:37:2e:30:2e:30:2e:31:3a:39:30:30:31:6c:63:61:70:61:62:69:6c:69:74:69:65:73:81:69:4d:61:6b:65:44:6f:75:67:68:67:72:65:63:69:70:65:73:80:65:70:65:65:72:73:81:d9:01:04:6e:31:32:37:2e:30:2e:30:2e:31:3a:39:30:30:32:67:76:65:72:73:69:6f:6e:a2:67:63:6f:75:6e:74:65:72:01:6a:67:65:6e:65:72:61:74:69:6f:6e:1a:69:e2:08:bd",
+          "data.len": "131"
+        }
+      }
+    }
+  },
+  {
+    "_index": "packets-2026-04-17",
+    "_score": null,
+    "_source": {
+      "layers": {
+        "frame": {
+          "frame.section_number": "1",
+          "frame.interface_id": "0",
+          "frame.interface_id_tree": {
+            "frame.interface_name": "\\Device\\NPF_Loopback",
+            "frame.interface_description": "Adapter for loopback traffic capture"
+          },
+          "frame.encap_type": "15",
+          "frame.time": "2026-04-17T10:17:41.945545000Z",
+          "frame.time_utc": "2026-04-17T10:17:41.945545000Z",
+          "frame.time_epoch": "2026-04-17T10:17:41.945545000Z",
+          "frame.offset_shift": "0.000000000",
+          "frame.time_delta": "0.000060600",
+          "frame.time_delta_displayed": "0.000060600",
+          "frame.time_relative": "110.327068000",
+          "frame.number": "17305",
+          "frame.len": "191",
+          "frame.cap_len": "191",
+          "frame.marked": "0",
+          "frame.ignored": "0",
+          "frame.protocols": "null:ip:icmp:ip:udp:data",
+          "frame.encoding": "0",
+          "frame.coloring_rule.name": "ICMP errors",
+          "frame.coloring_rule.string": "icmp.type in { 3..5, 11 } || icmpv6.type in { 1..4 }"
+        },
+        "null": {
+          "null.family": "2"
+        },
+        "ip": {
+          "ip.version": "4",
+          "ip.hdr_len": "20",
+          "ip.dsfield": "0x00",
+          "ip.dsfield_tree": {
+            "ip.dsfield.dscp": "0",
+            "ip.dsfield.ecn": "0"
+          },
+          "ip.len": "187",
+          "ip.id": "0xb9c7",
+          "ip.flags": "0x00",
+          "ip.flags_tree": {
+            "ip.flags.rb": "0",
+            "ip.flags.df": "0",
+            "ip.flags.mf": "0"
+          },
+          "ip.frag_offset": "0",
+          "ip.ttl": "128",
+          "ip.proto": "1",
+          "ip.checksum": "0x8278",
+          "ip.checksum.status": "2",
+          "ip.src": "127.0.0.1",
+          "ip.addr": "127.0.0.1",
+          "ip.src_host": "127.0.0.1",
+          "ip.host": "127.0.0.1",
+          "ip.dst": "127.0.0.1",
+          "ip.addr": "127.0.0.1",
+          "ip.dst_host": "127.0.0.1",
+          "ip.host": "127.0.0.1",
+          "ip.stream": "0"
+        },
+        "icmp": {
+          "icmp.type": "3",
+          "icmp.type_tree": {
+            "_ws.expert": {
+              "icmp.type.error": "",
+              "_ws.expert.message": "Type indicates an error",
+              "_ws.expert.severity": "4194304",
+              "_ws.expert.group": "50331648"
+            }
+          },
+          "icmp.code": "3",
+          "icmp.checksum": "0xfb9b",
+          "icmp.checksum.status": "1",
+          "icmp.unused": "00:00:00:00",
+          "ip": {
+            "ip.version": "4",
+            "ip.hdr_len": "20",
+            "ip.dsfield": "0x00",
+            "ip.dsfield_tree": {
+              "ip.dsfield.dscp": "0",
+              "ip.dsfield.ecn": "0"
+            },
+            "ip.len": "159",
+            "ip.id": "0xb9c6",
+            "ip.flags": "0x00",
+            "ip.flags_tree": {
+              "ip.flags.rb": "0",
+              "ip.flags.df": "0",
+              "ip.flags.mf": "0"
+            },
+            "ip.frag_offset": "0",
+            "ip.ttl": "128",
+            "ip.proto": "17",
+            "ip.checksum": "0x8285",
+            "ip.checksum.status": "2",
+            "ip.src": "127.0.0.1",
+            "ip.addr": "127.0.0.1",
+            "ip.src_host": "127.0.0.1",
+            "ip.host": "127.0.0.1",
+            "ip.dst": "127.0.0.1",
+            "ip.addr": "127.0.0.1",
+            "ip.dst_host": "127.0.0.1",
+            "ip.host": "127.0.0.1",
+            "ip.stream": "0"
+          },
+          "udp": {
+            "udp.srcport": "9001",
+            "udp.dstport": "9002",
+            "udp.port": "9001",
+            "udp.port": "9002",
+            "udp.length": "139",
+            "udp.checksum": "0xaca4",
+            "udp.checksum.status": "2",
+            "udp.stream": "12",
+            "udp.payload": "a1:68:41:6e:6e:6f:75:6e:63:65:a5:69:6e:6f:64:65:5f:61:64:64:72:d9:01:04:6e:31:32:37:2e:30:2e:30:2e:31:3a:39:30:30:31:6c:63:61:70:61:62:69:6c:69:74:69:65:73:81:69:4d:61:6b:65:44:6f:75:67:68:67:72:65:63:69:70:65:73:80:65:70:65:65:72:73:81:d9:01:04:6e:31:32:37:2e:30:2e:30:2e:31:3a:39:30:30:32:67:76:65:72:73:69:6f:6e:a2:67:63:6f:75:6e:74:65:72:01:6a:67:65:6e:65:72:61:74:69:6f:6e:1a:69:e2:08:bd"
+          },
+          "data": {
+            "data.data": "a1:68:41:6e:6e:6f:75:6e:63:65:a5:69:6e:6f:64:65:5f:61:64:64:72:d9:01:04:6e:31:32:37:2e:30:2e:30:2e:31:3a:39:30:30:31:6c:63:61:70:61:62:69:6c:69:74:69:65:73:81:69:4d:61:6b:65:44:6f:75:67:68:67:72:65:63:69:70:65:73:80:65:70:65:65:72:73:81:d9:01:04:6e:31:32:37:2e:30:2e:30:2e:31:3a:39:30:30:32:67:76:65:72:73:69:6f:6e:a2:67:63:6f:75:6e:74:65:72:01:6a:67:65:6e:65:72:61:74:69:6f:6e:1a:69:e2:08:bd",
+            "data.len": "131"
+          }
+        }
+      }
+    }
+  },
+  {
+    "_index": "packets-2026-04-17",
+    "_score": null,
+    "_source": {
+      "layers": {
+        "frame": {
+          "frame.section_number": "1",
+          "frame.interface_id": "0",
+          "frame.interface_id_tree": {
+            "frame.interface_name": "\\Device\\NPF_Loopback",
+            "frame.interface_description": "Adapter for loopback traffic capture"
+          },
+          "frame.encap_type": "15",
+          "frame.time": "2026-04-17T10:17:43.944711200Z",
+          "frame.time_utc": "2026-04-17T10:17:43.944711200Z",
+          "frame.time_epoch": "2026-04-17T10:17:43.944711200Z",
+          "frame.offset_shift": "0.000000000",
+          "frame.time_delta": "0.051284700",
+          "frame.time_delta_displayed": "1.999166200",
+          "frame.time_relative": "112.326234200",
+          "frame.number": "17602",
+          "frame.len": "163",
+          "frame.cap_len": "163",
+          "frame.marked": "0",
+          "frame.ignored": "0",
+          "frame.protocols": "null:ip:udp:data",
+          "frame.encoding": "0",
+          "frame.coloring_rule.name": "UDP",
+          "frame.coloring_rule.string": "udp"
+        },
+        "null": {
+          "null.family": "2"
+        },
+        "ip": {
+          "ip.version": "4",
+          "ip.hdr_len": "20",
+          "ip.dsfield": "0x00",
+          "ip.dsfield_tree": {
+            "ip.dsfield.dscp": "0",
+            "ip.dsfield.ecn": "0"
+          },
+          "ip.len": "159",
+          "ip.id": "0xbaed",
+          "ip.flags": "0x00",
+          "ip.flags_tree": {
+            "ip.flags.rb": "0",
+            "ip.flags.df": "0",
+            "ip.flags.mf": "0"
+          },
+          "ip.frag_offset": "0",
+          "ip.ttl": "128",
+          "ip.proto": "17",
+          "ip.checksum": "0x815e",
+          "ip.checksum.status": "2",
+          "ip.src": "127.0.0.1",
+          "ip.addr": "127.0.0.1",
+          "ip.src_host": "127.0.0.1",
+          "ip.host": "127.0.0.1",
+          "ip.dst": "127.0.0.1",
+          "ip.addr": "127.0.0.1",
+          "ip.dst_host": "127.0.0.1",
+          "ip.host": "127.0.0.1",
+          "ip.stream": "0"
+        },
+        "udp": {
+          "udp.srcport": "9001",
+          "udp.dstport": "9002",
+          "udp.port": "9001",
+          "udp.port": "9002",
+          "udp.length": "139",
+          "udp.checksum": "0xaca4",
+          "udp.checksum.status": "2",
+          "udp.stream": "12",
+          "udp.stream.pnum": "6",
+          "Timestamps": {
+            "udp.time_relative": "9.990901500",
+            "udp.time_delta": "1.999226800"
+          },
+          "udp.payload": "a1:68:41:6e:6e:6f:75:6e:63:65:a5:69:6e:6f:64:65:5f:61:64:64:72:d9:01:04:6e:31:32:37:2e:30:2e:30:2e:31:3a:39:30:30:31:6c:63:61:70:61:62:69:6c:69:74:69:65:73:81:69:4d:61:6b:65:44:6f:75:67:68:67:72:65:63:69:70:65:73:80:65:70:65:65:72:73:81:d9:01:04:6e:31:32:37:2e:30:2e:30:2e:31:3a:39:30:30:32:67:76:65:72:73:69:6f:6e:a2:67:63:6f:75:6e:74:65:72:01:6a:67:65:6e:65:72:61:74:69:6f:6e:1a:69:e2:08:bd"
+        },
+        "data": {
+          "data.data": "a1:68:41:6e:6e:6f:75:6e:63:65:a5:69:6e:6f:64:65:5f:61:64:64:72:d9:01:04:6e:31:32:37:2e:30:2e:30:2e:31:3a:39:30:30:31:6c:63:61:70:61:62:69:6c:69:74:69:65:73:81:69:4d:61:6b:65:44:6f:75:67:68:67:72:65:63:69:70:65:73:80:65:70:65:65:72:73:81:d9:01:04:6e:31:32:37:2e:30:2e:30:2e:31:3a:39:30:30:32:67:76:65:72:73:69:6f:6e:a2:67:63:6f:75:6e:74:65:72:01:6a:67:65:6e:65:72:61:74:69:6f:6e:1a:69:e2:08:bd",
+          "data.len": "131"
+        }
+      }
+    }
+  },
+  {
+    "_index": "packets-2026-04-17",
+    "_score": null,
+    "_source": {
+      "layers": {
+        "frame": {
+          "frame.section_number": "1",
+          "frame.interface_id": "0",
+          "frame.interface_id_tree": {
+            "frame.interface_name": "\\Device\\NPF_Loopback",
+            "frame.interface_description": "Adapter for loopback traffic capture"
+          },
+          "frame.encap_type": "15",
+          "frame.time": "2026-04-17T10:17:43.944765200Z",
+          "frame.time_utc": "2026-04-17T10:17:43.944765200Z",
+          "frame.time_epoch": "2026-04-17T10:17:43.944765200Z",
+          "frame.offset_shift": "0.000000000",
+          "frame.time_delta": "0.000054000",
+          "frame.time_delta_displayed": "0.000054000",
+          "frame.time_relative": "112.326288200",
+          "frame.number": "17603",
+          "frame.len": "191",
+          "frame.cap_len": "191",
+          "frame.marked": "0",
+          "frame.ignored": "0",
+          "frame.protocols": "null:ip:icmp:ip:udp:data",
+          "frame.encoding": "0",
+          "frame.coloring_rule.name": "ICMP errors",
+          "frame.coloring_rule.string": "icmp.type in { 3..5, 11 } || icmpv6.type in { 1..4 }"
+        },
+        "null": {
+          "null.family": "2"
+        },
+        "ip": {
+          "ip.version": "4",
+          "ip.hdr_len": "20",
+          "ip.dsfield": "0x00",
+          "ip.dsfield_tree": {
+            "ip.dsfield.dscp": "0",
+            "ip.dsfield.ecn": "0"
+          },
+          "ip.len": "187",
+          "ip.id": "0xbaee",
+          "ip.flags": "0x00",
+          "ip.flags_tree": {
+            "ip.flags.rb": "0",
+            "ip.flags.df": "0",
+            "ip.flags.mf": "0"
+          },
+          "ip.frag_offset": "0",
+          "ip.ttl": "128",
+          "ip.proto": "1",
+          "ip.checksum": "0x8151",
+          "ip.checksum.status": "2",
+          "ip.src": "127.0.0.1",
+          "ip.addr": "127.0.0.1",
+          "ip.src_host": "127.0.0.1",
+          "ip.host": "127.0.0.1",
+          "ip.dst": "127.0.0.1",
+          "ip.addr": "127.0.0.1",
+          "ip.dst_host": "127.0.0.1",
+          "ip.host": "127.0.0.1",
+          "ip.stream": "0"
+        },
+        "icmp": {
+          "icmp.type": "3",
+          "icmp.type_tree": {
+            "_ws.expert": {
+              "icmp.type.error": "",
+              "_ws.expert.message": "Type indicates an error",
+              "_ws.expert.severity": "4194304",
+              "_ws.expert.group": "50331648"
+            }
+          },
+          "icmp.code": "3",
+          "icmp.checksum": "0xfb9b",
+          "icmp.checksum.status": "1",
+          "icmp.unused": "00:00:00:00",
+          "ip": {
+            "ip.version": "4",
+            "ip.hdr_len": "20",
+            "ip.dsfield": "0x00",
+            "ip.dsfield_tree": {
+              "ip.dsfield.dscp": "0",
+              "ip.dsfield.ecn": "0"
+            },
+            "ip.len": "159",
+            "ip.id": "0xbaed",
+            "ip.flags": "0x00",
+            "ip.flags_tree": {
+              "ip.flags.rb": "0",
+              "ip.flags.df": "0",
+              "ip.flags.mf": "0"
+            },
+            "ip.frag_offset": "0",
+            "ip.ttl": "128",
+            "ip.proto": "17",
+            "ip.checksum": "0x815e",
+            "ip.checksum.status": "2",
+            "ip.src": "127.0.0.1",
+            "ip.addr": "127.0.0.1",
+            "ip.src_host": "127.0.0.1",
+            "ip.host": "127.0.0.1",
+            "ip.dst": "127.0.0.1",
+            "ip.addr": "127.0.0.1",
+            "ip.dst_host": "127.0.0.1",
+            "ip.host": "127.0.0.1",
+            "ip.stream": "0"
+          },
+          "udp": {
+            "udp.srcport": "9001",
+            "udp.dstport": "9002",
+            "udp.port": "9001",
+            "udp.port": "9002",
+            "udp.length": "139",
+            "udp.checksum": "0xaca4",
+            "udp.checksum.status": "2",
+            "udp.stream": "12",
+            "udp.payload": "a1:68:41:6e:6e:6f:75:6e:63:65:a5:69:6e:6f:64:65:5f:61:64:64:72:d9:01:04:6e:31:32:37:2e:30:2e:30:2e:31:3a:39:30:30:31:6c:63:61:70:61:62:69:6c:69:74:69:65:73:81:69:4d:61:6b:65:44:6f:75:67:68:67:72:65:63:69:70:65:73:80:65:70:65:65:72:73:81:d9:01:04:6e:31:32:37:2e:30:2e:30:2e:31:3a:39:30:30:32:67:76:65:72:73:69:6f:6e:a2:67:63:6f:75:6e:74:65:72:01:6a:67:65:6e:65:72:61:74:69:6f:6e:1a:69:e2:08:bd"
+          },
+          "data": {
+            "data.data": "a1:68:41:6e:6e:6f:75:6e:63:65:a5:69:6e:6f:64:65:5f:61:64:64:72:d9:01:04:6e:31:32:37:2e:30:2e:30:2e:31:3a:39:30:30:31:6c:63:61:70:61:62:69:6c:69:74:69:65:73:81:69:4d:61:6b:65:44:6f:75:67:68:67:72:65:63:69:70:65:73:80:65:70:65:65:72:73:81:d9:01:04:6e:31:32:37:2e:30:2e:30:2e:31:3a:39:30:30:32:67:76:65:72:73:69:6f:6e:a2:67:63:6f:75:6e:74:65:72:01:6a:67:65:6e:65:72:61:74:69:6f:6e:1a:69:e2:08:bd",
+            "data.len": "131"
+          }
+        }
+      }
+    }
+  },
+  {
+    "_index": "packets-2026-04-17",
+    "_score": null,
+    "_source": {
+      "layers": {
+        "frame": {
+          "frame.section_number": "1",
+          "frame.interface_id": "0",
+          "frame.interface_id_tree": {
+            "frame.interface_name": "\\Device\\NPF_Loopback",
+            "frame.interface_description": "Adapter for loopback traffic capture"
+          },
+          "frame.encap_type": "15",
+          "frame.time": "2026-04-17T10:17:45.958205700Z",
+          "frame.time_utc": "2026-04-17T10:17:45.958205700Z",
+          "frame.time_epoch": "2026-04-17T10:17:45.958205700Z",
+          "frame.offset_shift": "0.000000000",
+          "frame.time_delta": "0.012238000",
+          "frame.time_delta_displayed": "2.013440500",
+          "frame.time_relative": "114.339728700",
+          "frame.number": "17927",
+          "frame.len": "163",
+          "frame.cap_len": "163",
+          "frame.marked": "0",
+          "frame.ignored": "0",
+          "frame.protocols": "null:ip:udp:data",
+          "frame.encoding": "0",
+          "frame.coloring_rule.name": "UDP",
+          "frame.coloring_rule.string": "udp"
+        },
+        "null": {
+          "null.family": "2"
+        },
+        "ip": {
+          "ip.version": "4",
+          "ip.hdr_len": "20",
+          "ip.dsfield": "0x00",
+          "ip.dsfield_tree": {
+            "ip.dsfield.dscp": "0",
+            "ip.dsfield.ecn": "0"
+          },
+          "ip.len": "159",
+          "ip.id": "0xbc32",
+          "ip.flags": "0x00",
+          "ip.flags_tree": {
+            "ip.flags.rb": "0",
+            "ip.flags.df": "0",
+            "ip.flags.mf": "0"
+          },
+          "ip.frag_offset": "0",
+          "ip.ttl": "128",
+          "ip.proto": "17",
+          "ip.checksum": "0x8019",
+          "ip.checksum.status": "2",
+          "ip.src": "127.0.0.1",
+          "ip.addr": "127.0.0.1",
+          "ip.src_host": "127.0.0.1",
+          "ip.host": "127.0.0.1",
+          "ip.dst": "127.0.0.1",
+          "ip.addr": "127.0.0.1",
+          "ip.dst_host": "127.0.0.1",
+          "ip.host": "127.0.0.1",
+          "ip.stream": "0"
+        },
+        "udp": {
+          "udp.srcport": "9001",
+          "udp.dstport": "9002",
+          "udp.port": "9001",
+          "udp.port": "9002",
+          "udp.length": "139",
+          "udp.checksum": "0xaca4",
+          "udp.checksum.status": "2",
+          "udp.stream": "12",
+          "udp.stream.pnum": "7",
+          "Timestamps": {
+            "udp.time_relative": "12.004396000",
+            "udp.time_delta": "2.013494500"
+          },
+          "udp.payload": "a1:68:41:6e:6e:6f:75:6e:63:65:a5:69:6e:6f:64:65:5f:61:64:64:72:d9:01:04:6e:31:32:37:2e:30:2e:30:2e:31:3a:39:30:30:31:6c:63:61:70:61:62:69:6c:69:74:69:65:73:81:69:4d:61:6b:65:44:6f:75:67:68:67:72:65:63:69:70:65:73:80:65:70:65:65:72:73:81:d9:01:04:6e:31:32:37:2e:30:2e:30:2e:31:3a:39:30:30:32:67:76:65:72:73:69:6f:6e:a2:67:63:6f:75:6e:74:65:72:01:6a:67:65:6e:65:72:61:74:69:6f:6e:1a:69:e2:08:bd"
+        },
+        "data": {
+          "data.data": "a1:68:41:6e:6e:6f:75:6e:63:65:a5:69:6e:6f:64:65:5f:61:64:64:72:d9:01:04:6e:31:32:37:2e:30:2e:30:2e:31:3a:39:30:30:31:6c:63:61:70:61:62:69:6c:69:74:69:65:73:81:69:4d:61:6b:65:44:6f:75:67:68:67:72:65:63:69:70:65:73:80:65:70:65:65:72:73:81:d9:01:04:6e:31:32:37:2e:30:2e:30:2e:31:3a:39:30:30:32:67:76:65:72:73:69:6f:6e:a2:67:63:6f:75:6e:74:65:72:01:6a:67:65:6e:65:72:61:74:69:6f:6e:1a:69:e2:08:bd",
+          "data.len": "131"
+        }
+      }
+    }
+  },
+  {
+    "_index": "packets-2026-04-17",
+    "_score": null,
+    "_source": {
+      "layers": {
+        "frame": {
+          "frame.section_number": "1",
+          "frame.interface_id": "0",
+          "frame.interface_id_tree": {
+            "frame.interface_name": "\\Device\\NPF_Loopback",
+            "frame.interface_description": "Adapter for loopback traffic capture"
+          },
+          "frame.encap_type": "15",
+          "frame.time": "2026-04-17T10:17:45.958269200Z",
+          "frame.time_utc": "2026-04-17T10:17:45.958269200Z",
+          "frame.time_epoch": "2026-04-17T10:17:45.958269200Z",
+          "frame.offset_shift": "0.000000000",
+          "frame.time_delta": "0.000063500",
+          "frame.time_delta_displayed": "0.000063500",
+          "frame.time_relative": "114.339792200",
+          "frame.number": "17928",
+          "frame.len": "191",
+          "frame.cap_len": "191",
+          "frame.marked": "0",
+          "frame.ignored": "0",
+          "frame.protocols": "null:ip:icmp:ip:udp:data",
+          "frame.encoding": "0",
+          "frame.coloring_rule.name": "ICMP errors",
+          "frame.coloring_rule.string": "icmp.type in { 3..5, 11 } || icmpv6.type in { 1..4 }"
+        },
+        "null": {
+          "null.family": "2"
+        },
+        "ip": {
+          "ip.version": "4",
+          "ip.hdr_len": "20",
+          "ip.dsfield": "0x00",
+          "ip.dsfield_tree": {
+            "ip.dsfield.dscp": "0",
+            "ip.dsfield.ecn": "0"
+          },
+          "ip.len": "187",
+          "ip.id": "0xbc33",
+          "ip.flags": "0x00",
+          "ip.flags_tree": {
+            "ip.flags.rb": "0",
+            "ip.flags.df": "0",
+            "ip.flags.mf": "0"
+          },
+          "ip.frag_offset": "0",
+          "ip.ttl": "128",
+          "ip.proto": "1",
+          "ip.checksum": "0x800c",
+          "ip.checksum.status": "2",
+          "ip.src": "127.0.0.1",
+          "ip.addr": "127.0.0.1",
+          "ip.src_host": "127.0.0.1",
+          "ip.host": "127.0.0.1",
+          "ip.dst": "127.0.0.1",
+          "ip.addr": "127.0.0.1",
+          "ip.dst_host": "127.0.0.1",
+          "ip.host": "127.0.0.1",
+          "ip.stream": "0"
+        },
+        "icmp": {
+          "icmp.type": "3",
+          "icmp.type_tree": {
+            "_ws.expert": {
+              "icmp.type.error": "",
+              "_ws.expert.message": "Type indicates an error",
+              "_ws.expert.severity": "4194304",
+              "_ws.expert.group": "50331648"
+            }
+          },
+          "icmp.code": "3",
+          "icmp.checksum": "0xfb9b",
+          "icmp.checksum.status": "1",
+          "icmp.unused": "00:00:00:00",
+          "ip": {
+            "ip.version": "4",
+            "ip.hdr_len": "20",
+            "ip.dsfield": "0x00",
+            "ip.dsfield_tree": {
+              "ip.dsfield.dscp": "0",
+              "ip.dsfield.ecn": "0"
+            },
+            "ip.len": "159",
+            "ip.id": "0xbc32",
+            "ip.flags": "0x00",
+            "ip.flags_tree": {
+              "ip.flags.rb": "0",
+              "ip.flags.df": "0",
+              "ip.flags.mf": "0"
+            },
+            "ip.frag_offset": "0",
+            "ip.ttl": "128",
+            "ip.proto": "17",
+            "ip.checksum": "0x8019",
+            "ip.checksum.status": "2",
+            "ip.src": "127.0.0.1",
+            "ip.addr": "127.0.0.1",
+            "ip.src_host": "127.0.0.1",
+            "ip.host": "127.0.0.1",
+            "ip.dst": "127.0.0.1",
+            "ip.addr": "127.0.0.1",
+            "ip.dst_host": "127.0.0.1",
+            "ip.host": "127.0.0.1",
+            "ip.stream": "0"
+          },
+          "udp": {
+            "udp.srcport": "9001",
+            "udp.dstport": "9002",
+            "udp.port": "9001",
+            "udp.port": "9002",
+            "udp.length": "139",
+            "udp.checksum": "0xaca4",
+            "udp.checksum.status": "2",
+            "udp.stream": "12",
+            "udp.payload": "a1:68:41:6e:6e:6f:75:6e:63:65:a5:69:6e:6f:64:65:5f:61:64:64:72:d9:01:04:6e:31:32:37:2e:30:2e:30:2e:31:3a:39:30:30:31:6c:63:61:70:61:62:69:6c:69:74:69:65:73:81:69:4d:61:6b:65:44:6f:75:67:68:67:72:65:63:69:70:65:73:80:65:70:65:65:72:73:81:d9:01:04:6e:31:32:37:2e:30:2e:30:2e:31:3a:39:30:30:32:67:76:65:72:73:69:6f:6e:a2:67:63:6f:75:6e:74:65:72:01:6a:67:65:6e:65:72:61:74:69:6f:6e:1a:69:e2:08:bd"
+          },
+          "data": {
+            "data.data": "a1:68:41:6e:6e:6f:75:6e:63:65:a5:69:6e:6f:64:65:5f:61:64:64:72:d9:01:04:6e:31:32:37:2e:30:2e:30:2e:31:3a:39:30:30:31:6c:63:61:70:61:62:69:6c:69:74:69:65:73:81:69:4d:61:6b:65:44:6f:75:67:68:67:72:65:63:69:70:65:73:80:65:70:65:65:72:73:81:d9:01:04:6e:31:32:37:2e:30:2e:30:2e:31:3a:39:30:30:32:67:76:65:72:73:69:6f:6e:a2:67:63:6f:75:6e:74:65:72:01:6a:67:65:6e:65:72:61:74:69:6f:6e:1a:69:e2:08:bd",
+            "data.len": "131"
+          }
+        }
+      }
+    }
+  },
+  {
+    "_index": "packets-2026-04-17",
+    "_score": null,
+    "_source": {
+      "layers": {
+        "frame": {
+          "frame.section_number": "1",
+          "frame.interface_id": "0",
+          "frame.interface_id_tree": {
+            "frame.interface_name": "\\Device\\NPF_Loopback",
+            "frame.interface_description": "Adapter for loopback traffic capture"
+          },
+          "frame.encap_type": "15",
+          "frame.time": "2026-04-17T10:17:47.944845300Z",
+          "frame.time_utc": "2026-04-17T10:17:47.944845300Z",
+          "frame.time_epoch": "2026-04-17T10:17:47.944845300Z",
+          "frame.offset_shift": "0.000000000",
+          "frame.time_delta": "0.060346600",
+          "frame.time_delta_displayed": "1.986576100",
+          "frame.time_relative": "116.326368300",
+          "frame.number": "18237",
+          "frame.len": "163",
+          "frame.cap_len": "163",
+          "frame.marked": "0",
+          "frame.ignored": "0",
+          "frame.protocols": "null:ip:udp:data",
+          "frame.encoding": "0",
+          "frame.coloring_rule.name": "UDP",
+          "frame.coloring_rule.string": "udp"
+        },
+        "null": {
+          "null.family": "2"
+        },
+        "ip": {
+          "ip.version": "4",
+          "ip.hdr_len": "20",
+          "ip.dsfield": "0x00",
+          "ip.dsfield_tree": {
+            "ip.dsfield.dscp": "0",
+            "ip.dsfield.ecn": "0"
+          },
+          "ip.len": "159",
+          "ip.id": "0xbd68",
+          "ip.flags": "0x00",
+          "ip.flags_tree": {
+            "ip.flags.rb": "0",
+            "ip.flags.df": "0",
+            "ip.flags.mf": "0"
+          },
+          "ip.frag_offset": "0",
+          "ip.ttl": "128",
+          "ip.proto": "17",
+          "ip.checksum": "0x7ee3",
+          "ip.checksum.status": "2",
+          "ip.src": "127.0.0.1",
+          "ip.addr": "127.0.0.1",
+          "ip.src_host": "127.0.0.1",
+          "ip.host": "127.0.0.1",
+          "ip.dst": "127.0.0.1",
+          "ip.addr": "127.0.0.1",
+          "ip.dst_host": "127.0.0.1",
+          "ip.host": "127.0.0.1",
+          "ip.stream": "0"
+        },
+        "udp": {
+          "udp.srcport": "9001",
+          "udp.dstport": "9002",
+          "udp.port": "9001",
+          "udp.port": "9002",
+          "udp.length": "139",
+          "udp.checksum": "0xaca4",
+          "udp.checksum.status": "2",
+          "udp.stream": "12",
+          "udp.stream.pnum": "8",
+          "Timestamps": {
+            "udp.time_relative": "13.991035600",
+            "udp.time_delta": "1.986639600"
+          },
+          "udp.payload": "a1:68:41:6e:6e:6f:75:6e:63:65:a5:69:6e:6f:64:65:5f:61:64:64:72:d9:01:04:6e:31:32:37:2e:30:2e:30:2e:31:3a:39:30:30:31:6c:63:61:70:61:62:69:6c:69:74:69:65:73:81:69:4d:61:6b:65:44:6f:75:67:68:67:72:65:63:69:70:65:73:80:65:70:65:65:72:73:81:d9:01:04:6e:31:32:37:2e:30:2e:30:2e:31:3a:39:30:30:32:67:76:65:72:73:69:6f:6e:a2:67:63:6f:75:6e:74:65:72:01:6a:67:65:6e:65:72:61:74:69:6f:6e:1a:69:e2:08:bd"
+        },
+        "data": {
+          "data.data": "a1:68:41:6e:6e:6f:75:6e:63:65:a5:69:6e:6f:64:65:5f:61:64:64:72:d9:01:04:6e:31:32:37:2e:30:2e:30:2e:31:3a:39:30:30:31:6c:63:61:70:61:62:69:6c:69:74:69:65:73:81:69:4d:61:6b:65:44:6f:75:67:68:67:72:65:63:69:70:65:73:80:65:70:65:65:72:73:81:d9:01:04:6e:31:32:37:2e:30:2e:30:2e:31:3a:39:30:30:32:67:76:65:72:73:69:6f:6e:a2:67:63:6f:75:6e:74:65:72:01:6a:67:65:6e:65:72:61:74:69:6f:6e:1a:69:e2:08:bd",
+          "data.len": "131"
+        }
+      }
+    }
+  },
+  {
+    "_index": "packets-2026-04-17",
+    "_score": null,
+    "_source": {
+      "layers": {
+        "frame": {
+          "frame.section_number": "1",
+          "frame.interface_id": "0",
+          "frame.interface_id_tree": {
+            "frame.interface_name": "\\Device\\NPF_Loopback",
+            "frame.interface_description": "Adapter for loopback traffic capture"
+          },
+          "frame.encap_type": "15",
+          "frame.time": "2026-04-17T10:17:47.944912900Z",
+          "frame.time_utc": "2026-04-17T10:17:47.944912900Z",
+          "frame.time_epoch": "2026-04-17T10:17:47.944912900Z",
+          "frame.offset_shift": "0.000000000",
+          "frame.time_delta": "0.000067600",
+          "frame.time_delta_displayed": "0.000067600",
+          "frame.time_relative": "116.326435900",
+          "frame.number": "18238",
+          "frame.len": "191",
+          "frame.cap_len": "191",
+          "frame.marked": "0",
+          "frame.ignored": "0",
+          "frame.protocols": "null:ip:icmp:ip:udp:data",
+          "frame.encoding": "0",
+          "frame.coloring_rule.name": "ICMP errors",
+          "frame.coloring_rule.string": "icmp.type in { 3..5, 11 } || icmpv6.type in { 1..4 }"
+        },
+        "null": {
+          "null.family": "2"
+        },
+        "ip": {
+          "ip.version": "4",
+          "ip.hdr_len": "20",
+          "ip.dsfield": "0x00",
+          "ip.dsfield_tree": {
+            "ip.dsfield.dscp": "0",
+            "ip.dsfield.ecn": "0"
+          },
+          "ip.len": "187",
+          "ip.id": "0xbd69",
+          "ip.flags": "0x00",
+          "ip.flags_tree": {
+            "ip.flags.rb": "0",
+            "ip.flags.df": "0",
+            "ip.flags.mf": "0"
+          },
+          "ip.frag_offset": "0",
+          "ip.ttl": "128",
+          "ip.proto": "1",
+          "ip.checksum": "0x7ed6",
+          "ip.checksum.status": "2",
+          "ip.src": "127.0.0.1",
+          "ip.addr": "127.0.0.1",
+          "ip.src_host": "127.0.0.1",
+          "ip.host": "127.0.0.1",
+          "ip.dst": "127.0.0.1",
+          "ip.addr": "127.0.0.1",
+          "ip.dst_host": "127.0.0.1",
+          "ip.host": "127.0.0.1",
+          "ip.stream": "0"
+        },
+        "icmp": {
+          "icmp.type": "3",
+          "icmp.type_tree": {
+            "_ws.expert": {
+              "icmp.type.error": "",
+              "_ws.expert.message": "Type indicates an error",
+              "_ws.expert.severity": "4194304",
+              "_ws.expert.group": "50331648"
+            }
+          },
+          "icmp.code": "3",
+          "icmp.checksum": "0xfb9b",
+          "icmp.checksum.status": "1",
+          "icmp.unused": "00:00:00:00",
+          "ip": {
+            "ip.version": "4",
+            "ip.hdr_len": "20",
+            "ip.dsfield": "0x00",
+            "ip.dsfield_tree": {
+              "ip.dsfield.dscp": "0",
+              "ip.dsfield.ecn": "0"
+            },
+            "ip.len": "159",
+            "ip.id": "0xbd68",
+            "ip.flags": "0x00",
+            "ip.flags_tree": {
+              "ip.flags.rb": "0",
+              "ip.flags.df": "0",
+              "ip.flags.mf": "0"
+            },
+            "ip.frag_offset": "0",
+            "ip.ttl": "128",
+            "ip.proto": "17",
+            "ip.checksum": "0x7ee3",
+            "ip.checksum.status": "2",
+            "ip.src": "127.0.0.1",
+            "ip.addr": "127.0.0.1",
+            "ip.src_host": "127.0.0.1",
+            "ip.host": "127.0.0.1",
+            "ip.dst": "127.0.0.1",
+            "ip.addr": "127.0.0.1",
+            "ip.dst_host": "127.0.0.1",
+            "ip.host": "127.0.0.1",
+            "ip.stream": "0"
+          },
+          "udp": {
+            "udp.srcport": "9001",
+            "udp.dstport": "9002",
+            "udp.port": "9001",
+            "udp.port": "9002",
+            "udp.length": "139",
+            "udp.checksum": "0xaca4",
+            "udp.checksum.status": "2",
+            "udp.stream": "12",
+            "udp.payload": "a1:68:41:6e:6e:6f:75:6e:63:65:a5:69:6e:6f:64:65:5f:61:64:64:72:d9:01:04:6e:31:32:37:2e:30:2e:30:2e:31:3a:39:30:30:31:6c:63:61:70:61:62:69:6c:69:74:69:65:73:81:69:4d:61:6b:65:44:6f:75:67:68:67:72:65:63:69:70:65:73:80:65:70:65:65:72:73:81:d9:01:04:6e:31:32:37:2e:30:2e:30:2e:31:3a:39:30:30:32:67:76:65:72:73:69:6f:6e:a2:67:63:6f:75:6e:74:65:72:01:6a:67:65:6e:65:72:61:74:69:6f:6e:1a:69:e2:08:bd"
+          },
+          "data": {
+            "data.data": "a1:68:41:6e:6e:6f:75:6e:63:65:a5:69:6e:6f:64:65:5f:61:64:64:72:d9:01:04:6e:31:32:37:2e:30:2e:30:2e:31:3a:39:30:30:31:6c:63:61:70:61:62:69:6c:69:74:69:65:73:81:69:4d:61:6b:65:44:6f:75:67:68:67:72:65:63:69:70:65:73:80:65:70:65:65:72:73:81:d9:01:04:6e:31:32:37:2e:30:2e:30:2e:31:3a:39:30:30:32:67:76:65:72:73:69:6f:6e:a2:67:63:6f:75:6e:74:65:72:01:6a:67:65:6e:65:72:61:74:69:6f:6e:1a:69:e2:08:bd",
+            "data.len": "131"
+          }
+        }
+      }
+    }
+  },
+  {
+    "_index": "packets-2026-04-17",
+    "_score": null,
+    "_source": {
+      "layers": {
+        "frame": {
+          "frame.section_number": "1",
+          "frame.interface_id": "0",
+          "frame.interface_id_tree": {
+            "frame.interface_name": "\\Device\\NPF_Loopback",
+            "frame.interface_description": "Adapter for loopback traffic capture"
+          },
+          "frame.encap_type": "15",
+          "frame.time": "2026-04-17T10:17:49.950284300Z",
+          "frame.time_utc": "2026-04-17T10:17:49.950284300Z",
+          "frame.time_epoch": "2026-04-17T10:17:49.950284300Z",
+          "frame.offset_shift": "0.000000000",
+          "frame.time_delta": "0.010577800",
+          "frame.time_delta_displayed": "2.005371400",
+          "frame.time_relative": "118.331807300",
+          "frame.number": "18554",
+          "frame.len": "163",
+          "frame.cap_len": "163",
+          "frame.marked": "0",
+          "frame.ignored": "0",
+          "frame.protocols": "null:ip:udp:data",
+          "frame.encoding": "0",
+          "frame.coloring_rule.name": "UDP",
+          "frame.coloring_rule.string": "udp"
+        },
+        "null": {
+          "null.family": "2"
+        },
+        "ip": {
+          "ip.version": "4",
+          "ip.hdr_len": "20",
+          "ip.dsfield": "0x00",
+          "ip.dsfield_tree": {
+            "ip.dsfield.dscp": "0",
+            "ip.dsfield.ecn": "0"
+          },
+          "ip.len": "159",
+          "ip.id": "0xbea5",
+          "ip.flags": "0x00",
+          "ip.flags_tree": {
+            "ip.flags.rb": "0",
+            "ip.flags.df": "0",
+            "ip.flags.mf": "0"
+          },
+          "ip.frag_offset": "0",
+          "ip.ttl": "128",
+          "ip.proto": "17",
+          "ip.checksum": "0x7da6",
+          "ip.checksum.status": "2",
+          "ip.src": "127.0.0.1",
+          "ip.addr": "127.0.0.1",
+          "ip.src_host": "127.0.0.1",
+          "ip.host": "127.0.0.1",
+          "ip.dst": "127.0.0.1",
+          "ip.addr": "127.0.0.1",
+          "ip.dst_host": "127.0.0.1",
+          "ip.host": "127.0.0.1",
+          "ip.stream": "0"
+        },
+        "udp": {
+          "udp.srcport": "9001",
+          "udp.dstport": "9002",
+          "udp.port": "9001",
+          "udp.port": "9002",
+          "udp.length": "139",
+          "udp.checksum": "0xaca4",
+          "udp.checksum.status": "2",
+          "udp.stream": "12",
+          "udp.stream.pnum": "9",
+          "Timestamps": {
+            "udp.time_relative": "15.996474600",
+            "udp.time_delta": "2.005439000"
+          },
+          "udp.payload": "a1:68:41:6e:6e:6f:75:6e:63:65:a5:69:6e:6f:64:65:5f:61:64:64:72:d9:01:04:6e:31:32:37:2e:30:2e:30:2e:31:3a:39:30:30:31:6c:63:61:70:61:62:69:6c:69:74:69:65:73:81:69:4d:61:6b:65:44:6f:75:67:68:67:72:65:63:69:70:65:73:80:65:70:65:65:72:73:81:d9:01:04:6e:31:32:37:2e:30:2e:30:2e:31:3a:39:30:30:32:67:76:65:72:73:69:6f:6e:a2:67:63:6f:75:6e:74:65:72:01:6a:67:65:6e:65:72:61:74:69:6f:6e:1a:69:e2:08:bd"
+        },
+        "data": {
+          "data.data": "a1:68:41:6e:6e:6f:75:6e:63:65:a5:69:6e:6f:64:65:5f:61:64:64:72:d9:01:04:6e:31:32:37:2e:30:2e:30:2e:31:3a:39:30:30:31:6c:63:61:70:61:62:69:6c:69:74:69:65:73:81:69:4d:61:6b:65:44:6f:75:67:68:67:72:65:63:69:70:65:73:80:65:70:65:65:72:73:81:d9:01:04:6e:31:32:37:2e:30:2e:30:2e:31:3a:39:30:30:32:67:76:65:72:73:69:6f:6e:a2:67:63:6f:75:6e:74:65:72:01:6a:67:65:6e:65:72:61:74:69:6f:6e:1a:69:e2:08:bd",
+          "data.len": "131"
+        }
+      }
+    }
+  },
+  {
+    "_index": "packets-2026-04-17",
+    "_score": null,
+    "_source": {
+      "layers": {
+        "frame": {
+          "frame.section_number": "1",
+          "frame.interface_id": "0",
+          "frame.interface_id_tree": {
+            "frame.interface_name": "\\Device\\NPF_Loopback",
+            "frame.interface_description": "Adapter for loopback traffic capture"
+          },
+          "frame.encap_type": "15",
+          "frame.time": "2026-04-17T10:17:49.950350500Z",
+          "frame.time_utc": "2026-04-17T10:17:49.950350500Z",
+          "frame.time_epoch": "2026-04-17T10:17:49.950350500Z",
+          "frame.offset_shift": "0.000000000",
+          "frame.time_delta": "0.000066200",
+          "frame.time_delta_displayed": "0.000066200",
+          "frame.time_relative": "118.331873500",
+          "frame.number": "18555",
+          "frame.len": "191",
+          "frame.cap_len": "191",
+          "frame.marked": "0",
+          "frame.ignored": "0",
+          "frame.protocols": "null:ip:icmp:ip:udp:data",
+          "frame.encoding": "0",
+          "frame.coloring_rule.name": "ICMP errors",
+          "frame.coloring_rule.string": "icmp.type in { 3..5, 11 } || icmpv6.type in { 1..4 }"
+        },
+        "null": {
+          "null.family": "2"
+        },
+        "ip": {
+          "ip.version": "4",
+          "ip.hdr_len": "20",
+          "ip.dsfield": "0x00",
+          "ip.dsfield_tree": {
+            "ip.dsfield.dscp": "0",
+            "ip.dsfield.ecn": "0"
+          },
+          "ip.len": "187",
+          "ip.id": "0xbea6",
+          "ip.flags": "0x00",
+          "ip.flags_tree": {
+            "ip.flags.rb": "0",
+            "ip.flags.df": "0",
+            "ip.flags.mf": "0"
+          },
+          "ip.frag_offset": "0",
+          "ip.ttl": "128",
+          "ip.proto": "1",
+          "ip.checksum": "0x7d99",
+          "ip.checksum.status": "2",
+          "ip.src": "127.0.0.1",
+          "ip.addr": "127.0.0.1",
+          "ip.src_host": "127.0.0.1",
+          "ip.host": "127.0.0.1",
+          "ip.dst": "127.0.0.1",
+          "ip.addr": "127.0.0.1",
+          "ip.dst_host": "127.0.0.1",
+          "ip.host": "127.0.0.1",
+          "ip.stream": "0"
+        },
+        "icmp": {
+          "icmp.type": "3",
+          "icmp.type_tree": {
+            "_ws.expert": {
+              "icmp.type.error": "",
+              "_ws.expert.message": "Type indicates an error",
+              "_ws.expert.severity": "4194304",
+              "_ws.expert.group": "50331648"
+            }
+          },
+          "icmp.code": "3",
+          "icmp.checksum": "0xfb9b",
+          "icmp.checksum.status": "1",
+          "icmp.unused": "00:00:00:00",
+          "ip": {
+            "ip.version": "4",
+            "ip.hdr_len": "20",
+            "ip.dsfield": "0x00",
+            "ip.dsfield_tree": {
+              "ip.dsfield.dscp": "0",
+              "ip.dsfield.ecn": "0"
+            },
+            "ip.len": "159",
+            "ip.id": "0xbea5",
+            "ip.flags": "0x00",
+            "ip.flags_tree": {
+              "ip.flags.rb": "0",
+              "ip.flags.df": "0",
+              "ip.flags.mf": "0"
+            },
+            "ip.frag_offset": "0",
+            "ip.ttl": "128",
+            "ip.proto": "17",
+            "ip.checksum": "0x7da6",
+            "ip.checksum.status": "2",
+            "ip.src": "127.0.0.1",
+            "ip.addr": "127.0.0.1",
+            "ip.src_host": "127.0.0.1",
+            "ip.host": "127.0.0.1",
+            "ip.dst": "127.0.0.1",
+            "ip.addr": "127.0.0.1",
+            "ip.dst_host": "127.0.0.1",
+            "ip.host": "127.0.0.1",
+            "ip.stream": "0"
+          },
+          "udp": {
+            "udp.srcport": "9001",
+            "udp.dstport": "9002",
+            "udp.port": "9001",
+            "udp.port": "9002",
+            "udp.length": "139",
+            "udp.checksum": "0xaca4",
+            "udp.checksum.status": "2",
+            "udp.stream": "12",
+            "udp.payload": "a1:68:41:6e:6e:6f:75:6e:63:65:a5:69:6e:6f:64:65:5f:61:64:64:72:d9:01:04:6e:31:32:37:2e:30:2e:30:2e:31:3a:39:30:30:31:6c:63:61:70:61:62:69:6c:69:74:69:65:73:81:69:4d:61:6b:65:44:6f:75:67:68:67:72:65:63:69:70:65:73:80:65:70:65:65:72:73:81:d9:01:04:6e:31:32:37:2e:30:2e:30:2e:31:3a:39:30:30:32:67:76:65:72:73:69:6f:6e:a2:67:63:6f:75:6e:74:65:72:01:6a:67:65:6e:65:72:61:74:69:6f:6e:1a:69:e2:08:bd"
+          },
+          "data": {
+            "data.data": "a1:68:41:6e:6e:6f:75:6e:63:65:a5:69:6e:6f:64:65:5f:61:64:64:72:d9:01:04:6e:31:32:37:2e:30:2e:30:2e:31:3a:39:30:30:31:6c:63:61:70:61:62:69:6c:69:74:69:65:73:81:69:4d:61:6b:65:44:6f:75:67:68:67:72:65:63:69:70:65:73:80:65:70:65:65:72:73:81:d9:01:04:6e:31:32:37:2e:30:2e:30:2e:31:3a:39:30:30:32:67:76:65:72:73:69:6f:6e:a2:67:63:6f:75:6e:74:65:72:01:6a:67:65:6e:65:72:61:74:69:6f:6e:1a:69:e2:08:bd",
+            "data.len": "131"
+          }
+        }
+      }
+    }
+  },
+  {
+    "_index": "packets-2026-04-17",
+    "_score": null,
+    "_source": {
+      "layers": {
+        "frame": {
+          "frame.section_number": "1",
+          "frame.interface_id": "0",
+          "frame.interface_id_tree": {
+            "frame.interface_name": "\\Device\\NPF_Loopback",
+            "frame.interface_description": "Adapter for loopback traffic capture"
+          },
+          "frame.encap_type": "15",
+          "frame.time": "2026-04-17T10:17:51.943563700Z",
+          "frame.time_utc": "2026-04-17T10:17:51.943563700Z",
+          "frame.time_epoch": "2026-04-17T10:17:51.943563700Z",
+          "frame.offset_shift": "0.000000000",
+          "frame.time_delta": "0.071426100",
+          "frame.time_delta_displayed": "1.993213200",
+          "frame.time_relative": "120.325086700",
+          "frame.number": "18866",
+          "frame.len": "163",
+          "frame.cap_len": "163",
+          "frame.marked": "0",
+          "frame.ignored": "0",
+          "frame.protocols": "null:ip:udp:data",
+          "frame.encoding": "0",
+          "frame.coloring_rule.name": "UDP",
+          "frame.coloring_rule.string": "udp"
+        },
+        "null": {
+          "null.family": "2"
+        },
+        "ip": {
+          "ip.version": "4",
+          "ip.hdr_len": "20",
+          "ip.dsfield": "0x00",
+          "ip.dsfield_tree": {
+            "ip.dsfield.dscp": "0",
+            "ip.dsfield.ecn": "0"
+          },
+          "ip.len": "159",
+          "ip.id": "0xbfd9",
+          "ip.flags": "0x00",
+          "ip.flags_tree": {
+            "ip.flags.rb": "0",
+            "ip.flags.df": "0",
+            "ip.flags.mf": "0"
+          },
+          "ip.frag_offset": "0",
+          "ip.ttl": "128",
+          "ip.proto": "17",
+          "ip.checksum": "0x7c72",
+          "ip.checksum.status": "2",
+          "ip.src": "127.0.0.1",
+          "ip.addr": "127.0.0.1",
+          "ip.src_host": "127.0.0.1",
+          "ip.host": "127.0.0.1",
+          "ip.dst": "127.0.0.1",
+          "ip.addr": "127.0.0.1",
+          "ip.dst_host": "127.0.0.1",
+          "ip.host": "127.0.0.1",
+          "ip.stream": "0"
+        },
+        "udp": {
+          "udp.srcport": "9001",
+          "udp.dstport": "9002",
+          "udp.port": "9001",
+          "udp.port": "9002",
+          "udp.length": "139",
+          "udp.checksum": "0xaca4",
+          "udp.checksum.status": "2",
+          "udp.stream": "12",
+          "udp.stream.pnum": "10",
+          "Timestamps": {
+            "udp.time_relative": "17.989754000",
+            "udp.time_delta": "1.993279400"
+          },
+          "udp.payload": "a1:68:41:6e:6e:6f:75:6e:63:65:a5:69:6e:6f:64:65:5f:61:64:64:72:d9:01:04:6e:31:32:37:2e:30:2e:30:2e:31:3a:39:30:30:31:6c:63:61:70:61:62:69:6c:69:74:69:65:73:81:69:4d:61:6b:65:44:6f:75:67:68:67:72:65:63:69:70:65:73:80:65:70:65:65:72:73:81:d9:01:04:6e:31:32:37:2e:30:2e:30:2e:31:3a:39:30:30:32:67:76:65:72:73:69:6f:6e:a2:67:63:6f:75:6e:74:65:72:01:6a:67:65:6e:65:72:61:74:69:6f:6e:1a:69:e2:08:bd"
+        },
+        "data": {
+          "data.data": "a1:68:41:6e:6e:6f:75:6e:63:65:a5:69:6e:6f:64:65:5f:61:64:64:72:d9:01:04:6e:31:32:37:2e:30:2e:30:2e:31:3a:39:30:30:31:6c:63:61:70:61:62:69:6c:69:74:69:65:73:81:69:4d:61:6b:65:44:6f:75:67:68:67:72:65:63:69:70:65:73:80:65:70:65:65:72:73:81:d9:01:04:6e:31:32:37:2e:30:2e:30:2e:31:3a:39:30:30:32:67:76:65:72:73:69:6f:6e:a2:67:63:6f:75:6e:74:65:72:01:6a:67:65:6e:65:72:61:74:69:6f:6e:1a:69:e2:08:bd",
+          "data.len": "131"
+        }
+      }
+    }
+  },
+  {
+    "_index": "packets-2026-04-17",
+    "_score": null,
+    "_source": {
+      "layers": {
+        "frame": {
+          "frame.section_number": "1",
+          "frame.interface_id": "0",
+          "frame.interface_id_tree": {
+            "frame.interface_name": "\\Device\\NPF_Loopback",
+            "frame.interface_description": "Adapter for loopback traffic capture"
+          },
+          "frame.encap_type": "15",
+          "frame.time": "2026-04-17T10:17:51.943629300Z",
+          "frame.time_utc": "2026-04-17T10:17:51.943629300Z",
+          "frame.time_epoch": "2026-04-17T10:17:51.943629300Z",
+          "frame.offset_shift": "0.000000000",
+          "frame.time_delta": "0.000065600",
+          "frame.time_delta_displayed": "0.000065600",
+          "frame.time_relative": "120.325152300",
+          "frame.number": "18867",
+          "frame.len": "191",
+          "frame.cap_len": "191",
+          "frame.marked": "0",
+          "frame.ignored": "0",
+          "frame.protocols": "null:ip:icmp:ip:udp:data",
+          "frame.encoding": "0",
+          "frame.coloring_rule.name": "ICMP errors",
+          "frame.coloring_rule.string": "icmp.type in { 3..5, 11 } || icmpv6.type in { 1..4 }"
+        },
+        "null": {
+          "null.family": "2"
+        },
+        "ip": {
+          "ip.version": "4",
+          "ip.hdr_len": "20",
+          "ip.dsfield": "0x00",
+          "ip.dsfield_tree": {
+            "ip.dsfield.dscp": "0",
+            "ip.dsfield.ecn": "0"
+          },
+          "ip.len": "187",
+          "ip.id": "0xbfda",
+          "ip.flags": "0x00",
+          "ip.flags_tree": {
+            "ip.flags.rb": "0",
+            "ip.flags.df": "0",
+            "ip.flags.mf": "0"
+          },
+          "ip.frag_offset": "0",
+          "ip.ttl": "128",
+          "ip.proto": "1",
+          "ip.checksum": "0x7c65",
+          "ip.checksum.status": "2",
+          "ip.src": "127.0.0.1",
+          "ip.addr": "127.0.0.1",
+          "ip.src_host": "127.0.0.1",
+          "ip.host": "127.0.0.1",
+          "ip.dst": "127.0.0.1",
+          "ip.addr": "127.0.0.1",
+          "ip.dst_host": "127.0.0.1",
+          "ip.host": "127.0.0.1",
+          "ip.stream": "0"
+        },
+        "icmp": {
+          "icmp.type": "3",
+          "icmp.type_tree": {
+            "_ws.expert": {
+              "icmp.type.error": "",
+              "_ws.expert.message": "Type indicates an error",
+              "_ws.expert.severity": "4194304",
+              "_ws.expert.group": "50331648"
+            }
+          },
+          "icmp.code": "3",
+          "icmp.checksum": "0xfb9b",
+          "icmp.checksum.status": "1",
+          "icmp.unused": "00:00:00:00",
+          "ip": {
+            "ip.version": "4",
+            "ip.hdr_len": "20",
+            "ip.dsfield": "0x00",
+            "ip.dsfield_tree": {
+              "ip.dsfield.dscp": "0",
+              "ip.dsfield.ecn": "0"
+            },
+            "ip.len": "159",
+            "ip.id": "0xbfd9",
+            "ip.flags": "0x00",
+            "ip.flags_tree": {
+              "ip.flags.rb": "0",
+              "ip.flags.df": "0",
+              "ip.flags.mf": "0"
+            },
+            "ip.frag_offset": "0",
+            "ip.ttl": "128",
+            "ip.proto": "17",
+            "ip.checksum": "0x7c72",
+            "ip.checksum.status": "2",
+            "ip.src": "127.0.0.1",
+            "ip.addr": "127.0.0.1",
+            "ip.src_host": "127.0.0.1",
+            "ip.host": "127.0.0.1",
+            "ip.dst": "127.0.0.1",
+            "ip.addr": "127.0.0.1",
+            "ip.dst_host": "127.0.0.1",
+            "ip.host": "127.0.0.1",
+            "ip.stream": "0"
+          },
+          "udp": {
+            "udp.srcport": "9001",
+            "udp.dstport": "9002",
+            "udp.port": "9001",
+            "udp.port": "9002",
+            "udp.length": "139",
+            "udp.checksum": "0xaca4",
+            "udp.checksum.status": "2",
+            "udp.stream": "12",
+            "udp.payload": "a1:68:41:6e:6e:6f:75:6e:63:65:a5:69:6e:6f:64:65:5f:61:64:64:72:d9:01:04:6e:31:32:37:2e:30:2e:30:2e:31:3a:39:30:30:31:6c:63:61:70:61:62:69:6c:69:74:69:65:73:81:69:4d:61:6b:65:44:6f:75:67:68:67:72:65:63:69:70:65:73:80:65:70:65:65:72:73:81:d9:01:04:6e:31:32:37:2e:30:2e:30:2e:31:3a:39:30:30:32:67:76:65:72:73:69:6f:6e:a2:67:63:6f:75:6e:74:65:72:01:6a:67:65:6e:65:72:61:74:69:6f:6e:1a:69:e2:08:bd"
+          },
+          "data": {
+            "data.data": "a1:68:41:6e:6e:6f:75:6e:63:65:a5:69:6e:6f:64:65:5f:61:64:64:72:d9:01:04:6e:31:32:37:2e:30:2e:30:2e:31:3a:39:30:30:31:6c:63:61:70:61:62:69:6c:69:74:69:65:73:81:69:4d:61:6b:65:44:6f:75:67:68:67:72:65:63:69:70:65:73:80:65:70:65:65:72:73:81:d9:01:04:6e:31:32:37:2e:30:2e:30:2e:31:3a:39:30:30:32:67:76:65:72:73:69:6f:6e:a2:67:63:6f:75:6e:74:65:72:01:6a:67:65:6e:65:72:61:74:69:6f:6e:1a:69:e2:08:bd",
+            "data.len": "131"
+          }
+        }
+      }
+    }
+  },
+  {
+    "_index": "packets-2026-04-17",
+    "_score": null,
+    "_source": {
+      "layers": {
+        "frame": {
+          "frame.section_number": "1",
+          "frame.interface_id": "0",
+          "frame.interface_id_tree": {
+            "frame.interface_name": "\\Device\\NPF_Loopback",
+            "frame.interface_description": "Adapter for loopback traffic capture"
+          },
+          "frame.encap_type": "15",
+          "frame.time": "2026-04-17T10:17:53.955981500Z",
+          "frame.time_utc": "2026-04-17T10:17:53.955981500Z",
+          "frame.time_epoch": "2026-04-17T10:17:53.955981500Z",
+          "frame.offset_shift": "0.000000000",
+          "frame.time_delta": "0.010682500",
+          "frame.time_delta_displayed": "2.012352200",
+          "frame.time_relative": "122.337504500",
+          "frame.number": "19191",
+          "frame.len": "163",
+          "frame.cap_len": "163",
+          "frame.marked": "0",
+          "frame.ignored": "0",
+          "frame.protocols": "null:ip:udp:data",
+          "frame.encoding": "0",
+          "frame.coloring_rule.name": "UDP",
+          "frame.coloring_rule.string": "udp"
+        },
+        "null": {
+          "null.family": "2"
+        },
+        "ip": {
+          "ip.version": "4",
+          "ip.hdr_len": "20",
+          "ip.dsfield": "0x00",
+          "ip.dsfield_tree": {
+            "ip.dsfield.dscp": "0",
+            "ip.dsfield.ecn": "0"
+          },
+          "ip.len": "159",
+          "ip.id": "0xc11a",
+          "ip.flags": "0x00",
+          "ip.flags_tree": {
+            "ip.flags.rb": "0",
+            "ip.flags.df": "0",
+            "ip.flags.mf": "0"
+          },
+          "ip.frag_offset": "0",
+          "ip.ttl": "128",
+          "ip.proto": "17",
+          "ip.checksum": "0x7b31",
+          "ip.checksum.status": "2",
+          "ip.src": "127.0.0.1",
+          "ip.addr": "127.0.0.1",
+          "ip.src_host": "127.0.0.1",
+          "ip.host": "127.0.0.1",
+          "ip.dst": "127.0.0.1",
+          "ip.addr": "127.0.0.1",
+          "ip.dst_host": "127.0.0.1",
+          "ip.host": "127.0.0.1",
+          "ip.stream": "0"
+        },
+        "udp": {
+          "udp.srcport": "9001",
+          "udp.dstport": "9002",
+          "udp.port": "9001",
+          "udp.port": "9002",
+          "udp.length": "139",
+          "udp.checksum": "0xaca4",
+          "udp.checksum.status": "2",
+          "udp.stream": "12",
+          "udp.stream.pnum": "11",
+          "Timestamps": {
+            "udp.time_relative": "20.002171800",
+            "udp.time_delta": "2.012417800"
+          },
+          "udp.payload": "a1:68:41:6e:6e:6f:75:6e:63:65:a5:69:6e:6f:64:65:5f:61:64:64:72:d9:01:04:6e:31:32:37:2e:30:2e:30:2e:31:3a:39:30:30:31:6c:63:61:70:61:62:69:6c:69:74:69:65:73:81:69:4d:61:6b:65:44:6f:75:67:68:67:72:65:63:69:70:65:73:80:65:70:65:65:72:73:81:d9:01:04:6e:31:32:37:2e:30:2e:30:2e:31:3a:39:30:30:32:67:76:65:72:73:69:6f:6e:a2:67:63:6f:75:6e:74:65:72:01:6a:67:65:6e:65:72:61:74:69:6f:6e:1a:69:e2:08:bd"
+        },
+        "data": {
+          "data.data": "a1:68:41:6e:6e:6f:75:6e:63:65:a5:69:6e:6f:64:65:5f:61:64:64:72:d9:01:04:6e:31:32:37:2e:30:2e:30:2e:31:3a:39:30:30:31:6c:63:61:70:61:62:69:6c:69:74:69:65:73:81:69:4d:61:6b:65:44:6f:75:67:68:67:72:65:63:69:70:65:73:80:65:70:65:65:72:73:81:d9:01:04:6e:31:32:37:2e:30:2e:30:2e:31:3a:39:30:30:32:67:76:65:72:73:69:6f:6e:a2:67:63:6f:75:6e:74:65:72:01:6a:67:65:6e:65:72:61:74:69:6f:6e:1a:69:e2:08:bd",
+          "data.len": "131"
+        }
+      }
+    }
+  },
+  {
+    "_index": "packets-2026-04-17",
+    "_score": null,
+    "_source": {
+      "layers": {
+        "frame": {
+          "frame.section_number": "1",
+          "frame.interface_id": "0",
+          "frame.interface_id_tree": {
+            "frame.interface_name": "\\Device\\NPF_Loopback",
+            "frame.interface_description": "Adapter for loopback traffic capture"
+          },
+          "frame.encap_type": "15",
+          "frame.time": "2026-04-17T10:17:53.956062700Z",
+          "frame.time_utc": "2026-04-17T10:17:53.956062700Z",
+          "frame.time_epoch": "2026-04-17T10:17:53.956062700Z",
+          "frame.offset_shift": "0.000000000",
+          "frame.time_delta": "0.000081200",
+          "frame.time_delta_displayed": "0.000081200",
+          "frame.time_relative": "122.337585700",
+          "frame.number": "19192",
+          "frame.len": "191",
+          "frame.cap_len": "191",
+          "frame.marked": "0",
+          "frame.ignored": "0",
+          "frame.protocols": "null:ip:icmp:ip:udp:data",
+          "frame.encoding": "0",
+          "frame.coloring_rule.name": "ICMP errors",
+          "frame.coloring_rule.string": "icmp.type in { 3..5, 11 } || icmpv6.type in { 1..4 }"
+        },
+        "null": {
+          "null.family": "2"
+        },
+        "ip": {
+          "ip.version": "4",
+          "ip.hdr_len": "20",
+          "ip.dsfield": "0x00",
+          "ip.dsfield_tree": {
+            "ip.dsfield.dscp": "0",
+            "ip.dsfield.ecn": "0"
+          },
+          "ip.len": "187",
+          "ip.id": "0xc11b",
+          "ip.flags": "0x00",
+          "ip.flags_tree": {
+            "ip.flags.rb": "0",
+            "ip.flags.df": "0",
+            "ip.flags.mf": "0"
+          },
+          "ip.frag_offset": "0",
+          "ip.ttl": "128",
+          "ip.proto": "1",
+          "ip.checksum": "0x7b24",
+          "ip.checksum.status": "2",
+          "ip.src": "127.0.0.1",
+          "ip.addr": "127.0.0.1",
+          "ip.src_host": "127.0.0.1",
+          "ip.host": "127.0.0.1",
+          "ip.dst": "127.0.0.1",
+          "ip.addr": "127.0.0.1",
+          "ip.dst_host": "127.0.0.1",
+          "ip.host": "127.0.0.1",
+          "ip.stream": "0"
+        },
+        "icmp": {
+          "icmp.type": "3",
+          "icmp.type_tree": {
+            "_ws.expert": {
+              "icmp.type.error": "",
+              "_ws.expert.message": "Type indicates an error",
+              "_ws.expert.severity": "4194304",
+              "_ws.expert.group": "50331648"
+            }
+          },
+          "icmp.code": "3",
+          "icmp.checksum": "0xfb9b",
+          "icmp.checksum.status": "1",
+          "icmp.unused": "00:00:00:00",
+          "ip": {
+            "ip.version": "4",
+            "ip.hdr_len": "20",
+            "ip.dsfield": "0x00",
+            "ip.dsfield_tree": {
+              "ip.dsfield.dscp": "0",
+              "ip.dsfield.ecn": "0"
+            },
+            "ip.len": "159",
+            "ip.id": "0xc11a",
+            "ip.flags": "0x00",
+            "ip.flags_tree": {
+              "ip.flags.rb": "0",
+              "ip.flags.df": "0",
+              "ip.flags.mf": "0"
+            },
+            "ip.frag_offset": "0",
+            "ip.ttl": "128",
+            "ip.proto": "17",
+            "ip.checksum": "0x7b31",
+            "ip.checksum.status": "2",
+            "ip.src": "127.0.0.1",
+            "ip.addr": "127.0.0.1",
+            "ip.src_host": "127.0.0.1",
+            "ip.host": "127.0.0.1",
+            "ip.dst": "127.0.0.1",
+            "ip.addr": "127.0.0.1",
+            "ip.dst_host": "127.0.0.1",
+            "ip.host": "127.0.0.1",
+            "ip.stream": "0"
+          },
+          "udp": {
+            "udp.srcport": "9001",
+            "udp.dstport": "9002",
+            "udp.port": "9001",
+            "udp.port": "9002",
+            "udp.length": "139",
+            "udp.checksum": "0xaca4",
+            "udp.checksum.status": "2",
+            "udp.stream": "12",
+            "udp.payload": "a1:68:41:6e:6e:6f:75:6e:63:65:a5:69:6e:6f:64:65:5f:61:64:64:72:d9:01:04:6e:31:32:37:2e:30:2e:30:2e:31:3a:39:30:30:31:6c:63:61:70:61:62:69:6c:69:74:69:65:73:81:69:4d:61:6b:65:44:6f:75:67:68:67:72:65:63:69:70:65:73:80:65:70:65:65:72:73:81:d9:01:04:6e:31:32:37:2e:30:2e:30:2e:31:3a:39:30:30:32:67:76:65:72:73:69:6f:6e:a2:67:63:6f:75:6e:74:65:72:01:6a:67:65:6e:65:72:61:74:69:6f:6e:1a:69:e2:08:bd"
+          },
+          "data": {
+            "data.data": "a1:68:41:6e:6e:6f:75:6e:63:65:a5:69:6e:6f:64:65:5f:61:64:64:72:d9:01:04:6e:31:32:37:2e:30:2e:30:2e:31:3a:39:30:30:31:6c:63:61:70:61:62:69:6c:69:74:69:65:73:81:69:4d:61:6b:65:44:6f:75:67:68:67:72:65:63:69:70:65:73:80:65:70:65:65:72:73:81:d9:01:04:6e:31:32:37:2e:30:2e:30:2e:31:3a:39:30:30:32:67:76:65:72:73:69:6f:6e:a2:67:63:6f:75:6e:74:65:72:01:6a:67:65:6e:65:72:61:74:69:6f:6e:1a:69:e2:08:bd",
+            "data.len": "131"
+          }
+        }
+      }
+    }
+  },
+  {
+    "_index": "packets-2026-04-17",
+    "_score": null,
+    "_source": {
+      "layers": {
+        "frame": {
+          "frame.section_number": "1",
+          "frame.interface_id": "0",
+          "frame.interface_id_tree": {
+            "frame.interface_name": "\\Device\\NPF_Loopback",
+            "frame.interface_description": "Adapter for loopback traffic capture"
+          },
+          "frame.encap_type": "15",
+          "frame.time": "2026-04-17T10:17:55.957755300Z",
+          "frame.time_utc": "2026-04-17T10:17:55.957755300Z",
+          "frame.time_epoch": "2026-04-17T10:17:55.957755300Z",
+          "frame.offset_shift": "0.000000000",
+          "frame.time_delta": "0.015846100",
+          "frame.time_delta_displayed": "2.001692600",
+          "frame.time_relative": "124.339278300",
+          "frame.number": "19503",
+          "frame.len": "163",
+          "frame.cap_len": "163",
+          "frame.marked": "0",
+          "frame.ignored": "0",
+          "frame.protocols": "null:ip:udp:data",
+          "frame.encoding": "0",
+          "frame.coloring_rule.name": "UDP",
+          "frame.coloring_rule.string": "udp"
+        },
+        "null": {
+          "null.family": "2"
+        },
+        "ip": {
+          "ip.version": "4",
+          "ip.hdr_len": "20",
+          "ip.dsfield": "0x00",
+          "ip.dsfield_tree": {
+            "ip.dsfield.dscp": "0",
+            "ip.dsfield.ecn": "0"
+          },
+          "ip.len": "159",
+          "ip.id": "0xc250",
+          "ip.flags": "0x00",
+          "ip.flags_tree": {
+            "ip.flags.rb": "0",
+            "ip.flags.df": "0",
+            "ip.flags.mf": "0"
+          },
+          "ip.frag_offset": "0",
+          "ip.ttl": "128",
+          "ip.proto": "17",
+          "ip.checksum": "0x79fb",
+          "ip.checksum.status": "2",
+          "ip.src": "127.0.0.1",
+          "ip.addr": "127.0.0.1",
+          "ip.src_host": "127.0.0.1",
+          "ip.host": "127.0.0.1",
+          "ip.dst": "127.0.0.1",
+          "ip.addr": "127.0.0.1",
+          "ip.dst_host": "127.0.0.1",
+          "ip.host": "127.0.0.1",
+          "ip.stream": "0"
+        },
+        "udp": {
+          "udp.srcport": "9001",
+          "udp.dstport": "9002",
+          "udp.port": "9001",
+          "udp.port": "9002",
+          "udp.length": "139",
+          "udp.checksum": "0xaca4",
+          "udp.checksum.status": "2",
+          "udp.stream": "12",
+          "udp.stream.pnum": "12",
+          "Timestamps": {
+            "udp.time_relative": "22.003945600",
+            "udp.time_delta": "2.001773800"
+          },
+          "udp.payload": "a1:68:41:6e:6e:6f:75:6e:63:65:a5:69:6e:6f:64:65:5f:61:64:64:72:d9:01:04:6e:31:32:37:2e:30:2e:30:2e:31:3a:39:30:30:31:6c:63:61:70:61:62:69:6c:69:74:69:65:73:81:69:4d:61:6b:65:44:6f:75:67:68:67:72:65:63:69:70:65:73:80:65:70:65:65:72:73:81:d9:01:04:6e:31:32:37:2e:30:2e:30:2e:31:3a:39:30:30:32:67:76:65:72:73:69:6f:6e:a2:67:63:6f:75:6e:74:65:72:01:6a:67:65:6e:65:72:61:74:69:6f:6e:1a:69:e2:08:bd"
+        },
+        "data": {
+          "data.data": "a1:68:41:6e:6e:6f:75:6e:63:65:a5:69:6e:6f:64:65:5f:61:64:64:72:d9:01:04:6e:31:32:37:2e:30:2e:30:2e:31:3a:39:30:30:31:6c:63:61:70:61:62:69:6c:69:74:69:65:73:81:69:4d:61:6b:65:44:6f:75:67:68:67:72:65:63:69:70:65:73:80:65:70:65:65:72:73:81:d9:01:04:6e:31:32:37:2e:30:2e:30:2e:31:3a:39:30:30:32:67:76:65:72:73:69:6f:6e:a2:67:63:6f:75:6e:74:65:72:01:6a:67:65:6e:65:72:61:74:69:6f:6e:1a:69:e2:08:bd",
+          "data.len": "131"
+        }
+      }
+    }
+  },
+  {
+    "_index": "packets-2026-04-17",
+    "_score": null,
+    "_source": {
+      "layers": {
+        "frame": {
+          "frame.section_number": "1",
+          "frame.interface_id": "0",
+          "frame.interface_id_tree": {
+            "frame.interface_name": "\\Device\\NPF_Loopback",
+            "frame.interface_description": "Adapter for loopback traffic capture"
+          },
+          "frame.encap_type": "15",
+          "frame.time": "2026-04-17T10:17:55.957780100Z",
+          "frame.time_utc": "2026-04-17T10:17:55.957780100Z",
+          "frame.time_epoch": "2026-04-17T10:17:55.957780100Z",
+          "frame.offset_shift": "0.000000000",
+          "frame.time_delta": "0.000024800",
+          "frame.time_delta_displayed": "0.000024800",
+          "frame.time_relative": "124.339303100",
+          "frame.number": "19504",
+          "frame.len": "191",
+          "frame.cap_len": "191",
+          "frame.marked": "0",
+          "frame.ignored": "0",
+          "frame.protocols": "null:ip:icmp:ip:udp:data",
+          "frame.encoding": "0",
+          "frame.coloring_rule.name": "ICMP errors",
+          "frame.coloring_rule.string": "icmp.type in { 3..5, 11 } || icmpv6.type in { 1..4 }"
+        },
+        "null": {
+          "null.family": "2"
+        },
+        "ip": {
+          "ip.version": "4",
+          "ip.hdr_len": "20",
+          "ip.dsfield": "0x00",
+          "ip.dsfield_tree": {
+            "ip.dsfield.dscp": "0",
+            "ip.dsfield.ecn": "0"
+          },
+          "ip.len": "187",
+          "ip.id": "0xc251",
+          "ip.flags": "0x00",
+          "ip.flags_tree": {
+            "ip.flags.rb": "0",
+            "ip.flags.df": "0",
+            "ip.flags.mf": "0"
+          },
+          "ip.frag_offset": "0",
+          "ip.ttl": "128",
+          "ip.proto": "1",
+          "ip.checksum": "0x79ee",
+          "ip.checksum.status": "2",
+          "ip.src": "127.0.0.1",
+          "ip.addr": "127.0.0.1",
+          "ip.src_host": "127.0.0.1",
+          "ip.host": "127.0.0.1",
+          "ip.dst": "127.0.0.1",
+          "ip.addr": "127.0.0.1",
+          "ip.dst_host": "127.0.0.1",
+          "ip.host": "127.0.0.1",
+          "ip.stream": "0"
+        },
+        "icmp": {
+          "icmp.type": "3",
+          "icmp.type_tree": {
+            "_ws.expert": {
+              "icmp.type.error": "",
+              "_ws.expert.message": "Type indicates an error",
+              "_ws.expert.severity": "4194304",
+              "_ws.expert.group": "50331648"
+            }
+          },
+          "icmp.code": "3",
+          "icmp.checksum": "0xfb9b",
+          "icmp.checksum.status": "1",
+          "icmp.unused": "00:00:00:00",
+          "ip": {
+            "ip.version": "4",
+            "ip.hdr_len": "20",
+            "ip.dsfield": "0x00",
+            "ip.dsfield_tree": {
+              "ip.dsfield.dscp": "0",
+              "ip.dsfield.ecn": "0"
+            },
+            "ip.len": "159",
+            "ip.id": "0xc250",
+            "ip.flags": "0x00",
+            "ip.flags_tree": {
+              "ip.flags.rb": "0",
+              "ip.flags.df": "0",
+              "ip.flags.mf": "0"
+            },
+            "ip.frag_offset": "0",
+            "ip.ttl": "128",
+            "ip.proto": "17",
+            "ip.checksum": "0x79fb",
+            "ip.checksum.status": "2",
+            "ip.src": "127.0.0.1",
+            "ip.addr": "127.0.0.1",
+            "ip.src_host": "127.0.0.1",
+            "ip.host": "127.0.0.1",
+            "ip.dst": "127.0.0.1",
+            "ip.addr": "127.0.0.1",
+            "ip.dst_host": "127.0.0.1",
+            "ip.host": "127.0.0.1",
+            "ip.stream": "0"
+          },
+          "udp": {
+            "udp.srcport": "9001",
+            "udp.dstport": "9002",
+            "udp.port": "9001",
+            "udp.port": "9002",
+            "udp.length": "139",
+            "udp.checksum": "0xaca4",
+            "udp.checksum.status": "2",
+            "udp.stream": "12",
+            "udp.payload": "a1:68:41:6e:6e:6f:75:6e:63:65:a5:69:6e:6f:64:65:5f:61:64:64:72:d9:01:04:6e:31:32:37:2e:30:2e:30:2e:31:3a:39:30:30:31:6c:63:61:70:61:62:69:6c:69:74:69:65:73:81:69:4d:61:6b:65:44:6f:75:67:68:67:72:65:63:69:70:65:73:80:65:70:65:65:72:73:81:d9:01:04:6e:31:32:37:2e:30:2e:30:2e:31:3a:39:30:30:32:67:76:65:72:73:69:6f:6e:a2:67:63:6f:75:6e:74:65:72:01:6a:67:65:6e:65:72:61:74:69:6f:6e:1a:69:e2:08:bd"
+          },
+          "data": {
+            "data.data": "a1:68:41:6e:6e:6f:75:6e:63:65:a5:69:6e:6f:64:65:5f:61:64:64:72:d9:01:04:6e:31:32:37:2e:30:2e:30:2e:31:3a:39:30:30:31:6c:63:61:70:61:62:69:6c:69:74:69:65:73:81:69:4d:61:6b:65:44:6f:75:67:68:67:72:65:63:69:70:65:73:80:65:70:65:65:72:73:81:d9:01:04:6e:31:32:37:2e:30:2e:30:2e:31:3a:39:30:30:32:67:76:65:72:73:69:6f:6e:a2:67:63:6f:75:6e:74:65:72:01:6a:67:65:6e:65:72:61:74:69:6f:6e:1a:69:e2:08:bd",
+            "data.len": "131"
+          }
+        }
+      }
+    }
+  },
+  {
+    "_index": "packets-2026-04-17",
+    "_score": null,
+    "_source": {
+      "layers": {
+        "frame": {
+          "frame.section_number": "1",
+          "frame.interface_id": "0",
+          "frame.interface_id_tree": {
+            "frame.interface_name": "\\Device\\NPF_Loopback",
+            "frame.interface_description": "Adapter for loopback traffic capture"
+          },
+          "frame.encap_type": "15",
+          "frame.time": "2026-04-17T10:17:57.957504800Z",
+          "frame.time_utc": "2026-04-17T10:17:57.957504800Z",
+          "frame.time_epoch": "2026-04-17T10:17:57.957504800Z",
+          "frame.offset_shift": "0.000000000",
+          "frame.time_delta": "0.013596100",
+          "frame.time_delta_displayed": "1.999724700",
+          "frame.time_relative": "126.339027800",
+          "frame.number": "19834",
+          "frame.len": "163",
+          "frame.cap_len": "163",
+          "frame.marked": "0",
+          "frame.ignored": "0",
+          "frame.protocols": "null:ip:udp:data",
+          "frame.encoding": "0",
+          "frame.coloring_rule.name": "UDP",
+          "frame.coloring_rule.string": "udp"
+        },
+        "null": {
+          "null.family": "2"
+        },
+        "ip": {
+          "ip.version": "4",
+          "ip.hdr_len": "20",
+          "ip.dsfield": "0x00",
+          "ip.dsfield_tree": {
+            "ip.dsfield.dscp": "0",
+            "ip.dsfield.ecn": "0"
+          },
+          "ip.len": "159",
+          "ip.id": "0xc39b",
+          "ip.flags": "0x00",
+          "ip.flags_tree": {
+            "ip.flags.rb": "0",
+            "ip.flags.df": "0",
+            "ip.flags.mf": "0"
+          },
+          "ip.frag_offset": "0",
+          "ip.ttl": "128",
+          "ip.proto": "17",
+          "ip.checksum": "0x78b0",
+          "ip.checksum.status": "2",
+          "ip.src": "127.0.0.1",
+          "ip.addr": "127.0.0.1",
+          "ip.src_host": "127.0.0.1",
+          "ip.host": "127.0.0.1",
+          "ip.dst": "127.0.0.1",
+          "ip.addr": "127.0.0.1",
+          "ip.dst_host": "127.0.0.1",
+          "ip.host": "127.0.0.1",
+          "ip.stream": "0"
+        },
+        "udp": {
+          "udp.srcport": "9001",
+          "udp.dstport": "9002",
+          "udp.port": "9001",
+          "udp.port": "9002",
+          "udp.length": "139",
+          "udp.checksum": "0xaca4",
+          "udp.checksum.status": "2",
+          "udp.stream": "12",
+          "udp.stream.pnum": "13",
+          "Timestamps": {
+            "udp.time_relative": "24.003695100",
+            "udp.time_delta": "1.999749500"
+          },
+          "udp.payload": "a1:68:41:6e:6e:6f:75:6e:63:65:a5:69:6e:6f:64:65:5f:61:64:64:72:d9:01:04:6e:31:32:37:2e:30:2e:30:2e:31:3a:39:30:30:31:6c:63:61:70:61:62:69:6c:69:74:69:65:73:81:69:4d:61:6b:65:44:6f:75:67:68:67:72:65:63:69:70:65:73:80:65:70:65:65:72:73:81:d9:01:04:6e:31:32:37:2e:30:2e:30:2e:31:3a:39:30:30:32:67:76:65:72:73:69:6f:6e:a2:67:63:6f:75:6e:74:65:72:01:6a:67:65:6e:65:72:61:74:69:6f:6e:1a:69:e2:08:bd"
+        },
+        "data": {
+          "data.data": "a1:68:41:6e:6e:6f:75:6e:63:65:a5:69:6e:6f:64:65:5f:61:64:64:72:d9:01:04:6e:31:32:37:2e:30:2e:30:2e:31:3a:39:30:30:31:6c:63:61:70:61:62:69:6c:69:74:69:65:73:81:69:4d:61:6b:65:44:6f:75:67:68:67:72:65:63:69:70:65:73:80:65:70:65:65:72:73:81:d9:01:04:6e:31:32:37:2e:30:2e:30:2e:31:3a:39:30:30:32:67:76:65:72:73:69:6f:6e:a2:67:63:6f:75:6e:74:65:72:01:6a:67:65:6e:65:72:61:74:69:6f:6e:1a:69:e2:08:bd",
+          "data.len": "131"
+        }
+      }
+    }
+  },
+  {
+    "_index": "packets-2026-04-17",
+    "_score": null,
+    "_source": {
+      "layers": {
+        "frame": {
+          "frame.section_number": "1",
+          "frame.interface_id": "0",
+          "frame.interface_id_tree": {
+            "frame.interface_name": "\\Device\\NPF_Loopback",
+            "frame.interface_description": "Adapter for loopback traffic capture"
+          },
+          "frame.encap_type": "15",
+          "frame.time": "2026-04-17T10:17:57.957531700Z",
+          "frame.time_utc": "2026-04-17T10:17:57.957531700Z",
+          "frame.time_epoch": "2026-04-17T10:17:57.957531700Z",
+          "frame.offset_shift": "0.000000000",
+          "frame.time_delta": "0.000026900",
+          "frame.time_delta_displayed": "0.000026900",
+          "frame.time_relative": "126.339054700",
+          "frame.number": "19835",
+          "frame.len": "191",
+          "frame.cap_len": "191",
+          "frame.marked": "0",
+          "frame.ignored": "0",
+          "frame.protocols": "null:ip:icmp:ip:udp:data",
+          "frame.encoding": "0",
+          "frame.coloring_rule.name": "ICMP errors",
+          "frame.coloring_rule.string": "icmp.type in { 3..5, 11 } || icmpv6.type in { 1..4 }"
+        },
+        "null": {
+          "null.family": "2"
+        },
+        "ip": {
+          "ip.version": "4",
+          "ip.hdr_len": "20",
+          "ip.dsfield": "0x00",
+          "ip.dsfield_tree": {
+            "ip.dsfield.dscp": "0",
+            "ip.dsfield.ecn": "0"
+          },
+          "ip.len": "187",
+          "ip.id": "0xc39c",
+          "ip.flags": "0x00",
+          "ip.flags_tree": {
+            "ip.flags.rb": "0",
+            "ip.flags.df": "0",
+            "ip.flags.mf": "0"
+          },
+          "ip.frag_offset": "0",
+          "ip.ttl": "128",
+          "ip.proto": "1",
+          "ip.checksum": "0x78a3",
+          "ip.checksum.status": "2",
+          "ip.src": "127.0.0.1",
+          "ip.addr": "127.0.0.1",
+          "ip.src_host": "127.0.0.1",
+          "ip.host": "127.0.0.1",
+          "ip.dst": "127.0.0.1",
+          "ip.addr": "127.0.0.1",
+          "ip.dst_host": "127.0.0.1",
+          "ip.host": "127.0.0.1",
+          "ip.stream": "0"
+        },
+        "icmp": {
+          "icmp.type": "3",
+          "icmp.type_tree": {
+            "_ws.expert": {
+              "icmp.type.error": "",
+              "_ws.expert.message": "Type indicates an error",
+              "_ws.expert.severity": "4194304",
+              "_ws.expert.group": "50331648"
+            }
+          },
+          "icmp.code": "3",
+          "icmp.checksum": "0xfb9b",
+          "icmp.checksum.status": "1",
+          "icmp.unused": "00:00:00:00",
+          "ip": {
+            "ip.version": "4",
+            "ip.hdr_len": "20",
+            "ip.dsfield": "0x00",
+            "ip.dsfield_tree": {
+              "ip.dsfield.dscp": "0",
+              "ip.dsfield.ecn": "0"
+            },
+            "ip.len": "159",
+            "ip.id": "0xc39b",
+            "ip.flags": "0x00",
+            "ip.flags_tree": {
+              "ip.flags.rb": "0",
+              "ip.flags.df": "0",
+              "ip.flags.mf": "0"
+            },
+            "ip.frag_offset": "0",
+            "ip.ttl": "128",
+            "ip.proto": "17",
+            "ip.checksum": "0x78b0",
+            "ip.checksum.status": "2",
+            "ip.src": "127.0.0.1",
+            "ip.addr": "127.0.0.1",
+            "ip.src_host": "127.0.0.1",
+            "ip.host": "127.0.0.1",
+            "ip.dst": "127.0.0.1",
+            "ip.addr": "127.0.0.1",
+            "ip.dst_host": "127.0.0.1",
+            "ip.host": "127.0.0.1",
+            "ip.stream": "0"
+          },
+          "udp": {
+            "udp.srcport": "9001",
+            "udp.dstport": "9002",
+            "udp.port": "9001",
+            "udp.port": "9002",
+            "udp.length": "139",
+            "udp.checksum": "0xaca4",
+            "udp.checksum.status": "2",
+            "udp.stream": "12",
+            "udp.payload": "a1:68:41:6e:6e:6f:75:6e:63:65:a5:69:6e:6f:64:65:5f:61:64:64:72:d9:01:04:6e:31:32:37:2e:30:2e:30:2e:31:3a:39:30:30:31:6c:63:61:70:61:62:69:6c:69:74:69:65:73:81:69:4d:61:6b:65:44:6f:75:67:68:67:72:65:63:69:70:65:73:80:65:70:65:65:72:73:81:d9:01:04:6e:31:32:37:2e:30:2e:30:2e:31:3a:39:30:30:32:67:76:65:72:73:69:6f:6e:a2:67:63:6f:75:6e:74:65:72:01:6a:67:65:6e:65:72:61:74:69:6f:6e:1a:69:e2:08:bd"
+          },
+          "data": {
+            "data.data": "a1:68:41:6e:6e:6f:75:6e:63:65:a5:69:6e:6f:64:65:5f:61:64:64:72:d9:01:04:6e:31:32:37:2e:30:2e:30:2e:31:3a:39:30:30:31:6c:63:61:70:61:62:69:6c:69:74:69:65:73:81:69:4d:61:6b:65:44:6f:75:67:68:67:72:65:63:69:70:65:73:80:65:70:65:65:72:73:81:d9:01:04:6e:31:32:37:2e:30:2e:30:2e:31:3a:39:30:30:32:67:76:65:72:73:69:6f:6e:a2:67:63:6f:75:6e:74:65:72:01:6a:67:65:6e:65:72:61:74:69:6f:6e:1a:69:e2:08:bd",
+            "data.len": "131"
+          }
+        }
+      }
+    }
+  },
+  {
+    "_index": "packets-2026-04-17",
+    "_score": null,
+    "_source": {
+      "layers": {
+        "frame": {
+          "frame.section_number": "1",
+          "frame.interface_id": "0",
+          "frame.interface_id_tree": {
+            "frame.interface_name": "\\Device\\NPF_Loopback",
+            "frame.interface_description": "Adapter for loopback traffic capture"
+          },
+          "frame.encap_type": "15",
+          "frame.time": "2026-04-17T10:17:59.951383200Z",
+          "frame.time_utc": "2026-04-17T10:17:59.951383200Z",
+          "frame.time_epoch": "2026-04-17T10:17:59.951383200Z",
+          "frame.offset_shift": "0.000000000",
+          "frame.time_delta": "0.055743600",
+          "frame.time_delta_displayed": "1.993851500",
+          "frame.time_relative": "128.332906200",
+          "frame.number": "20142",
+          "frame.len": "163",
+          "frame.cap_len": "163",
+          "frame.marked": "0",
+          "frame.ignored": "0",
+          "frame.protocols": "null:ip:udp:data",
+          "frame.encoding": "0",
+          "frame.coloring_rule.name": "UDP",
+          "frame.coloring_rule.string": "udp"
+        },
+        "null": {
+          "null.family": "2"
+        },
+        "ip": {
+          "ip.version": "4",
+          "ip.hdr_len": "20",
+          "ip.dsfield": "0x00",
+          "ip.dsfield_tree": {
+            "ip.dsfield.dscp": "0",
+            "ip.dsfield.ecn": "0"
+          },
+          "ip.len": "159",
+          "ip.id": "0xc4cf",
+          "ip.flags": "0x00",
+          "ip.flags_tree": {
+            "ip.flags.rb": "0",
+            "ip.flags.df": "0",
+            "ip.flags.mf": "0"
+          },
+          "ip.frag_offset": "0",
+          "ip.ttl": "128",
+          "ip.proto": "17",
+          "ip.checksum": "0x777c",
+          "ip.checksum.status": "2",
+          "ip.src": "127.0.0.1",
+          "ip.addr": "127.0.0.1",
+          "ip.src_host": "127.0.0.1",
+          "ip.host": "127.0.0.1",
+          "ip.dst": "127.0.0.1",
+          "ip.addr": "127.0.0.1",
+          "ip.dst_host": "127.0.0.1",
+          "ip.host": "127.0.0.1",
+          "ip.stream": "0"
+        },
+        "udp": {
+          "udp.srcport": "9001",
+          "udp.dstport": "9002",
+          "udp.port": "9001",
+          "udp.port": "9002",
+          "udp.length": "139",
+          "udp.checksum": "0xaca4",
+          "udp.checksum.status": "2",
+          "udp.stream": "12",
+          "udp.stream.pnum": "14",
+          "Timestamps": {
+            "udp.time_relative": "25.997573500",
+            "udp.time_delta": "1.993878400"
+          },
+          "udp.payload": "a1:68:41:6e:6e:6f:75:6e:63:65:a5:69:6e:6f:64:65:5f:61:64:64:72:d9:01:04:6e:31:32:37:2e:30:2e:30:2e:31:3a:39:30:30:31:6c:63:61:70:61:62:69:6c:69:74:69:65:73:81:69:4d:61:6b:65:44:6f:75:67:68:67:72:65:63:69:70:65:73:80:65:70:65:65:72:73:81:d9:01:04:6e:31:32:37:2e:30:2e:30:2e:31:3a:39:30:30:32:67:76:65:72:73:69:6f:6e:a2:67:63:6f:75:6e:74:65:72:01:6a:67:65:6e:65:72:61:74:69:6f:6e:1a:69:e2:08:bd"
+        },
+        "data": {
+          "data.data": "a1:68:41:6e:6e:6f:75:6e:63:65:a5:69:6e:6f:64:65:5f:61:64:64:72:d9:01:04:6e:31:32:37:2e:30:2e:30:2e:31:3a:39:30:30:31:6c:63:61:70:61:62:69:6c:69:74:69:65:73:81:69:4d:61:6b:65:44:6f:75:67:68:67:72:65:63:69:70:65:73:80:65:70:65:65:72:73:81:d9:01:04:6e:31:32:37:2e:30:2e:30:2e:31:3a:39:30:30:32:67:76:65:72:73:69:6f:6e:a2:67:63:6f:75:6e:74:65:72:01:6a:67:65:6e:65:72:61:74:69:6f:6e:1a:69:e2:08:bd",
+          "data.len": "131"
+        }
+      }
+    }
+  },
+  {
+    "_index": "packets-2026-04-17",
+    "_score": null,
+    "_source": {
+      "layers": {
+        "frame": {
+          "frame.section_number": "1",
+          "frame.interface_id": "0",
+          "frame.interface_id_tree": {
+            "frame.interface_name": "\\Device\\NPF_Loopback",
+            "frame.interface_description": "Adapter for loopback traffic capture"
+          },
+          "frame.encap_type": "15",
+          "frame.time": "2026-04-17T10:17:59.951687400Z",
+          "frame.time_utc": "2026-04-17T10:17:59.951687400Z",
+          "frame.time_epoch": "2026-04-17T10:17:59.951687400Z",
+          "frame.offset_shift": "0.000000000",
+          "frame.time_delta": "0.000304200",
+          "frame.time_delta_displayed": "0.000304200",
+          "frame.time_relative": "128.333210400",
+          "frame.number": "20143",
+          "frame.len": "161",
+          "frame.cap_len": "161",
+          "frame.marked": "0",
+          "frame.ignored": "0",
+          "frame.protocols": "null:ip:udp:data",
+          "frame.encoding": "0",
+          "frame.coloring_rule.name": "UDP",
+          "frame.coloring_rule.string": "udp"
+        },
+        "null": {
+          "null.family": "2"
+        },
+        "ip": {
+          "ip.version": "4",
+          "ip.hdr_len": "20",
+          "ip.dsfield": "0x00",
+          "ip.dsfield_tree": {
+            "ip.dsfield.dscp": "0",
+            "ip.dsfield.ecn": "0"
+          },
+          "ip.len": "157",
+          "ip.id": "0xc4d0",
+          "ip.flags": "0x00",
+          "ip.flags_tree": {
+            "ip.flags.rb": "0",
+            "ip.flags.df": "0",
+            "ip.flags.mf": "0"
+          },
+          "ip.frag_offset": "0",
+          "ip.ttl": "128",
+          "ip.proto": "17",
+          "ip.checksum": "0x777d",
+          "ip.checksum.status": "2",
+          "ip.src": "127.0.0.1",
+          "ip.addr": "127.0.0.1",
+          "ip.src_host": "127.0.0.1",
+          "ip.host": "127.0.0.1",
+          "ip.dst": "127.0.0.1",
+          "ip.addr": "127.0.0.1",
+          "ip.dst_host": "127.0.0.1",
+          "ip.host": "127.0.0.1",
+          "ip.stream": "0"
+        },
+        "udp": {
+          "udp.srcport": "9002",
+          "udp.dstport": "9001",
+          "udp.port": "9002",
+          "udp.port": "9001",
+          "udp.length": "137",
+          "udp.checksum": "0x022e",
+          "udp.checksum.status": "2",
+          "udp.stream": "12",
+          "udp.stream.pnum": "15",
+          "Timestamps": {
+            "udp.time_relative": "25.997877700",
+            "udp.time_delta": "0.000304200"
+          },
+          "udp.payload": "a1:68:41:6e:6e:6f:75:6e:63:65:a5:69:6e:6f:64:65:5f:61:64:64:72:d9:01:04:6e:31:32:37:2e:30:2e:30:2e:31:3a:39:30:30:32:6c:63:61:70:61:62:69:6c:69:74:69:65:73:81:67:41:64:64:42:61:73:65:67:72:65:63:69:70:65:73:80:65:70:65:65:72:73:81:d9:01:04:6e:31:32:37:2e:30:2e:30:2e:31:3a:39:30:30:31:67:76:65:72:73:69:6f:6e:a2:67:63:6f:75:6e:74:65:72:01:6a:67:65:6e:65:72:61:74:69:6f:6e:1a:69:e2:08:d6"
+        },
+        "data": {
+          "data.data": "a1:68:41:6e:6e:6f:75:6e:63:65:a5:69:6e:6f:64:65:5f:61:64:64:72:d9:01:04:6e:31:32:37:2e:30:2e:30:2e:31:3a:39:30:30:32:6c:63:61:70:61:62:69:6c:69:74:69:65:73:81:67:41:64:64:42:61:73:65:67:72:65:63:69:70:65:73:80:65:70:65:65:72:73:81:d9:01:04:6e:31:32:37:2e:30:2e:30:2e:31:3a:39:30:30:31:67:76:65:72:73:69:6f:6e:a2:67:63:6f:75:6e:74:65:72:01:6a:67:65:6e:65:72:61:74:69:6f:6e:1a:69:e2:08:d6",
+          "data.len": "129"
+        }
+      }
+    }
+  },
+  {
+    "_index": "packets-2026-04-17",
+    "_score": null,
+    "_source": {
+      "layers": {
+        "frame": {
+          "frame.section_number": "1",
+          "frame.interface_id": "0",
+          "frame.interface_id_tree": {
+            "frame.interface_name": "\\Device\\NPF_Loopback",
+            "frame.interface_description": "Adapter for loopback traffic capture"
+          },
+          "frame.encap_type": "15",
+          "frame.time": "2026-04-17T10:18:01.948413300Z",
+          "frame.time_utc": "2026-04-17T10:18:01.948413300Z",
+          "frame.time_epoch": "2026-04-17T10:18:01.948413300Z",
+          "frame.offset_shift": "0.000000000",
+          "frame.time_delta": "0.087615500",
+          "frame.time_delta_displayed": "1.996725900",
+          "frame.time_relative": "130.329936300",
+          "frame.number": "20446",
+          "frame.len": "99",
+          "frame.cap_len": "99",
+          "frame.marked": "0",
+          "frame.ignored": "0",
+          "frame.protocols": "null:ip:udp:data",
+          "frame.encoding": "0",
+          "frame.coloring_rule.name": "UDP",
+          "frame.coloring_rule.string": "udp"
+        },
+        "null": {
+          "null.family": "2"
+        },
+        "ip": {
+          "ip.version": "4",
+          "ip.hdr_len": "20",
+          "ip.dsfield": "0x00",
+          "ip.dsfield_tree": {
+            "ip.dsfield.dscp": "0",
+            "ip.dsfield.ecn": "0"
+          },
+          "ip.len": "95",
+          "ip.id": "0xc5ff",
+          "ip.flags": "0x00",
+          "ip.flags_tree": {
+            "ip.flags.rb": "0",
+            "ip.flags.df": "0",
+            "ip.flags.mf": "0"
+          },
+          "ip.frag_offset": "0",
+          "ip.ttl": "128",
+          "ip.proto": "17",
+          "ip.checksum": "0x768c",
+          "ip.checksum.status": "2",
+          "ip.src": "127.0.0.1",
+          "ip.addr": "127.0.0.1",
+          "ip.src_host": "127.0.0.1",
+          "ip.host": "127.0.0.1",
+          "ip.dst": "127.0.0.1",
+          "ip.addr": "127.0.0.1",
+          "ip.dst_host": "127.0.0.1",
+          "ip.host": "127.0.0.1",
+          "ip.stream": "0"
+        },
+        "udp": {
+          "udp.srcport": "9001",
+          "udp.dstport": "9002",
+          "udp.port": "9001",
+          "udp.port": "9002",
+          "udp.length": "75",
+          "udp.checksum": "0xece0",
+          "udp.checksum.status": "2",
+          "udp.stream": "12",
+          "udp.stream.pnum": "16",
+          "Timestamps": {
+            "udp.time_relative": "27.994603600",
+            "udp.time_delta": "1.996725900"
+          },
+          "udp.payload": "a1:64:50:69:6e:67:a2:69:6c:61:73:74:5f:73:65:65:6e:d9:03:e9:a2:25:1a:00:0e:85:aa:01:1a:69:e2:08:d7:67:76:65:72:73:69:6f:6e:a2:67:63:6f:75:6e:74:65:72:01:6a:67:65:6e:65:72:61:74:69:6f:6e:1a:69:e2:08:d6"
+        },
+        "data": {
+          "data.data": "a1:64:50:69:6e:67:a2:69:6c:61:73:74:5f:73:65:65:6e:d9:03:e9:a2:25:1a:00:0e:85:aa:01:1a:69:e2:08:d7:67:76:65:72:73:69:6f:6e:a2:67:63:6f:75:6e:74:65:72:01:6a:67:65:6e:65:72:61:74:69:6f:6e:1a:69:e2:08:d6",
+          "data.len": "67"
+        }
+      }
+    }
+  },
+  {
+    "_index": "packets-2026-04-17",
+    "_score": null,
+    "_source": {
+      "layers": {
+        "frame": {
+          "frame.section_number": "1",
+          "frame.interface_id": "0",
+          "frame.interface_id_tree": {
+            "frame.interface_name": "\\Device\\NPF_Loopback",
+            "frame.interface_description": "Adapter for loopback traffic capture"
+          },
+          "frame.encap_type": "15",
+          "frame.time": "2026-04-17T10:18:01.948693900Z",
+          "frame.time_utc": "2026-04-17T10:18:01.948693900Z",
+          "frame.time_epoch": "2026-04-17T10:18:01.948693900Z",
+          "frame.offset_shift": "0.000000000",
+          "frame.time_delta": "0.000280600",
+          "frame.time_delta_displayed": "0.000280600",
+          "frame.time_relative": "130.330216900",
+          "frame.number": "20447",
+          "frame.len": "99",
+          "frame.cap_len": "99",
+          "frame.marked": "0",
+          "frame.ignored": "0",
+          "frame.protocols": "null:ip:udp:data",
+          "frame.encoding": "0",
+          "frame.coloring_rule.name": "UDP",
+          "frame.coloring_rule.string": "udp"
+        },
+        "null": {
+          "null.family": "2"
+        },
+        "ip": {
+          "ip.version": "4",
+          "ip.hdr_len": "20",
+          "ip.dsfield": "0x00",
+          "ip.dsfield_tree": {
+            "ip.dsfield.dscp": "0",
+            "ip.dsfield.ecn": "0"
+          },
+          "ip.len": "95",
+          "ip.id": "0xc600",
+          "ip.flags": "0x00",
+          "ip.flags_tree": {
+            "ip.flags.rb": "0",
+            "ip.flags.df": "0",
+            "ip.flags.mf": "0"
+          },
+          "ip.frag_offset": "0",
+          "ip.ttl": "128",
+          "ip.proto": "17",
+          "ip.checksum": "0x768b",
+          "ip.checksum.status": "2",
+          "ip.src": "127.0.0.1",
+          "ip.addr": "127.0.0.1",
+          "ip.src_host": "127.0.0.1",
+          "ip.host": "127.0.0.1",
+          "ip.dst": "127.0.0.1",
+          "ip.addr": "127.0.0.1",
+          "ip.dst_host": "127.0.0.1",
+          "ip.host": "127.0.0.1",
+          "ip.stream": "0"
+        },
+        "udp": {
+          "udp.srcport": "9002",
+          "udp.dstport": "9001",
+          "udp.port": "9002",
+          "udp.port": "9001",
+          "udp.length": "75",
+          "udp.checksum": "0xecda",
+          "udp.checksum.status": "2",
+          "udp.stream": "12",
+          "udp.stream.pnum": "17",
+          "Timestamps": {
+            "udp.time_relative": "27.994884200",
+            "udp.time_delta": "0.000280600"
+          },
+          "udp.payload": "a1:64:50:6f:6e:67:a2:69:6c:61:73:74:5f:73:65:65:6e:d9:03:e9:a2:25:1a:00:0e:85:aa:01:1a:69:e2:08:d7:67:76:65:72:73:69:6f:6e:a2:67:63:6f:75:6e:74:65:72:01:6a:67:65:6e:65:72:61:74:69:6f:6e:1a:69:e2:08:d6"
+        },
+        "data": {
+          "data.data": "a1:64:50:6f:6e:67:a2:69:6c:61:73:74:5f:73:65:65:6e:d9:03:e9:a2:25:1a:00:0e:85:aa:01:1a:69:e2:08:d7:67:76:65:72:73:69:6f:6e:a2:67:63:6f:75:6e:74:65:72:01:6a:67:65:6e:65:72:61:74:69:6f:6e:1a:69:e2:08:d6",
+          "data.len": "67"
+        }
+      }
+    }
+  },
+  {
+    "_index": "packets-2026-04-17",
+    "_score": null,
+    "_source": {
+      "layers": {
+        "frame": {
+          "frame.section_number": "1",
+          "frame.interface_id": "0",
+          "frame.interface_id_tree": {
+            "frame.interface_name": "\\Device\\NPF_Loopback",
+            "frame.interface_description": "Adapter for loopback traffic capture"
+          },
+          "frame.encap_type": "15",
+          "frame.time": "2026-04-17T10:18:02.241844800Z",
+          "frame.time_utc": "2026-04-17T10:18:02.241844800Z",
+          "frame.time_epoch": "2026-04-17T10:18:02.241844800Z",
+          "frame.offset_shift": "0.000000000",
+          "frame.time_delta": "0.071844300",
+          "frame.time_delta_displayed": "0.293150900",
+          "frame.time_relative": "130.623367800",
+          "frame.number": "20487",
+          "frame.len": "99",
+          "frame.cap_len": "99",
+          "frame.marked": "0",
+          "frame.ignored": "0",
+          "frame.protocols": "null:ip:udp:data",
+          "frame.encoding": "0",
+          "frame.coloring_rule.name": "UDP",
+          "frame.coloring_rule.string": "udp"
+        },
+        "null": {
+          "null.family": "2"
+        },
+        "ip": {
+          "ip.version": "4",
+          "ip.hdr_len": "20",
+          "ip.dsfield": "0x00",
+          "ip.dsfield_tree": {
+            "ip.dsfield.dscp": "0",
+            "ip.dsfield.ecn": "0"
+          },
+          "ip.len": "95",
+          "ip.id": "0xc628",
+          "ip.flags": "0x00",
+          "ip.flags_tree": {
+            "ip.flags.rb": "0",
+            "ip.flags.df": "0",
+            "ip.flags.mf": "0"
+          },
+          "ip.frag_offset": "0",
+          "ip.ttl": "128",
+          "ip.proto": "17",
+          "ip.checksum": "0x7663",
+          "ip.checksum.status": "2",
+          "ip.src": "127.0.0.1",
+          "ip.addr": "127.0.0.1",
+          "ip.src_host": "127.0.0.1",
+          "ip.host": "127.0.0.1",
+          "ip.dst": "127.0.0.1",
+          "ip.addr": "127.0.0.1",
+          "ip.dst_host": "127.0.0.1",
+          "ip.host": "127.0.0.1",
+          "ip.stream": "0"
+        },
+        "udp": {
+          "udp.srcport": "9002",
+          "udp.dstport": "9001",
+          "udp.port": "9002",
+          "udp.port": "9001",
+          "udp.length": "75",
+          "udp.checksum": "0x44e1",
+          "udp.checksum.status": "2",
+          "udp.stream": "12",
+          "udp.stream.pnum": "18",
+          "Timestamps": {
+            "udp.time_relative": "28.288035100",
+            "udp.time_delta": "0.293150900"
+          },
+          "udp.payload": "a1:64:50:69:6e:67:a2:69:6c:61:73:74:5f:73:65:65:6e:d9:03:e9:a2:25:1a:00:0e:85:6b:01:1a:69:e2:08:d7:67:76:65:72:73:69:6f:6e:a2:67:63:6f:75:6e:74:65:72:01:6a:67:65:6e:65:72:61:74:69:6f:6e:1a:69:e2:08:bd"
+        },
+        "data": {
+          "data.data": "a1:64:50:69:6e:67:a2:69:6c:61:73:74:5f:73:65:65:6e:d9:03:e9:a2:25:1a:00:0e:85:6b:01:1a:69:e2:08:d7:67:76:65:72:73:69:6f:6e:a2:67:63:6f:75:6e:74:65:72:01:6a:67:65:6e:65:72:61:74:69:6f:6e:1a:69:e2:08:bd",
+          "data.len": "67"
+        }
+      }
+    }
+  },
+  {
+    "_index": "packets-2026-04-17",
+    "_score": null,
+    "_source": {
+      "layers": {
+        "frame": {
+          "frame.section_number": "1",
+          "frame.interface_id": "0",
+          "frame.interface_id_tree": {
+            "frame.interface_name": "\\Device\\NPF_Loopback",
+            "frame.interface_description": "Adapter for loopback traffic capture"
+          },
+          "frame.encap_type": "15",
+          "frame.time": "2026-04-17T10:18:02.242329200Z",
+          "frame.time_utc": "2026-04-17T10:18:02.242329200Z",
+          "frame.time_epoch": "2026-04-17T10:18:02.242329200Z",
+          "frame.offset_shift": "0.000000000",
+          "frame.time_delta": "0.000484400",
+          "frame.time_delta_displayed": "0.000484400",
+          "frame.time_relative": "130.623852200",
+          "frame.number": "20488",
+          "frame.len": "99",
+          "frame.cap_len": "99",
+          "frame.marked": "0",
+          "frame.ignored": "0",
+          "frame.protocols": "null:ip:udp:data",
+          "frame.encoding": "0",
+          "frame.coloring_rule.name": "UDP",
+          "frame.coloring_rule.string": "udp"
+        },
+        "null": {
+          "null.family": "2"
+        },
+        "ip": {
+          "ip.version": "4",
+          "ip.hdr_len": "20",
+          "ip.dsfield": "0x00",
+          "ip.dsfield_tree": {
+            "ip.dsfield.dscp": "0",
+            "ip.dsfield.ecn": "0"
+          },
+          "ip.len": "95",
+          "ip.id": "0xc629",
+          "ip.flags": "0x00",
+          "ip.flags_tree": {
+            "ip.flags.rb": "0",
+            "ip.flags.df": "0",
+            "ip.flags.mf": "0"
+          },
+          "ip.frag_offset": "0",
+          "ip.ttl": "128",
+          "ip.proto": "17",
+          "ip.checksum": "0x7662",
+          "ip.checksum.status": "2",
+          "ip.src": "127.0.0.1",
+          "ip.addr": "127.0.0.1",
+          "ip.src_host": "127.0.0.1",
+          "ip.host": "127.0.0.1",
+          "ip.dst": "127.0.0.1",
+          "ip.addr": "127.0.0.1",
+          "ip.dst_host": "127.0.0.1",
+          "ip.host": "127.0.0.1",
+          "ip.stream": "0"
+        },
+        "udp": {
+          "udp.srcport": "9001",
+          "udp.dstport": "9002",
+          "udp.port": "9001",
+          "udp.port": "9002",
+          "udp.length": "75",
+          "udp.checksum": "0x44db",
+          "udp.checksum.status": "2",
+          "udp.stream": "12",
+          "udp.stream.pnum": "19",
+          "Timestamps": {
+            "udp.time_relative": "28.288519500",
+            "udp.time_delta": "0.000484400"
+          },
+          "udp.payload": "a1:64:50:6f:6e:67:a2:69:6c:61:73:74:5f:73:65:65:6e:d9:03:e9:a2:25:1a:00:0e:85:6b:01:1a:69:e2:08:d7:67:76:65:72:73:69:6f:6e:a2:67:63:6f:75:6e:74:65:72:01:6a:67:65:6e:65:72:61:74:69:6f:6e:1a:69:e2:08:bd"
+        },
+        "data": {
+          "data.data": "a1:64:50:6f:6e:67:a2:69:6c:61:73:74:5f:73:65:65:6e:d9:03:e9:a2:25:1a:00:0e:85:6b:01:1a:69:e2:08:d7:67:76:65:72:73:69:6f:6e:a2:67:63:6f:75:6e:74:65:72:01:6a:67:65:6e:65:72:61:74:69:6f:6e:1a:69:e2:08:bd",
+          "data.len": "67"
+        }
+      }
+    }
+  },
+  {
+    "_index": "packets-2026-04-17",
+    "_score": null,
+    "_source": {
+      "layers": {
+        "frame": {
+          "frame.section_number": "1",
+          "frame.interface_id": "0",
+          "frame.interface_id_tree": {
+            "frame.interface_name": "\\Device\\NPF_Loopback",
+            "frame.interface_description": "Adapter for loopback traffic capture"
+          },
+          "frame.encap_type": "15",
+          "frame.time": "2026-04-17T10:18:03.958633600Z",
+          "frame.time_utc": "2026-04-17T10:18:03.958633600Z",
+          "frame.time_epoch": "2026-04-17T10:18:03.958633600Z",
+          "frame.offset_shift": "0.000000000",
+          "frame.time_delta": "0.051931500",
+          "frame.time_delta_displayed": "1.716304400",
+          "frame.time_relative": "132.340156600",
+          "frame.number": "20771",
+          "frame.len": "99",
+          "frame.cap_len": "99",
+          "frame.marked": "0",
+          "frame.ignored": "0",
+          "frame.protocols": "null:ip:udp:data",
+          "frame.encoding": "0",
+          "frame.coloring_rule.name": "UDP",
+          "frame.coloring_rule.string": "udp"
+        },
+        "null": {
+          "null.family": "2"
+        },
+        "ip": {
+          "ip.version": "4",
+          "ip.hdr_len": "20",
+          "ip.dsfield": "0x00",
+          "ip.dsfield_tree": {
+            "ip.dsfield.dscp": "0",
+            "ip.dsfield.ecn": "0"
+          },
+          "ip.len": "95",
+          "ip.id": "0xc744",
+          "ip.flags": "0x00",
+          "ip.flags_tree": {
+            "ip.flags.rb": "0",
+            "ip.flags.df": "0",
+            "ip.flags.mf": "0"
+          },
+          "ip.frag_offset": "0",
+          "ip.ttl": "128",
+          "ip.proto": "17",
+          "ip.checksum": "0x7547",
+          "ip.checksum.status": "2",
+          "ip.src": "127.0.0.1",
+          "ip.addr": "127.0.0.1",
+          "ip.src_host": "127.0.0.1",
+          "ip.host": "127.0.0.1",
+          "ip.dst": "127.0.0.1",
+          "ip.addr": "127.0.0.1",
+          "ip.dst_host": "127.0.0.1",
+          "ip.host": "127.0.0.1",
+          "ip.stream": "0"
+        },
+        "udp": {
+          "udp.srcport": "9001",
+          "udp.dstport": "9002",
+          "udp.port": "9001",
+          "udp.port": "9002",
+          "udp.length": "75",
+          "udp.checksum": "0x67ec",
+          "udp.checksum.status": "2",
+          "udp.stream": "12",
+          "udp.stream.pnum": "20",
+          "Timestamps": {
+            "udp.time_relative": "30.004823900",
+            "udp.time_delta": "1.716304400"
+          },
+          "udp.payload": "a1:64:50:69:6e:67:a2:69:6c:61:73:74:5f:73:65:65:6e:d9:03:e9:a2:25:1a:00:0e:7a:2d:01:1a:69:e2:08:d9:67:76:65:72:73:69:6f:6e:a2:67:63:6f:75:6e:74:65:72:01:6a:67:65:6e:65:72:61:74:69:6f:6e:1a:69:e2:08:d6"
+        },
+        "data": {
+          "data.data": "a1:64:50:69:6e:67:a2:69:6c:61:73:74:5f:73:65:65:6e:d9:03:e9:a2:25:1a:00:0e:7a:2d:01:1a:69:e2:08:d9:67:76:65:72:73:69:6f:6e:a2:67:63:6f:75:6e:74:65:72:01:6a:67:65:6e:65:72:61:74:69:6f:6e:1a:69:e2:08:d6",
+          "data.len": "67"
+        }
+      }
+    }
+  },
+  {
+    "_index": "packets-2026-04-17",
+    "_score": null,
+    "_source": {
+      "layers": {
+        "frame": {
+          "frame.section_number": "1",
+          "frame.interface_id": "0",
+          "frame.interface_id_tree": {
+            "frame.interface_name": "\\Device\\NPF_Loopback",
+            "frame.interface_description": "Adapter for loopback traffic capture"
+          },
+          "frame.encap_type": "15",
+          "frame.time": "2026-04-17T10:18:03.958995500Z",
+          "frame.time_utc": "2026-04-17T10:18:03.958995500Z",
+          "frame.time_epoch": "2026-04-17T10:18:03.958995500Z",
+          "frame.offset_shift": "0.000000000",
+          "frame.time_delta": "0.000361900",
+          "frame.time_delta_displayed": "0.000361900",
+          "frame.time_relative": "132.340518500",
+          "frame.number": "20772",
+          "frame.len": "99",
+          "frame.cap_len": "99",
+          "frame.marked": "0",
+          "frame.ignored": "0",
+          "frame.protocols": "null:ip:udp:data",
+          "frame.encoding": "0",
+          "frame.coloring_rule.name": "UDP",
+          "frame.coloring_rule.string": "udp"
+        },
+        "null": {
+          "null.family": "2"
+        },
+        "ip": {
+          "ip.version": "4",
+          "ip.hdr_len": "20",
+          "ip.dsfield": "0x00",
+          "ip.dsfield_tree": {
+            "ip.dsfield.dscp": "0",
+            "ip.dsfield.ecn": "0"
+          },
+          "ip.len": "95",
+          "ip.id": "0xc745",
+          "ip.flags": "0x00",
+          "ip.flags_tree": {
+            "ip.flags.rb": "0",
+            "ip.flags.df": "0",
+            "ip.flags.mf": "0"
+          },
+          "ip.frag_offset": "0",
+          "ip.ttl": "128",
+          "ip.proto": "17",
+          "ip.checksum": "0x7546",
+          "ip.checksum.status": "2",
+          "ip.src": "127.0.0.1",
+          "ip.addr": "127.0.0.1",
+          "ip.src_host": "127.0.0.1",
+          "ip.host": "127.0.0.1",
+          "ip.dst": "127.0.0.1",
+          "ip.addr": "127.0.0.1",
+          "ip.dst_host": "127.0.0.1",
+          "ip.host": "127.0.0.1",
+          "ip.stream": "0"
+        },
+        "udp": {
+          "udp.srcport": "9002",
+          "udp.dstport": "9001",
+          "udp.port": "9002",
+          "udp.port": "9001",
+          "udp.length": "75",
+          "udp.checksum": "0x67e6",
+          "udp.checksum.status": "2",
+          "udp.stream": "12",
+          "udp.stream.pnum": "21",
+          "Timestamps": {
+            "udp.time_relative": "30.005185800",
+            "udp.time_delta": "0.000361900"
+          },
+          "udp.payload": "a1:64:50:6f:6e:67:a2:69:6c:61:73:74:5f:73:65:65:6e:d9:03:e9:a2:25:1a:00:0e:7a:2d:01:1a:69:e2:08:d9:67:76:65:72:73:69:6f:6e:a2:67:63:6f:75:6e:74:65:72:01:6a:67:65:6e:65:72:61:74:69:6f:6e:1a:69:e2:08:d6"
+        },
+        "data": {
+          "data.data": "a1:64:50:6f:6e:67:a2:69:6c:61:73:74:5f:73:65:65:6e:d9:03:e9:a2:25:1a:00:0e:7a:2d:01:1a:69:e2:08:d9:67:76:65:72:73:69:6f:6e:a2:67:63:6f:75:6e:74:65:72:01:6a:67:65:6e:65:72:61:74:69:6f:6e:1a:69:e2:08:d6",
+          "data.len": "67"
+        }
+      }
+    }
+  },
+  {
+    "_index": "packets-2026-04-17",
+    "_score": null,
+    "_source": {
+      "layers": {
+        "frame": {
+          "frame.section_number": "1",
+          "frame.interface_id": "0",
+          "frame.interface_id_tree": {
+            "frame.interface_name": "\\Device\\NPF_Loopback",
+            "frame.interface_description": "Adapter for loopback traffic capture"
+          },
+          "frame.encap_type": "15",
+          "frame.time": "2026-04-17T10:18:04.237449900Z",
+          "frame.time_utc": "2026-04-17T10:18:04.237449900Z",
+          "frame.time_epoch": "2026-04-17T10:18:04.237449900Z",
+          "frame.offset_shift": "0.000000000",
+          "frame.time_delta": "0.006219200",
+          "frame.time_delta_displayed": "0.278454400",
+          "frame.time_relative": "132.618972900",
+          "frame.number": "20812",
+          "frame.len": "99",
+          "frame.cap_len": "99",
+          "frame.marked": "0",
+          "frame.ignored": "0",
+          "frame.protocols": "null:ip:udp:data",
+          "frame.encoding": "0",
+          "frame.coloring_rule.name": "UDP",
+          "frame.coloring_rule.string": "udp"
+        },
+        "null": {
+          "null.family": "2"
+        },
+        "ip": {
+          "ip.version": "4",
+          "ip.hdr_len": "20",
+          "ip.dsfield": "0x00",
+          "ip.dsfield_tree": {
+            "ip.dsfield.dscp": "0",
+            "ip.dsfield.ecn": "0"
+          },
+          "ip.len": "95",
+          "ip.id": "0xc76d",
+          "ip.flags": "0x00",
+          "ip.flags_tree": {
+            "ip.flags.rb": "0",
+            "ip.flags.df": "0",
+            "ip.flags.mf": "0"
+          },
+          "ip.frag_offset": "0",
+          "ip.ttl": "128",
+          "ip.proto": "17",
+          "ip.checksum": "0x751e",
+          "ip.checksum.status": "2",
+          "ip.src": "127.0.0.1",
+          "ip.addr": "127.0.0.1",
+          "ip.src_host": "127.0.0.1",
+          "ip.host": "127.0.0.1",
+          "ip.dst": "127.0.0.1",
+          "ip.addr": "127.0.0.1",
+          "ip.dst_host": "127.0.0.1",
+          "ip.host": "127.0.0.1",
+          "ip.stream": "0"
+        },
+        "udp": {
+          "udp.srcport": "9002",
+          "udp.dstport": "9001",
+          "udp.port": "9002",
+          "udp.port": "9001",
+          "udp.length": "75",
+          "udp.checksum": "0x99b3",
+          "udp.checksum.status": "2",
+          "udp.stream": "12",
+          "udp.stream.pnum": "22",
+          "Timestamps": {
+            "udp.time_relative": "30.283640200",
+            "udp.time_delta": "0.278454400"
+          },
+          "udp.payload": "a1:64:50:69:6e:67:a2:69:6c:61:73:74:5f:73:65:65:6e:d9:03:e9:a2:25:1a:00:03:b3:1e:01:1a:69:e2:08:da:67:76:65:72:73:69:6f:6e:a2:67:63:6f:75:6e:74:65:72:01:6a:67:65:6e:65:72:61:74:69:6f:6e:1a:69:e2:08:bd"
+        },
+        "data": {
+          "data.data": "a1:64:50:69:6e:67:a2:69:6c:61:73:74:5f:73:65:65:6e:d9:03:e9:a2:25:1a:00:03:b3:1e:01:1a:69:e2:08:da:67:76:65:72:73:69:6f:6e:a2:67:63:6f:75:6e:74:65:72:01:6a:67:65:6e:65:72:61:74:69:6f:6e:1a:69:e2:08:bd",
+          "data.len": "67"
+        }
+      }
+    }
+  },
+  {
+    "_index": "packets-2026-04-17",
+    "_score": null,
+    "_source": {
+      "layers": {
+        "frame": {
+          "frame.section_number": "1",
+          "frame.interface_id": "0",
+          "frame.interface_id_tree": {
+            "frame.interface_name": "\\Device\\NPF_Loopback",
+            "frame.interface_description": "Adapter for loopback traffic capture"
+          },
+          "frame.encap_type": "15",
+          "frame.time": "2026-04-17T10:18:04.237767400Z",
+          "frame.time_utc": "2026-04-17T10:18:04.237767400Z",
+          "frame.time_epoch": "2026-04-17T10:18:04.237767400Z",
+          "frame.offset_shift": "0.000000000",
+          "frame.time_delta": "0.000317500",
+          "frame.time_delta_displayed": "0.000317500",
+          "frame.time_relative": "132.619290400",
+          "frame.number": "20813",
+          "frame.len": "99",
+          "frame.cap_len": "99",
+          "frame.marked": "0",
+          "frame.ignored": "0",
+          "frame.protocols": "null:ip:udp:data",
+          "frame.encoding": "0",
+          "frame.coloring_rule.name": "UDP",
+          "frame.coloring_rule.string": "udp"
+        },
+        "null": {
+          "null.family": "2"
+        },
+        "ip": {
+          "ip.version": "4",
+          "ip.hdr_len": "20",
+          "ip.dsfield": "0x00",
+          "ip.dsfield_tree": {
+            "ip.dsfield.dscp": "0",
+            "ip.dsfield.ecn": "0"
+          },
+          "ip.len": "95",
+          "ip.id": "0xc76e",
+          "ip.flags": "0x00",
+          "ip.flags_tree": {
+            "ip.flags.rb": "0",
+            "ip.flags.df": "0",
+            "ip.flags.mf": "0"
+          },
+          "ip.frag_offset": "0",
+          "ip.ttl": "128",
+          "ip.proto": "17",
+          "ip.checksum": "0x751d",
+          "ip.checksum.status": "2",
+          "ip.src": "127.0.0.1",
+          "ip.addr": "127.0.0.1",
+          "ip.src_host": "127.0.0.1",
+          "ip.host": "127.0.0.1",
+          "ip.dst": "127.0.0.1",
+          "ip.addr": "127.0.0.1",
+          "ip.dst_host": "127.0.0.1",
+          "ip.host": "127.0.0.1",
+          "ip.stream": "0"
+        },
+        "udp": {
+          "udp.srcport": "9001",
+          "udp.dstport": "9002",
+          "udp.port": "9001",
+          "udp.port": "9002",
+          "udp.length": "75",
+          "udp.checksum": "0x99ad",
+          "udp.checksum.status": "2",
+          "udp.stream": "12",
+          "udp.stream.pnum": "23",
+          "Timestamps": {
+            "udp.time_relative": "30.283957700",
+            "udp.time_delta": "0.000317500"
+          },
+          "udp.payload": "a1:64:50:6f:6e:67:a2:69:6c:61:73:74:5f:73:65:65:6e:d9:03:e9:a2:25:1a:00:03:b3:1e:01:1a:69:e2:08:da:67:76:65:72:73:69:6f:6e:a2:67:63:6f:75:6e:74:65:72:01:6a:67:65:6e:65:72:61:74:69:6f:6e:1a:69:e2:08:bd"
+        },
+        "data": {
+          "data.data": "a1:64:50:6f:6e:67:a2:69:6c:61:73:74:5f:73:65:65:6e:d9:03:e9:a2:25:1a:00:03:b3:1e:01:1a:69:e2:08:da:67:76:65:72:73:69:6f:6e:a2:67:63:6f:75:6e:74:65:72:01:6a:67:65:6e:65:72:61:74:69:6f:6e:1a:69:e2:08:bd",
+          "data.len": "67"
+        }
+      }
+    }
+  },
+  {
+    "_index": "packets-2026-04-17",
+    "_score": null,
+    "_source": {
+      "layers": {
+        "frame": {
+          "frame.section_number": "1",
+          "frame.interface_id": "0",
+          "frame.interface_id_tree": {
+            "frame.interface_name": "\\Device\\NPF_Loopback",
+            "frame.interface_description": "Adapter for loopback traffic capture"
+          },
+          "frame.encap_type": "15",
+          "frame.time": "2026-04-17T10:18:05.947365800Z",
+          "frame.time_utc": "2026-04-17T10:18:05.947365800Z",
+          "frame.time_epoch": "2026-04-17T10:18:05.947365800Z",
+          "frame.offset_shift": "0.000000000",
+          "frame.time_delta": "0.094551100",
+          "frame.time_delta_displayed": "1.709598400",
+          "frame.time_relative": "134.328888800",
+          "frame.number": "21081",
+          "frame.len": "99",
+          "frame.cap_len": "99",
+          "frame.marked": "0",
+          "frame.ignored": "0",
+          "frame.protocols": "null:ip:udp:data",
+          "frame.encoding": "0",
+          "frame.coloring_rule.name": "UDP",
+          "frame.coloring_rule.string": "udp"
+        },
+        "null": {
+          "null.family": "2"
+        },
+        "ip": {
+          "ip.version": "4",
+          "ip.hdr_len": "20",
+          "ip.dsfield": "0x00",
+          "ip.dsfield_tree": {
+            "ip.dsfield.dscp": "0",
+            "ip.dsfield.ecn": "0"
+          },
+          "ip.len": "95",
+          "ip.id": "0xc87a",
+          "ip.flags": "0x00",
+          "ip.flags_tree": {
+            "ip.flags.rb": "0",
+            "ip.flags.df": "0",
+            "ip.flags.mf": "0"
+          },
+          "ip.frag_offset": "0",
+          "ip.ttl": "128",
+          "ip.proto": "17",
+          "ip.checksum": "0x7411",
+          "ip.checksum.status": "2",
+          "ip.src": "127.0.0.1",
+          "ip.addr": "127.0.0.1",
+          "ip.src_host": "127.0.0.1",
+          "ip.host": "127.0.0.1",
+          "ip.dst": "127.0.0.1",
+          "ip.addr": "127.0.0.1",
+          "ip.dst_host": "127.0.0.1",
+          "ip.host": "127.0.0.1",
+          "ip.stream": "0"
+        },
+        "udp": {
+          "udp.srcport": "9001",
+          "udp.dstport": "9002",
+          "udp.port": "9001",
+          "udp.port": "9002",
+          "udp.length": "75",
+          "udp.checksum": "0xe0c3",
+          "udp.checksum.status": "2",
+          "udp.stream": "12",
+          "udp.stream.pnum": "24",
+          "Timestamps": {
+            "udp.time_relative": "31.993556100",
+            "udp.time_delta": "1.709598400"
+          },
+          "udp.payload": "a1:64:50:69:6e:67:a2:69:6c:61:73:74:5f:73:65:65:6e:d9:03:e9:a2:25:1a:00:0e:a2:b2:01:1a:69:e2:08:db:67:76:65:72:73:69:6f:6e:a2:67:63:6f:75:6e:74:65:72:01:6a:67:65:6e:65:72:61:74:69:6f:6e:1a:69:e2:08:d6"
+        },
+        "data": {
+          "data.data": "a1:64:50:69:6e:67:a2:69:6c:61:73:74:5f:73:65:65:6e:d9:03:e9:a2:25:1a:00:0e:a2:b2:01:1a:69:e2:08:db:67:76:65:72:73:69:6f:6e:a2:67:63:6f:75:6e:74:65:72:01:6a:67:65:6e:65:72:61:74:69:6f:6e:1a:69:e2:08:d6",
+          "data.len": "67"
+        }
+      }
+    }
+  },
+  {
+    "_index": "packets-2026-04-17",
+    "_score": null,
+    "_source": {
+      "layers": {
+        "frame": {
+          "frame.section_number": "1",
+          "frame.interface_id": "0",
+          "frame.interface_id_tree": {
+            "frame.interface_name": "\\Device\\NPF_Loopback",
+            "frame.interface_description": "Adapter for loopback traffic capture"
+          },
+          "frame.encap_type": "15",
+          "frame.time": "2026-04-17T10:18:05.947533000Z",
+          "frame.time_utc": "2026-04-17T10:18:05.947533000Z",
+          "frame.time_epoch": "2026-04-17T10:18:05.947533000Z",
+          "frame.offset_shift": "0.000000000",
+          "frame.time_delta": "0.000167200",
+          "frame.time_delta_displayed": "0.000167200",
+          "frame.time_relative": "134.329056000",
+          "frame.number": "21082",
+          "frame.len": "99",
+          "frame.cap_len": "99",
+          "frame.marked": "0",
+          "frame.ignored": "0",
+          "frame.protocols": "null:ip:udp:data",
+          "frame.encoding": "0",
+          "frame.coloring_rule.name": "UDP",
+          "frame.coloring_rule.string": "udp"
+        },
+        "null": {
+          "null.family": "2"
+        },
+        "ip": {
+          "ip.version": "4",
+          "ip.hdr_len": "20",
+          "ip.dsfield": "0x00",
+          "ip.dsfield_tree": {
+            "ip.dsfield.dscp": "0",
+            "ip.dsfield.ecn": "0"
+          },
+          "ip.len": "95",
+          "ip.id": "0xc87b",
+          "ip.flags": "0x00",
+          "ip.flags_tree": {
+            "ip.flags.rb": "0",
+            "ip.flags.df": "0",
+            "ip.flags.mf": "0"
+          },
+          "ip.frag_offset": "0",
+          "ip.ttl": "128",
+          "ip.proto": "17",
+          "ip.checksum": "0x7410",
+          "ip.checksum.status": "2",
+          "ip.src": "127.0.0.1",
+          "ip.addr": "127.0.0.1",
+          "ip.src_host": "127.0.0.1",
+          "ip.host": "127.0.0.1",
+          "ip.dst": "127.0.0.1",
+          "ip.addr": "127.0.0.1",
+          "ip.dst_host": "127.0.0.1",
+          "ip.host": "127.0.0.1",
+          "ip.stream": "0"
+        },
+        "udp": {
+          "udp.srcport": "9002",
+          "udp.dstport": "9001",
+          "udp.port": "9002",
+          "udp.port": "9001",
+          "udp.length": "75",
+          "udp.checksum": "0xe0bd",
+          "udp.checksum.status": "2",
+          "udp.stream": "12",
+          "udp.stream.pnum": "25",
+          "Timestamps": {
+            "udp.time_relative": "31.993723300",
+            "udp.time_delta": "0.000167200"
+          },
+          "udp.payload": "a1:64:50:6f:6e:67:a2:69:6c:61:73:74:5f:73:65:65:6e:d9:03:e9:a2:25:1a:00:0e:a2:b2:01:1a:69:e2:08:db:67:76:65:72:73:69:6f:6e:a2:67:63:6f:75:6e:74:65:72:01:6a:67:65:6e:65:72:61:74:69:6f:6e:1a:69:e2:08:d6"
+        },
+        "data": {
+          "data.data": "a1:64:50:6f:6e:67:a2:69:6c:61:73:74:5f:73:65:65:6e:d9:03:e9:a2:25:1a:00:0e:a2:b2:01:1a:69:e2:08:db:67:76:65:72:73:69:6f:6e:a2:67:63:6f:75:6e:74:65:72:01:6a:67:65:6e:65:72:61:74:69:6f:6e:1a:69:e2:08:d6",
+          "data.len": "67"
+        }
+      }
+    }
+  },
+  {
+    "_index": "packets-2026-04-17",
+    "_score": null,
+    "_source": {
+      "layers": {
+        "frame": {
+          "frame.section_number": "1",
+          "frame.interface_id": "0",
+          "frame.interface_id_tree": {
+            "frame.interface_name": "\\Device\\NPF_Loopback",
+            "frame.interface_description": "Adapter for loopback traffic capture"
+          },
+          "frame.encap_type": "15",
+          "frame.time": "2026-04-17T10:18:06.239572900Z",
+          "frame.time_utc": "2026-04-17T10:18:06.239572900Z",
+          "frame.time_epoch": "2026-04-17T10:18:06.239572900Z",
+          "frame.offset_shift": "0.000000000",
+          "frame.time_delta": "0.072194000",
+          "frame.time_delta_displayed": "0.292039900",
+          "frame.time_relative": "134.621095900",
+          "frame.number": "21122",
+          "frame.len": "99",
+          "frame.cap_len": "99",
+          "frame.marked": "0",
+          "frame.ignored": "0",
+          "frame.protocols": "null:ip:udp:data",
+          "frame.encoding": "0",
+          "frame.coloring_rule.name": "UDP",
+          "frame.coloring_rule.string": "udp"
+        },
+        "null": {
+          "null.family": "2"
+        },
+        "ip": {
+          "ip.version": "4",
+          "ip.hdr_len": "20",
+          "ip.dsfield": "0x00",
+          "ip.dsfield_tree": {
+            "ip.dsfield.dscp": "0",
+            "ip.dsfield.ecn": "0"
+          },
+          "ip.len": "95",
+          "ip.id": "0xc8a3",
+          "ip.flags": "0x00",
+          "ip.flags_tree": {
+            "ip.flags.rb": "0",
+            "ip.flags.df": "0",
+            "ip.flags.mf": "0"
+          },
+          "ip.frag_offset": "0",
+          "ip.ttl": "128",
+          "ip.proto": "17",
+          "ip.checksum": "0x73e8",
+          "ip.checksum.status": "2",
+          "ip.src": "127.0.0.1",
+          "ip.addr": "127.0.0.1",
+          "ip.src_host": "127.0.0.1",
+          "ip.host": "127.0.0.1",
+          "ip.dst": "127.0.0.1",
+          "ip.addr": "127.0.0.1",
+          "ip.dst_host": "127.0.0.1",
+          "ip.host": "127.0.0.1",
+          "ip.stream": "0"
+        },
+        "udp": {
+          "udp.srcport": "9002",
+          "udp.dstport": "9001",
+          "udp.port": "9002",
+          "udp.port": "9001",
+          "udp.length": "75",
+          "udp.checksum": "0xacc5",
+          "udp.checksum.status": "2",
+          "udp.stream": "12",
+          "udp.stream.pnum": "26",
+          "Timestamps": {
+            "udp.time_relative": "32.285763200",
+            "udp.time_delta": "0.292039900"
+          },
+          "udp.payload": "a1:64:50:69:6e:67:a2:69:6c:61:73:74:5f:73:65:65:6e:d9:03:e9:a2:25:1a:00:03:a1:09:01:1a:69:e2:08:dc:67:76:65:72:73:69:6f:6e:a2:67:63:6f:75:6e:74:65:72:01:6a:67:65:6e:65:72:61:74:69:6f:6e:1a:69:e2:08:bd"
+        },
+        "data": {
+          "data.data": "a1:64:50:69:6e:67:a2:69:6c:61:73:74:5f:73:65:65:6e:d9:03:e9:a2:25:1a:00:03:a1:09:01:1a:69:e2:08:dc:67:76:65:72:73:69:6f:6e:a2:67:63:6f:75:6e:74:65:72:01:6a:67:65:6e:65:72:61:74:69:6f:6e:1a:69:e2:08:bd",
+          "data.len": "67"
+        }
+      }
+    }
+  },
+  {
+    "_index": "packets-2026-04-17",
+    "_score": null,
+    "_source": {
+      "layers": {
+        "frame": {
+          "frame.section_number": "1",
+          "frame.interface_id": "0",
+          "frame.interface_id_tree": {
+            "frame.interface_name": "\\Device\\NPF_Loopback",
+            "frame.interface_description": "Adapter for loopback traffic capture"
+          },
+          "frame.encap_type": "15",
+          "frame.time": "2026-04-17T10:18:06.239683200Z",
+          "frame.time_utc": "2026-04-17T10:18:06.239683200Z",
+          "frame.time_epoch": "2026-04-17T10:18:06.239683200Z",
+          "frame.offset_shift": "0.000000000",
+          "frame.time_delta": "0.000110300",
+          "frame.time_delta_displayed": "0.000110300",
+          "frame.time_relative": "134.621206200",
+          "frame.number": "21123",
+          "frame.len": "99",
+          "frame.cap_len": "99",
+          "frame.marked": "0",
+          "frame.ignored": "0",
+          "frame.protocols": "null:ip:udp:data",
+          "frame.encoding": "0",
+          "frame.coloring_rule.name": "UDP",
+          "frame.coloring_rule.string": "udp"
+        },
+        "null": {
+          "null.family": "2"
+        },
+        "ip": {
+          "ip.version": "4",
+          "ip.hdr_len": "20",
+          "ip.dsfield": "0x00",
+          "ip.dsfield_tree": {
+            "ip.dsfield.dscp": "0",
+            "ip.dsfield.ecn": "0"
+          },
+          "ip.len": "95",
+          "ip.id": "0xc8a4",
+          "ip.flags": "0x00",
+          "ip.flags_tree": {
+            "ip.flags.rb": "0",
+            "ip.flags.df": "0",
+            "ip.flags.mf": "0"
+          },
+          "ip.frag_offset": "0",
+          "ip.ttl": "128",
+          "ip.proto": "17",
+          "ip.checksum": "0x73e7",
+          "ip.checksum.status": "2",
+          "ip.src": "127.0.0.1",
+          "ip.addr": "127.0.0.1",
+          "ip.src_host": "127.0.0.1",
+          "ip.host": "127.0.0.1",
+          "ip.dst": "127.0.0.1",
+          "ip.addr": "127.0.0.1",
+          "ip.dst_host": "127.0.0.1",
+          "ip.host": "127.0.0.1",
+          "ip.stream": "0"
+        },
+        "udp": {
+          "udp.srcport": "9001",
+          "udp.dstport": "9002",
+          "udp.port": "9001",
+          "udp.port": "9002",
+          "udp.length": "75",
+          "udp.checksum": "0xacbf",
+          "udp.checksum.status": "2",
+          "udp.stream": "12",
+          "udp.stream.pnum": "27",
+          "Timestamps": {
+            "udp.time_relative": "32.285873500",
+            "udp.time_delta": "0.000110300"
+          },
+          "udp.payload": "a1:64:50:6f:6e:67:a2:69:6c:61:73:74:5f:73:65:65:6e:d9:03:e9:a2:25:1a:00:03:a1:09:01:1a:69:e2:08:dc:67:76:65:72:73:69:6f:6e:a2:67:63:6f:75:6e:74:65:72:01:6a:67:65:6e:65:72:61:74:69:6f:6e:1a:69:e2:08:bd"
+        },
+        "data": {
+          "data.data": "a1:64:50:6f:6e:67:a2:69:6c:61:73:74:5f:73:65:65:6e:d9:03:e9:a2:25:1a:00:03:a1:09:01:1a:69:e2:08:dc:67:76:65:72:73:69:6f:6e:a2:67:63:6f:75:6e:74:65:72:01:6a:67:65:6e:65:72:61:74:69:6f:6e:1a:69:e2:08:bd",
+          "data.len": "67"
+        }
+      }
+    }
+  },
+  {
+    "_index": "packets-2026-04-17",
+    "_score": null,
+    "_source": {
+      "layers": {
+        "frame": {
+          "frame.section_number": "1",
+          "frame.interface_id": "0",
+          "frame.interface_id_tree": {
+            "frame.interface_name": "\\Device\\NPF_Loopback",
+            "frame.interface_description": "Adapter for loopback traffic capture"
+          },
+          "frame.encap_type": "15",
+          "frame.time": "2026-04-17T10:18:07.955567700Z",
+          "frame.time_utc": "2026-04-17T10:18:07.955567700Z",
+          "frame.time_epoch": "2026-04-17T10:18:07.955567700Z",
+          "frame.offset_shift": "0.000000000",
+          "frame.time_delta": "0.058762800",
+          "frame.time_delta_displayed": "1.715884500",
+          "frame.time_relative": "136.337090700",
+          "frame.number": "21406",
+          "frame.len": "99",
+          "frame.cap_len": "99",
+          "frame.marked": "0",
+          "frame.ignored": "0",
+          "frame.protocols": "null:ip:udp:data",
+          "frame.encoding": "0",
+          "frame.coloring_rule.name": "UDP",
+          "frame.coloring_rule.string": "udp"
+        },
+        "null": {
+          "null.family": "2"
+        },
+        "ip": {
+          "ip.version": "4",
+          "ip.hdr_len": "20",
+          "ip.dsfield": "0x00",
+          "ip.dsfield_tree": {
+            "ip.dsfield.dscp": "0",
+            "ip.dsfield.ecn": "0"
+          },
+          "ip.len": "95",
+          "ip.id": "0xc9bf",
+          "ip.flags": "0x00",
+          "ip.flags_tree": {
+            "ip.flags.rb": "0",
+            "ip.flags.df": "0",
+            "ip.flags.mf": "0"
+          },
+          "ip.frag_offset": "0",
+          "ip.ttl": "128",
+          "ip.proto": "17",
+          "ip.checksum": "0x72cc",
+          "ip.checksum.status": "2",
+          "ip.src": "127.0.0.1",
+          "ip.addr": "127.0.0.1",
+          "ip.src_host": "127.0.0.1",
+          "ip.host": "127.0.0.1",
+          "ip.dst": "127.0.0.1",
+          "ip.addr": "127.0.0.1",
+          "ip.dst_host": "127.0.0.1",
+          "ip.host": "127.0.0.1",
+          "ip.stream": "0"
+        },
+        "udp": {
+          "udp.srcport": "9001",
+          "udp.dstport": "9002",
+          "udp.port": "9001",
+          "udp.port": "9002",
+          "udp.length": "75",
+          "udp.checksum": "0x05f1",
+          "udp.checksum.status": "2",
+          "udp.stream": "12",
+          "udp.stream.pnum": "28",
+          "Timestamps": {
+            "udp.time_relative": "34.001758000",
+            "udp.time_delta": "1.715884500"
+          },
+          "udp.payload": "a1:64:50:69:6e:67:a2:69:6c:61:73:74:5f:73:65:65:6e:d9:03:e9:a2:25:1a:00:0e:75:8b:01:1a:69:e2:08:dd:67:76:65:72:73:69:6f:6e:a2:67:63:6f:75:6e:74:65:72:01:6a:67:65:6e:65:72:61:74:69:6f:6e:1a:69:e2:08:d6"
+        },
+        "data": {
+          "data.data": "a1:64:50:69:6e:67:a2:69:6c:61:73:74:5f:73:65:65:6e:d9:03:e9:a2:25:1a:00:0e:75:8b:01:1a:69:e2:08:dd:67:76:65:72:73:69:6f:6e:a2:67:63:6f:75:6e:74:65:72:01:6a:67:65:6e:65:72:61:74:69:6f:6e:1a:69:e2:08:d6",
+          "data.len": "67"
+        }
+      }
+    }
+  },
+  {
+    "_index": "packets-2026-04-17",
+    "_score": null,
+    "_source": {
+      "layers": {
+        "frame": {
+          "frame.section_number": "1",
+          "frame.interface_id": "0",
+          "frame.interface_id_tree": {
+            "frame.interface_name": "\\Device\\NPF_Loopback",
+            "frame.interface_description": "Adapter for loopback traffic capture"
+          },
+          "frame.encap_type": "15",
+          "frame.time": "2026-04-17T10:18:07.955714000Z",
+          "frame.time_utc": "2026-04-17T10:18:07.955714000Z",
+          "frame.time_epoch": "2026-04-17T10:18:07.955714000Z",
+          "frame.offset_shift": "0.000000000",
+          "frame.time_delta": "0.000146300",
+          "frame.time_delta_displayed": "0.000146300",
+          "frame.time_relative": "136.337237000",
+          "frame.number": "21407",
+          "frame.len": "99",
+          "frame.cap_len": "99",
+          "frame.marked": "0",
+          "frame.ignored": "0",
+          "frame.protocols": "null:ip:udp:data",
+          "frame.encoding": "0",
+          "frame.coloring_rule.name": "UDP",
+          "frame.coloring_rule.string": "udp"
+        },
+        "null": {
+          "null.family": "2"
+        },
+        "ip": {
+          "ip.version": "4",
+          "ip.hdr_len": "20",
+          "ip.dsfield": "0x00",
+          "ip.dsfield_tree": {
+            "ip.dsfield.dscp": "0",
+            "ip.dsfield.ecn": "0"
+          },
+          "ip.len": "95",
+          "ip.id": "0xc9c0",
+          "ip.flags": "0x00",
+          "ip.flags_tree": {
+            "ip.flags.rb": "0",
+            "ip.flags.df": "0",
+            "ip.flags.mf": "0"
+          },
+          "ip.frag_offset": "0",
+          "ip.ttl": "128",
+          "ip.proto": "17",
+          "ip.checksum": "0x72cb",
+          "ip.checksum.status": "2",
+          "ip.src": "127.0.0.1",
+          "ip.addr": "127.0.0.1",
+          "ip.src_host": "127.0.0.1",
+          "ip.host": "127.0.0.1",
+          "ip.dst": "127.0.0.1",
+          "ip.addr": "127.0.0.1",
+          "ip.dst_host": "127.0.0.1",
+          "ip.host": "127.0.0.1",
+          "ip.stream": "0"
+        },
+        "udp": {
+          "udp.srcport": "9002",
+          "udp.dstport": "9001",
+          "udp.port": "9002",
+          "udp.port": "9001",
+          "udp.length": "75",
+          "udp.checksum": "0x05eb",
+          "udp.checksum.status": "2",
+          "udp.stream": "12",
+          "udp.stream.pnum": "29",
+          "Timestamps": {
+            "udp.time_relative": "34.001904300",
+            "udp.time_delta": "0.000146300"
+          },
+          "udp.payload": "a1:64:50:6f:6e:67:a2:69:6c:61:73:74:5f:73:65:65:6e:d9:03:e9:a2:25:1a:00:0e:75:8b:01:1a:69:e2:08:dd:67:76:65:72:73:69:6f:6e:a2:67:63:6f:75:6e:74:65:72:01:6a:67:65:6e:65:72:61:74:69:6f:6e:1a:69:e2:08:d6"
+        },
+        "data": {
+          "data.data": "a1:64:50:6f:6e:67:a2:69:6c:61:73:74:5f:73:65:65:6e:d9:03:e9:a2:25:1a:00:0e:75:8b:01:1a:69:e2:08:dd:67:76:65:72:73:69:6f:6e:a2:67:63:6f:75:6e:74:65:72:01:6a:67:65:6e:65:72:61:74:69:6f:6e:1a:69:e2:08:d6",
+          "data.len": "67"
+        }
+      }
+    }
+  },
+  {
+    "_index": "packets-2026-04-17",
+    "_score": null,
+    "_source": {
+      "layers": {
+        "frame": {
+          "frame.section_number": "1",
+          "frame.interface_id": "0",
+          "frame.interface_id_tree": {
+            "frame.interface_name": "\\Device\\NPF_Loopback",
+            "frame.interface_description": "Adapter for loopback traffic capture"
+          },
+          "frame.encap_type": "15",
+          "frame.time": "2026-04-17T10:18:08.234116300Z",
+          "frame.time_utc": "2026-04-17T10:18:08.234116300Z",
+          "frame.time_epoch": "2026-04-17T10:18:08.234116300Z",
+          "frame.offset_shift": "0.000000000",
+          "frame.time_delta": "0.012760100",
+          "frame.time_delta_displayed": "0.278402300",
+          "frame.time_relative": "136.615639300",
+          "frame.number": "21447",
+          "frame.len": "99",
+          "frame.cap_len": "99",
+          "frame.marked": "0",
+          "frame.ignored": "0",
+          "frame.protocols": "null:ip:udp:data",
+          "frame.encoding": "0",
+          "frame.coloring_rule.name": "UDP",
+          "frame.coloring_rule.string": "udp"
+        },
+        "null": {
+          "null.family": "2"
+        },
+        "ip": {
+          "ip.version": "4",
+          "ip.hdr_len": "20",
+          "ip.dsfield": "0x00",
+          "ip.dsfield_tree": {
+            "ip.dsfield.dscp": "0",
+            "ip.dsfield.ecn": "0"
+          },
+          "ip.len": "95",
+          "ip.id": "0xc9e8",
+          "ip.flags": "0x00",
+          "ip.flags_tree": {
+            "ip.flags.rb": "0",
+            "ip.flags.df": "0",
+            "ip.flags.mf": "0"
+          },
+          "ip.frag_offset": "0",
+          "ip.ttl": "128",
+          "ip.proto": "17",
+          "ip.checksum": "0x72a3",
+          "ip.checksum.status": "2",
+          "ip.src": "127.0.0.1",
+          "ip.addr": "127.0.0.1",
+          "ip.src_host": "127.0.0.1",
+          "ip.host": "127.0.0.1",
+          "ip.dst": "127.0.0.1",
+          "ip.addr": "127.0.0.1",
+          "ip.dst_host": "127.0.0.1",
+          "ip.host": "127.0.0.1",
+          "ip.stream": "0"
+        },
+        "udp": {
+          "udp.srcport": "9002",
+          "udp.dstport": "9001",
+          "udp.port": "9002",
+          "udp.port": "9001",
+          "udp.length": "75",
+          "udp.checksum": "0x2abe",
+          "udp.checksum.status": "2",
+          "udp.stream": "12",
+          "udp.stream.pnum": "30",
+          "Timestamps": {
+            "udp.time_relative": "34.280306600",
+            "udp.time_delta": "0.278402300"
+          },
+          "udp.payload": "a1:64:50:69:6e:67:a2:69:6c:61:73:74:5f:73:65:65:6e:d9:03:e9:a2:25:1a:00:03:a8:89:01:1a:69:e2:08:de:67:76:65:72:73:69:6f:6e:a2:67:63:6f:75:6e:74:65:72:01:6a:67:65:6e:65:72:61:74:69:6f:6e:1a:69:e2:08:bd"
+        },
+        "data": {
+          "data.data": "a1:64:50:69:6e:67:a2:69:6c:61:73:74:5f:73:65:65:6e:d9:03:e9:a2:25:1a:00:03:a8:89:01:1a:69:e2:08:de:67:76:65:72:73:69:6f:6e:a2:67:63:6f:75:6e:74:65:72:01:6a:67:65:6e:65:72:61:74:69:6f:6e:1a:69:e2:08:bd",
+          "data.len": "67"
+        }
+      }
+    }
+  },
+  {
+    "_index": "packets-2026-04-17",
+    "_score": null,
+    "_source": {
+      "layers": {
+        "frame": {
+          "frame.section_number": "1",
+          "frame.interface_id": "0",
+          "frame.interface_id_tree": {
+            "frame.interface_name": "\\Device\\NPF_Loopback",
+            "frame.interface_description": "Adapter for loopback traffic capture"
+          },
+          "frame.encap_type": "15",
+          "frame.time": "2026-04-17T10:18:08.234202200Z",
+          "frame.time_utc": "2026-04-17T10:18:08.234202200Z",
+          "frame.time_epoch": "2026-04-17T10:18:08.234202200Z",
+          "frame.offset_shift": "0.000000000",
+          "frame.time_delta": "0.000085900",
+          "frame.time_delta_displayed": "0.000085900",
+          "frame.time_relative": "136.615725200",
+          "frame.number": "21448",
+          "frame.len": "99",
+          "frame.cap_len": "99",
+          "frame.marked": "0",
+          "frame.ignored": "0",
+          "frame.protocols": "null:ip:udp:data",
+          "frame.encoding": "0",
+          "frame.coloring_rule.name": "UDP",
+          "frame.coloring_rule.string": "udp"
+        },
+        "null": {
+          "null.family": "2"
+        },
+        "ip": {
+          "ip.version": "4",
+          "ip.hdr_len": "20",
+          "ip.dsfield": "0x00",
+          "ip.dsfield_tree": {
+            "ip.dsfield.dscp": "0",
+            "ip.dsfield.ecn": "0"
+          },
+          "ip.len": "95",
+          "ip.id": "0xc9e9",
+          "ip.flags": "0x00",
+          "ip.flags_tree": {
+            "ip.flags.rb": "0",
+            "ip.flags.df": "0",
+            "ip.flags.mf": "0"
+          },
+          "ip.frag_offset": "0",
+          "ip.ttl": "128",
+          "ip.proto": "17",
+          "ip.checksum": "0x72a2",
+          "ip.checksum.status": "2",
+          "ip.src": "127.0.0.1",
+          "ip.addr": "127.0.0.1",
+          "ip.src_host": "127.0.0.1",
+          "ip.host": "127.0.0.1",
+          "ip.dst": "127.0.0.1",
+          "ip.addr": "127.0.0.1",
+          "ip.dst_host": "127.0.0.1",
+          "ip.host": "127.0.0.1",
+          "ip.stream": "0"
+        },
+        "udp": {
+          "udp.srcport": "9001",
+          "udp.dstport": "9002",
+          "udp.port": "9001",
+          "udp.port": "9002",
+          "udp.length": "75",
+          "udp.checksum": "0x2ab8",
+          "udp.checksum.status": "2",
+          "udp.stream": "12",
+          "udp.stream.pnum": "31",
+          "Timestamps": {
+            "udp.time_relative": "34.280392500",
+            "udp.time_delta": "0.000085900"
+          },
+          "udp.payload": "a1:64:50:6f:6e:67:a2:69:6c:61:73:74:5f:73:65:65:6e:d9:03:e9:a2:25:1a:00:03:a8:89:01:1a:69:e2:08:de:67:76:65:72:73:69:6f:6e:a2:67:63:6f:75:6e:74:65:72:01:6a:67:65:6e:65:72:61:74:69:6f:6e:1a:69:e2:08:bd"
+        },
+        "data": {
+          "data.data": "a1:64:50:6f:6e:67:a2:69:6c:61:73:74:5f:73:65:65:6e:d9:03:e9:a2:25:1a:00:03:a8:89:01:1a:69:e2:08:de:67:76:65:72:73:69:6f:6e:a2:67:63:6f:75:6e:74:65:72:01:6a:67:65:6e:65:72:61:74:69:6f:6e:1a:69:e2:08:bd",
+          "data.len": "67"
+        }
+      }
+    }
+  }
+]
