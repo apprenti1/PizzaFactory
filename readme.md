@@ -67,8 +67,21 @@ pizza_factory --version
 presentation du code permettant de refaire le cli
 ./src/main.rs
 
+l'initialisation asynchrone dans le projet 
 
-de tout ça j'en déduit un cahier des charges
+l'initialisation de clap qui va parser tout le cli et permettre la orte d'entrée au commandes et flags cli
+variable result qui recupere le result ou l'erreur pour l'afficher si il y a erreur
+on regarde si la commande entrée match avec un pattern, si c'est le cas on execute sa fonction cli
+
+pour le TUI
+executé dans une tache synchrone pour etre au meme etat que la configuration du terminal
+on active le mode raw pour avoir un controle complet dessus
+on instancie la structure app qui stocke l'état de l'ui, menu, valeurs etc etc
+puis on appelle drawmenu en fonction de app
+le event poll verrifie si il y a un event avec un timout de 100
+si l'event est un event clavier et une pression de touche on envoi le k.code au bon menu / screen
+
+
 
 
 montrer 

@@ -1,6 +1,3 @@
-//! Charge `config.toml` une seule fois au démarrage.
-//! Donne accès aux capabilities reconnues et aux params par défaut des steps.
-
 use serde::Deserialize;
 use std::collections::HashMap;
 use std::sync::OnceLock;
